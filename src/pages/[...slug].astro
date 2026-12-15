@@ -20,6 +20,11 @@ for (const {file,html} of entries) {
  if (!routeMap.has(path) || file === 'anbietervergleich2027.html' || file === 'post-einf%C3%BChrung-in-0dte-optionen.html') routeMap.set(path,html);
 }
 
+// Preserve existing internal links and previously published flat blog URLs.
+for (const {file,html} of entries) {
+ if (file.startsWith('post-')) routeMap.set(file.replace(/\\.html$/,''),html);
+ if (file === 'the5ers.html') routeMap.set('the5ers',html);
+}
 return [...routeMap.entries()].filter(([path])=>Boolean(path)).map(([path,html])=>({params:{slug:path},props:{html}}));
 }
 const { html } = Astro.props;
