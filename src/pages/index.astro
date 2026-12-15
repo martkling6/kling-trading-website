@@ -1,5 +1,11 @@
 ---
 import html from '../legacy/index.html?raw';
-const page = html.replace(/(href|src)=(['"])style\.css\2/g,'$1=$2/style.css$2');
+const page = html
+  .replace(/<meta\s+name=["']robots["'][^>]*>/gi, '<meta name="robots" content="index,follow,max-image-preview:large">')
+  .replace(/(href|src)=(["'])style\.css\2/g, '$1=$2/style.css$2')
+  .replace(/href=(["'])https:\/\/www\.kling-trading\.de\/(?!["'])([^"'?#/]+)\1/g, (_m,q,path)=>'href='+q+'https://www.kling-trading.de/'+path+'.html'+q)
+  .replace(/content=(["'])https:\/\/www\.kling-trading\.de\/(?!["'])([^"'?#/]+)\1/g, (_m,q,path)=>'content='+q+'https://www.kling-trading.de/'+path+'.html'+q)
+  .replace(/href=(["'])\/(?!\/)([^"'?#]+)\.html\1/g, (_m,q,path)=>'href='+q+'/'+path+'.html'+q);
+
 ---
 <Fragment set:html={page} />
