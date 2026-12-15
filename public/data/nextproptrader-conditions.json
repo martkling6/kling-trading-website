@@ -24,8 +24,12 @@
       "funded_fee_scope": "per trader, up to 5 active funded accounts",
       "payout_min_usd": 50,
       "payout_max_usd": null,
-      "payout_cap_rule": "no fixed maximum; threshold and consistency rules apply",
-      "source": "https://nextproptrader.com/de"
+      "payout_cap_rule": "Keine feste Obergrenze je Auszahlung; nächster Antrag erst nach vollständiger Bearbeitung der vorherigen Auszahlung",
+      "source": "https://nextproptrader.com/de",
+      "payout_conditions": "Nur Funded Accounts; KYC, Threshold, Lucky Punch und Daily Lucky Punch; mindestens 5 profitable Handelstage durch Daily Lucky Punch, aber keine feste Mindestzahl Funded Trading Days.",
+      "payout_min_qualifying_days": 5,
+      "payout_frequency_rule": "Keine feste Frequenz; nächster Antrag nach vollständig ausgezahltem vorherigem Payout",
+      "payout_source": "https://nextproptrader.com/de/faq?category=npt-kb-payouts"
     },
     {
       "id": "npt-futures-25000",
@@ -47,8 +51,12 @@
       "funded_fee_scope": "per trader, up to 5 active funded accounts",
       "payout_min_usd": 50,
       "payout_max_usd": null,
-      "payout_cap_rule": "no fixed maximum; threshold and consistency rules apply",
-      "source": "https://nextproptrader.com/de"
+      "payout_cap_rule": "Keine feste Obergrenze je Auszahlung; nächster Antrag erst nach vollständiger Bearbeitung der vorherigen Auszahlung",
+      "source": "https://nextproptrader.com/de",
+      "payout_conditions": "Nur Funded Accounts; KYC, Threshold, Lucky Punch und Daily Lucky Punch; mindestens 5 profitable Handelstage durch Daily Lucky Punch, aber keine feste Mindestzahl Funded Trading Days.",
+      "payout_min_qualifying_days": 5,
+      "payout_frequency_rule": "Keine feste Frequenz; nächster Antrag nach vollständig ausgezahltem vorherigem Payout",
+      "payout_source": "https://nextproptrader.com/de/faq?category=npt-kb-payouts"
     },
     {
       "id": "npt-futures-50000",
@@ -70,8 +78,12 @@
       "funded_fee_scope": "per trader, up to 5 active funded accounts",
       "payout_min_usd": 50,
       "payout_max_usd": null,
-      "payout_cap_rule": "no fixed maximum; threshold and consistency rules apply",
-      "source": "https://nextproptrader.com/de"
+      "payout_cap_rule": "Keine feste Obergrenze je Auszahlung; nächster Antrag erst nach vollständiger Bearbeitung der vorherigen Auszahlung",
+      "source": "https://nextproptrader.com/de",
+      "payout_conditions": "Nur Funded Accounts; KYC, Threshold, Lucky Punch und Daily Lucky Punch; mindestens 5 profitable Handelstage durch Daily Lucky Punch, aber keine feste Mindestzahl Funded Trading Days.",
+      "payout_min_qualifying_days": 5,
+      "payout_frequency_rule": "Keine feste Frequenz; nächster Antrag nach vollständig ausgezahltem vorherigem Payout",
+      "payout_source": "https://nextproptrader.com/de/faq?category=npt-kb-payouts"
     },
     {
       "id": "npt-futures-100000",
@@ -93,8 +105,12 @@
       "funded_fee_scope": "per trader, up to 5 active funded accounts",
       "payout_min_usd": 50,
       "payout_max_usd": null,
-      "payout_cap_rule": "no fixed maximum; threshold and consistency rules apply",
-      "source": "https://nextproptrader.com/de"
+      "payout_cap_rule": "Keine feste Obergrenze je Auszahlung; nächster Antrag erst nach vollständiger Bearbeitung der vorherigen Auszahlung",
+      "source": "https://nextproptrader.com/de",
+      "payout_conditions": "Nur Funded Accounts; KYC, Threshold, Lucky Punch und Daily Lucky Punch; mindestens 5 profitable Handelstage durch Daily Lucky Punch, aber keine feste Mindestzahl Funded Trading Days.",
+      "payout_min_qualifying_days": 5,
+      "payout_frequency_rule": "Keine feste Frequenz; nächster Antrag nach vollständig ausgezahltem vorherigem Payout",
+      "payout_source": "https://nextproptrader.com/de/faq?category=npt-kb-payouts"
     },
     {
       "id": "npt-futures-150000",
@@ -116,8 +132,12 @@
       "funded_fee_scope": "per trader, up to 5 active funded accounts",
       "payout_min_usd": 50,
       "payout_max_usd": null,
-      "payout_cap_rule": "no fixed maximum; threshold and consistency rules apply",
-      "source": "https://nextproptrader.com/de"
+      "payout_cap_rule": "Keine feste Obergrenze je Auszahlung; nächster Antrag erst nach vollständiger Bearbeitung der vorherigen Auszahlung",
+      "source": "https://nextproptrader.com/de",
+      "payout_conditions": "Nur Funded Accounts; KYC, Threshold, Lucky Punch und Daily Lucky Punch; mindestens 5 profitable Handelstage durch Daily Lucky Punch, aber keine feste Mindestzahl Funded Trading Days.",
+      "payout_min_qualifying_days": 5,
+      "payout_frequency_rule": "Keine feste Frequenz; nächster Antrag nach vollständig ausgezahltem vorherigem Payout",
+      "payout_source": "https://nextproptrader.com/de/faq?category=npt-kb-payouts"
     },
     {
       "id": "npt-futures-250000",
@@ -139,8 +159,12 @@
       "funded_fee_scope": "per trader, up to 5 active funded accounts",
       "payout_min_usd": 50,
       "payout_max_usd": null,
-      "payout_cap_rule": "no fixed maximum; threshold and consistency rules apply",
-      "source": "https://nextproptrader.com/de"
+      "payout_cap_rule": "Keine feste Obergrenze je Auszahlung; nächster Antrag erst nach vollständiger Bearbeitung der vorherigen Auszahlung",
+      "source": "https://nextproptrader.com/de",
+      "payout_conditions": "Nur Funded Accounts; KYC, Threshold, Lucky Punch und Daily Lucky Punch; mindestens 5 profitable Handelstage durch Daily Lucky Punch, aber keine feste Mindestzahl Funded Trading Days.",
+      "payout_min_qualifying_days": 5,
+      "payout_frequency_rule": "Keine feste Frequenz; nächster Antrag nach vollständig ausgezahltem vorherigem Payout",
+      "payout_source": "https://nextproptrader.com/de/faq?category=npt-kb-payouts"
     }
   ],
   "offers": [
@@ -165,7 +189,8 @@
   "notes": [
     "95 EUR funded fee is monthly, not a one-time activation fee; one monthly fee covers up to five active funded accounts per trader.",
     "Permanent partner code TGF10: 10% as reported by partner; use own partner landing page.",
-    "Temporary campaigns are announced by email and should be updated separately after verification."
+    "Temporary campaigns are announced by email and should be updated separately after verification.",
+    "Official payout FAQ: no fixed payout max or cadence, minimum $50, funded KYC/threshold/Lucky Punch/Daily Lucky Punch and effectively 5 profitable days."
   ],
   "promotion_update_source": "NextPropTrader partner emails; temporary promotions should only replace baseline after verification"
 }
