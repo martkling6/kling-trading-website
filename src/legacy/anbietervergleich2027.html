@@ -40,7 +40,8 @@ const extra=[
 ['Preisstatus',m=>m.price_status?'Beobachteter Checkout-Preis':'Angegebener Einstiegspreis'],
 ['Teilnahmegebühr erstattbar',m=>m.fee_refundable===true?'Ja, nach erster beantragter Auszahlung':m.fee_refundable===false?'Nein':'Nicht angegeben'],
 ['Profit Split',m=>m.profit_split_percent!=null?m.profit_split_percent+' %':'Nicht angegeben'],
-['Mindesthandelstage',m=>m.min_trading_days!=null?String(m.min_trading_days):'Nicht angegeben'],
+['Mindesthandelstage',m=>m.min_qualifying_days!=null?m.min_qualifying_days+' profitable Tage'+(m.qualifying_profit_usd!=null?' (je mindestens '+fmt(m.qualifying_profit_usd)+')':''):m.min_trading_days!=null?String(m.min_trading_days):'Nicht angegeben'],
+['Konsistenzregel',m=>m.consistency_percent!=null?m.consistency_percent+' %'+(m.provider==='ftmo'&&m.family==='ftmo_1step'?' (für neue Konten ab 05.10.2026)':''):'Nicht angegeben'],
 ['Gewinnziel Phase 2',m=>m.profit_target_phase2!=null?fmt(m.profit_target_phase2):'Nicht angegeben']
 ];
 const renderRows=items=>items.map(([label,fn])=>'<tr><th scope="row" style="text-align:left;padding:12px 10px;border-bottom:1px solid #293e53;min-width:155px;font-weight:600">'+label+'</th>'+ms.map(m=>cell(fn(m))).join('')+'</tr>').join('');
