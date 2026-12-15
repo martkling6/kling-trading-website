@@ -23,7 +23,15 @@
       "profit_split_percent": 80,
       "challenge_days": 30,
       "reset_fee_usd": 79,
-      "payout_cap": null
+      "payout_cap": 2000,
+      "payout_cap_rule": "Maximal 2.000 $ je Antrag oder 50 % des realisierten Gewinns – der niedrigere Betrag gilt",
+      "payout_max_profit_fraction_percent": 50,
+      "payout_min_profitable_days": 5,
+      "payout_qualifying_profit_per_day_usd": 150,
+      "payout_frequency_days": 7,
+      "payout_conditions": "5 profitable Handelstage mit jeweils mindestens 150 $ Gewinn (nicht aufeinanderfolgend); Auszahlung alle 7 Tage; höchstens 50 % der realisierten Gewinne und kontoabhängige Obergrenze",
+      "payout_source": "https://www.thetradingpit.com/futures",
+      "payout_conflict_note": "Deutsche /de/futures-Seite nennt abweichende höhere Caps (50K: 2500 $, 100K: 3500 $, 150K: 5000 $); englische Hauptseite nennt 2000/2500/3000 $."
     },
     {
       "id": "ttp-prime-futures-100000",
@@ -44,7 +52,15 @@
       "profit_split_percent": 80,
       "challenge_days": 30,
       "reset_fee_usd": 149,
-      "payout_cap": null
+      "payout_cap": 2500,
+      "payout_cap_rule": "Maximal 2.500 $ je Antrag oder 50 % des realisierten Gewinns – der niedrigere Betrag gilt",
+      "payout_max_profit_fraction_percent": 50,
+      "payout_min_profitable_days": 5,
+      "payout_qualifying_profit_per_day_usd": 150,
+      "payout_frequency_days": 7,
+      "payout_conditions": "5 profitable Handelstage mit jeweils mindestens 150 $ Gewinn (nicht aufeinanderfolgend); Auszahlung alle 7 Tage; höchstens 50 % der realisierten Gewinne und kontoabhängige Obergrenze",
+      "payout_source": "https://www.thetradingpit.com/futures",
+      "payout_conflict_note": "Deutsche /de/futures-Seite nennt abweichende höhere Caps (50K: 2500 $, 100K: 3500 $, 150K: 5000 $); englische Hauptseite nennt 2000/2500/3000 $."
     },
     {
       "id": "ttp-prime-futures-150000",
@@ -65,7 +81,15 @@
       "profit_split_percent": 80,
       "challenge_days": 30,
       "reset_fee_usd": 229,
-      "payout_cap": null
+      "payout_cap": 3000,
+      "payout_cap_rule": "Maximal 3.000 $ je Antrag oder 50 % des realisierten Gewinns – der niedrigere Betrag gilt",
+      "payout_max_profit_fraction_percent": 50,
+      "payout_min_profitable_days": 5,
+      "payout_qualifying_profit_per_day_usd": 150,
+      "payout_frequency_days": 7,
+      "payout_conditions": "5 profitable Handelstage mit jeweils mindestens 150 $ Gewinn (nicht aufeinanderfolgend); Auszahlung alle 7 Tage; höchstens 50 % der realisierten Gewinne und kontoabhängige Obergrenze",
+      "payout_source": "https://www.thetradingpit.com/futures",
+      "payout_conflict_note": "Deutsche /de/futures-Seite nennt abweichende höhere Caps (50K: 2500 $, 100K: 3500 $, 150K: 5000 $); englische Hauptseite nennt 2000/2500/3000 $."
     }
   ],
   "offers": [],
@@ -76,6 +100,8 @@
   "notes": [
     "Displayed activation fee currently reduced from $129 to $0; do not assume perpetual promotion.",
     "Prices in USD, checkout may depend on residency.",
-    "Only Prime Futures Challenge; Instant Futures and CFD products excluded until separately modeled."
+    "Only Prime Futures Challenge; Instant Futures and CFD products excluded until separately modeled.",
+    "Auszahlungsgrenzen nach aktueller englischer offizieller Futures-Seite (15.12.2026); die deutsche Futures-Seite nennt abweichende höhere Werte. Bis zur Klärung konservativ die niedrigeren Caps verwenden.",
+    "Futures Prime: 5 Gewinntage à mindestens 150 $, Auszahlungsantrag alle 7 Tage, max. 50 % realisierte Gewinne, 80 % Split."
   ]
 }
