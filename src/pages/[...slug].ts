@@ -12,7 +12,11 @@ const canonical: Record<string,string> = {
 };
 function slug(file:string){return canonical[file] ?? file.replace(/\.html$/,'');}
 const entries=Object.entries(pages).map(([path,html])=>({file:path.split('/').pop()!,html}));
-const routeMap=new Map(entries.map(({file,html})=>[decodeURIComponent(slug(file)),html]));
+const routeMap = new Map<string,string>();
+for (const {file,html} of entries) {
+ const path = decodeURIComponent(slug(file));
+ if (!routeMap.has(path) || file === 'anbietervergleich2027.html' || file === 'post-einf%C3%BChrung-in-0dte-optionen.html') routeMap.set(path,html);
+}
 export function getStaticPaths(){return [...routeMap.keys()].filter(Boolean).map(path=>({params:{slug:path}}));}
 export function GET({params}:{params:{slug?:string}}){
  const path=decodeURIComponent(params.slug??'');
