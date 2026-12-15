@@ -13,7 +13,17 @@
       "currency": "USD",
       "activation": 0,
       "drawdown": null,
-      "market": "CFD/Forex"
+      "market": "CFD/Forex",
+      "payout_source": "https://the5ers.com/faqs/withdrawals-everything-you-need-to-know/",
+      "payout_fee_percent": 3.5,
+      "payout_frequency_days": 14,
+      "payout_first_request_days_after_pro": 14,
+      "payout_cap": null,
+      "payout_cap_rule": "Keine allgemeine feste Kontogrenze aus der FAQ bestätigt; programmspezifische Bedingungen gelten",
+      "payout_conditions": "Auszahlung erst im Pro-Status; erster Antrag nach 14 Tagen, danach alle 14 Tage ab letzter genehmigter Auszahlung; 3,5 % Bearbeitungsgebühr für Rise, Bank und Krypto; Krypto maximal 1.500 $ je Transaktion. Pro Growth: Start-Split 75 %, durch Scaling höher.",
+      "payout_min_usd": 150,
+      "payout_crypto_method_limit_usd": 1500,
+      "profit_split_percent": 75
     },
     {
       "id": "the5ers-growth-10000",
@@ -24,7 +34,17 @@
       "currency": "USD",
       "activation": 0,
       "drawdown": null,
-      "market": "CFD/Forex"
+      "market": "CFD/Forex",
+      "payout_source": "https://the5ers.com/faqs/withdrawals-everything-you-need-to-know/",
+      "payout_fee_percent": 3.5,
+      "payout_frequency_days": 14,
+      "payout_first_request_days_after_pro": 14,
+      "payout_cap": null,
+      "payout_cap_rule": "Keine allgemeine feste Kontogrenze aus der FAQ bestätigt; programmspezifische Bedingungen gelten",
+      "payout_conditions": "Auszahlung erst im Pro-Status; erster Antrag nach 14 Tagen, danach alle 14 Tage ab letzter genehmigter Auszahlung; 3,5 % Bearbeitungsgebühr für Rise, Bank und Krypto; Krypto maximal 1.500 $ je Transaktion. Pro Growth: Start-Split 75 %, durch Scaling höher.",
+      "payout_min_usd": 150,
+      "payout_crypto_method_limit_usd": 1500,
+      "profit_split_percent": 75
     },
     {
       "id": "the5ers-growth-20000",
@@ -35,7 +55,17 @@
       "currency": "USD",
       "activation": 0,
       "drawdown": null,
-      "market": "CFD/Forex"
+      "market": "CFD/Forex",
+      "payout_source": "https://the5ers.com/faqs/withdrawals-everything-you-need-to-know/",
+      "payout_fee_percent": 3.5,
+      "payout_frequency_days": 14,
+      "payout_first_request_days_after_pro": 14,
+      "payout_cap": null,
+      "payout_cap_rule": "Keine allgemeine feste Kontogrenze aus der FAQ bestätigt; programmspezifische Bedingungen gelten",
+      "payout_conditions": "Auszahlung erst im Pro-Status; erster Antrag nach 14 Tagen, danach alle 14 Tage ab letzter genehmigter Auszahlung; 3,5 % Bearbeitungsgebühr für Rise, Bank und Krypto; Krypto maximal 1.500 $ je Transaktion. Pro Growth: Start-Split 75 %, durch Scaling höher.",
+      "payout_min_usd": 150,
+      "payout_crypto_method_limit_usd": 1500,
+      "profit_split_percent": 75
     },
     {
       "id": "the5ers-growth-50000",
@@ -46,7 +76,17 @@
       "currency": "USD",
       "activation": 0,
       "drawdown": null,
-      "market": "CFD/Forex"
+      "market": "CFD/Forex",
+      "payout_source": "https://the5ers.com/faqs/withdrawals-everything-you-need-to-know/",
+      "payout_fee_percent": 3.5,
+      "payout_frequency_days": 14,
+      "payout_first_request_days_after_pro": 14,
+      "payout_cap": null,
+      "payout_cap_rule": "Keine allgemeine feste Kontogrenze aus der FAQ bestätigt; programmspezifische Bedingungen gelten",
+      "payout_conditions": "Auszahlung erst im Pro-Status; erster Antrag nach 14 Tagen, danach alle 14 Tage ab letzter genehmigter Auszahlung; 3,5 % Bearbeitungsgebühr für Rise, Bank und Krypto; Krypto maximal 1.500 $ je Transaktion. Pro Growth: Start-Split 75 %, durch Scaling höher.",
+      "payout_min_usd": 150,
+      "payout_crypto_method_limit_usd": 1500,
+      "profit_split_percent": 75
     },
     {
       "id": "the5ers-summer_plan-50000",
@@ -58,7 +98,16 @@
       "activation": 0,
       "drawdown": null,
       "market": "CFD/Forex",
-      "price_status": "observed_checkout_seasonal"
+      "price_status": "observed_checkout_seasonal",
+      "payout_source": "https://the5ers.com/faqs/withdrawals-everything-you-need-to-know/",
+      "payout_fee_percent": 3.5,
+      "payout_frequency_days": 14,
+      "payout_first_request_days_after_pro": 14,
+      "payout_cap": null,
+      "payout_cap_rule": "Keine allgemeine feste Kontogrenze aus der FAQ bestätigt; programmspezifische Bedingungen gelten",
+      "payout_conditions": "Auszahlung erst im Pro-Status; erster Antrag nach 14 Tagen, danach alle 14 Tage ab letzter genehmigter Auszahlung; 3,5 % Bearbeitungsgebühr für Rise, Bank und Krypto; Krypto maximal 1.500 $ je Transaktion. Summer Plan: mindestens 250 $.",
+      "payout_min_usd": 250,
+      "payout_crypto_method_limit_usd": 1500
     },
     {
       "id": "the5ers-summer_plan-100000",
@@ -70,7 +119,16 @@
       "activation": 0,
       "drawdown": null,
       "market": "CFD/Forex",
-      "price_status": "observed_checkout_seasonal"
+      "price_status": "observed_checkout_seasonal",
+      "payout_source": "https://the5ers.com/faqs/withdrawals-everything-you-need-to-know/",
+      "payout_fee_percent": 3.5,
+      "payout_frequency_days": 14,
+      "payout_first_request_days_after_pro": 14,
+      "payout_cap": null,
+      "payout_cap_rule": "Keine allgemeine feste Kontogrenze aus der FAQ bestätigt; programmspezifische Bedingungen gelten",
+      "payout_conditions": "Auszahlung erst im Pro-Status; erster Antrag nach 14 Tagen, danach alle 14 Tage ab letzter genehmigter Auszahlung; 3,5 % Bearbeitungsgebühr für Rise, Bank und Krypto; Krypto maximal 1.500 $ je Transaktion. Summer Plan: mindestens 250 $.",
+      "payout_min_usd": 250,
+      "payout_crypto_method_limit_usd": 1500
     },
     {
       "id": "the5ers-winter_plan-50000",
@@ -82,7 +140,16 @@
       "activation": 0,
       "drawdown": null,
       "market": "CFD/Forex",
-      "price_status": "observed_checkout_seasonal"
+      "price_status": "observed_checkout_seasonal",
+      "payout_source": "https://the5ers.com/faqs/withdrawals-everything-you-need-to-know/",
+      "payout_fee_percent": 3.5,
+      "payout_frequency_days": 14,
+      "payout_first_request_days_after_pro": 14,
+      "payout_cap": null,
+      "payout_cap_rule": "Keine allgemeine feste Kontogrenze aus der FAQ bestätigt; programmspezifische Bedingungen gelten",
+      "payout_conditions": "Auszahlung erst im Pro-Status; erster Antrag nach 14 Tagen, danach alle 14 Tage ab letzter genehmigter Auszahlung; 3,5 % Bearbeitungsgebühr für Rise, Bank und Krypto; Krypto maximal 1.500 $ je Transaktion. Winter Plan: programmbezogene zusätzliche Regeln vor Kauf prüfen.",
+      "payout_min_usd": 150,
+      "payout_crypto_method_limit_usd": 1500
     },
     {
       "id": "the5ers-winter_plan-100000",
@@ -94,7 +161,16 @@
       "activation": 0,
       "drawdown": null,
       "market": "CFD/Forex",
-      "price_status": "observed_checkout_seasonal"
+      "price_status": "observed_checkout_seasonal",
+      "payout_source": "https://the5ers.com/faqs/withdrawals-everything-you-need-to-know/",
+      "payout_fee_percent": 3.5,
+      "payout_frequency_days": 14,
+      "payout_first_request_days_after_pro": 14,
+      "payout_cap": null,
+      "payout_cap_rule": "Keine allgemeine feste Kontogrenze aus der FAQ bestätigt; programmspezifische Bedingungen gelten",
+      "payout_conditions": "Auszahlung erst im Pro-Status; erster Antrag nach 14 Tagen, danach alle 14 Tage ab letzter genehmigter Auszahlung; 3,5 % Bearbeitungsgebühr für Rise, Bank und Krypto; Krypto maximal 1.500 $ je Transaktion. Winter Plan: programmbezogene zusätzliche Regeln vor Kauf prüfen.",
+      "payout_min_usd": 150,
+      "payout_crypto_method_limit_usd": 1500
     },
     {
       "id": "the5ers-high_stakes-50000",
@@ -105,7 +181,17 @@
       "currency": "USD",
       "activation": 0,
       "drawdown": null,
-      "market": "CFD/Forex"
+      "market": "CFD/Forex",
+      "payout_source": "https://the5ers.com/faqs/payout-policy-and-hub-credit-in-the-high-stakes-program/",
+      "payout_fee_percent": 3.5,
+      "payout_frequency_days": 14,
+      "payout_first_request_days_after_pro": 14,
+      "payout_cap": 3000,
+      "payout_cap_rule": "Maximal 3.000 $ je Antrag; Mindestgewinn 300 $",
+      "payout_conditions": "Auszahlung erst im Pro-Status; erster Antrag nach 14 Tagen, danach alle 14 Tage ab letzter genehmigter Auszahlung; 3,5 % Bearbeitungsgebühr für Rise, Bank und Krypto; Krypto maximal 1.500 $ je Transaktion.",
+      "payout_min_usd": 300,
+      "payout_crypto_method_limit_usd": 1500,
+      "profit_split_percent": 80
     },
     {
       "id": "the5ers-bootcamp-25000",
@@ -117,7 +203,17 @@
       "activation": 205,
       "drawdown": null,
       "market": "CFD/Forex",
-      "activation_condition": "after_passing_evaluation"
+      "activation_condition": "after_passing_evaluation",
+      "payout_source": "https://the5ers.com/faqs/withdrawals-everything-you-need-to-know/",
+      "payout_fee_percent": 3.5,
+      "payout_frequency_days": 14,
+      "payout_first_request_days_after_pro": 14,
+      "payout_cap": null,
+      "payout_cap_rule": "Keine allgemeine feste Kontogrenze aus der FAQ bestätigt; programmspezifische Bedingungen gelten",
+      "payout_conditions": "Auszahlung erst im Pro-Status; erster Antrag nach 14 Tagen, danach alle 14 Tage ab letzter genehmigter Auszahlung; 3,5 % Bearbeitungsgebühr für Rise, Bank und Krypto; Krypto maximal 1.500 $ je Transaktion. Bootcamp: Start-Split 50 %, durch Scaling höher; Gebühr nicht erstattungsfähig.",
+      "payout_min_usd": 150,
+      "payout_crypto_method_limit_usd": 1500,
+      "profit_split_percent": 50
     },
     {
       "id": "the5ers-futures_day_trade-25000",
@@ -137,7 +233,26 @@
       "qualifying_profit_usd": 100,
       "profit_split_percent": 80,
       "price_status": "observed_checkout_discounted",
-      "regular_price_usd": 57.00000000000001
+      "regular_price_usd": 57.00000000000001,
+      "payout_source": "https://the5ers.com/futures-faqs/how-do-payout-caps-scale-across-withdrawal-cycles/",
+      "payout_fee_percent": 3.5,
+      "payout_frequency_days": 14,
+      "payout_first_request_days_after_pro": 14,
+      "payout_cap": null,
+      "payout_cap_rule": "Neue Futures-Konten ab 23.11.2026: Auszahlung 1 / 2 / 3 / ab 4: 750 $ / 875 $ / 1.000 $ / 1.000 $",
+      "payout_conditions": "Futures Pro nach Scaling; 14-tägiger Auszahlungszyklus (Reset nach Skalierung); gestaffelte Caps für neue Konten ab 23.11.2026; 3,5 % Gebühren bei Rise, Krypto und Bank; Evaluierungsgebühr nach 3. bestätigter Auszahlung rückzahlbar.",
+      "payout_min_usd": null,
+      "payout_crypto_method_limit_usd": 1500,
+      "payout_caps_usd": {
+        "payout_1": 750,
+        "payout_2": 875,
+        "payout_3": 1000,
+        "payout_4_plus": 1000
+      },
+      "payout_min_rule": "Futures-FAQ nennt 4 % des Kontostands als Mindestentnahme; genaue Anwendung vor Antrag prüfen.",
+      "payout_max_count": 5,
+      "payout_fee_refund_on_payout": 3,
+      "payout_futures_version": "new_after_2026-11-22"
     },
     {
       "id": "the5ers-futures_swing-25000",
@@ -157,7 +272,26 @@
       "qualifying_profit_usd": 100,
       "profit_split_percent": 80,
       "price_status": "observed_checkout_discounted",
-      "regular_price_usd": 67
+      "regular_price_usd": 67,
+      "payout_source": "https://the5ers.com/futures-faqs/how-do-payout-caps-scale-across-withdrawal-cycles/",
+      "payout_fee_percent": 3.5,
+      "payout_frequency_days": 14,
+      "payout_first_request_days_after_pro": 14,
+      "payout_cap": null,
+      "payout_cap_rule": "Neue Futures-Konten ab 23.11.2026: Auszahlung 1 / 2 / 3 / ab 4: 750 $ / 875 $ / 1.000 $ / 1.000 $",
+      "payout_conditions": "Futures Pro nach Scaling; 14-tägiger Auszahlungszyklus (Reset nach Skalierung); gestaffelte Caps für neue Konten ab 23.11.2026; 3,5 % Gebühren bei Rise, Krypto und Bank; Evaluierungsgebühr nach 3. bestätigter Auszahlung rückzahlbar.",
+      "payout_min_usd": null,
+      "payout_crypto_method_limit_usd": 1500,
+      "payout_caps_usd": {
+        "payout_1": 750,
+        "payout_2": 875,
+        "payout_3": 1000,
+        "payout_4_plus": 1000
+      },
+      "payout_min_rule": "Futures-FAQ nennt 4 % des Kontostands als Mindestentnahme; genaue Anwendung vor Antrag prüfen.",
+      "payout_max_count": 5,
+      "payout_fee_refund_on_payout": 3,
+      "payout_futures_version": "new_after_2026-11-22"
     },
     {
       "id": "the5ers-futures_day_trade-50000",
@@ -177,7 +311,26 @@
       "qualifying_profit_usd": 150,
       "profit_split_percent": 80,
       "price_status": "observed_checkout_discounted",
-      "regular_price_usd": 97
+      "regular_price_usd": 97,
+      "payout_source": "https://the5ers.com/futures-faqs/how-do-payout-caps-scale-across-withdrawal-cycles/",
+      "payout_fee_percent": 3.5,
+      "payout_frequency_days": 14,
+      "payout_first_request_days_after_pro": 14,
+      "payout_cap": null,
+      "payout_cap_rule": "Neue Futures-Konten ab 23.11.2026: Auszahlung 1 / 2 / 3 / ab 4: 1.250 $ / 1.500 $ / 1.500 $ / 1.750 $",
+      "payout_conditions": "Futures Pro nach Scaling; 14-tägiger Auszahlungszyklus (Reset nach Skalierung); gestaffelte Caps für neue Konten ab 23.11.2026; 3,5 % Gebühren bei Rise, Krypto und Bank; Evaluierungsgebühr nach 3. bestätigter Auszahlung rückzahlbar.",
+      "payout_min_usd": null,
+      "payout_crypto_method_limit_usd": 1500,
+      "payout_caps_usd": {
+        "payout_1": 1250,
+        "payout_2": 1500,
+        "payout_3": 1500,
+        "payout_4_plus": 1750
+      },
+      "payout_min_rule": "Futures-FAQ nennt 4 % des Kontostands als Mindestentnahme; genaue Anwendung vor Antrag prüfen.",
+      "payout_max_count": 5,
+      "payout_fee_refund_on_payout": 3,
+      "payout_futures_version": "new_after_2026-11-22"
     },
     {
       "id": "the5ers-futures_swing-50000",
@@ -195,9 +348,28 @@
       "consistency_percent": 40,
       "min_qualifying_days": 5,
       "qualifying_profit_usd": 150,
-      "profit_split_percent": 100,
+      "profit_split_percent": 80,
       "price_status": "observed_checkout_discounted",
-      "regular_price_usd": 117
+      "regular_price_usd": 117,
+      "payout_source": "https://the5ers.com/futures-faqs/how-do-payout-caps-scale-across-withdrawal-cycles/",
+      "payout_fee_percent": 3.5,
+      "payout_frequency_days": 14,
+      "payout_first_request_days_after_pro": 14,
+      "payout_cap": null,
+      "payout_cap_rule": "Neue Futures-Konten ab 23.11.2026: Auszahlung 1 / 2 / 3 / ab 4: 1.250 $ / 1.500 $ / 1.500 $ / 1.750 $",
+      "payout_conditions": "Futures Pro nach Scaling; 14-tägiger Auszahlungszyklus (Reset nach Skalierung); gestaffelte Caps für neue Konten ab 23.11.2026; 3,5 % Gebühren bei Rise, Krypto und Bank; Evaluierungsgebühr nach 3. bestätigter Auszahlung rückzahlbar.",
+      "payout_min_usd": null,
+      "payout_crypto_method_limit_usd": 1500,
+      "payout_caps_usd": {
+        "payout_1": 1250,
+        "payout_2": 1500,
+        "payout_3": 1500,
+        "payout_4_plus": 1750
+      },
+      "payout_min_rule": "Futures-FAQ nennt 4 % des Kontostands als Mindestentnahme; genaue Anwendung vor Antrag prüfen.",
+      "payout_max_count": 5,
+      "payout_fee_refund_on_payout": 3,
+      "payout_futures_version": "new_after_2026-11-22"
     }
   ],
   "offers": [],
@@ -210,7 +382,10 @@
     "Bootcamp funding fee is payable after passing.",
     "Futures qualifying profit thresholds are not extra fees.",
     "Only explicitly observed sizes and variants are modeled.",
-    "Partner discount code 6VGN4MU6 is reported as permanent 10%; do not assume combinability with seasonal checkout discounts."
+    "Partner discount code 6VGN4MU6 is reported as permanent 10%; do not assume combinability with seasonal checkout discounts.",
+    "Payout FAQ checked 2026-12-15. CFD: 14-day cycle, $150 standard minimum, Summer $250, High Stakes $50K $300 min and $3000 cap. Futures: new post-Nov-22 Day/Swing payout caps $25K 750/875/1000/1000, $50K 1250/1500/1500/1750; older accounts may have different caps.",
+    "Futures general FAQ states 4% minimum payout, but its precise basis/application is ambiguous; no numeric minimum asserted. Futures Pro initial split 80% per current program page; earlier screenshots suggested 100% on $50K Swing, not reconfirmed and replaced with official current 80%.",
+    "3.5% withdrawal processing fee for Rise/Bank/Crypto; hub credit no processing fee but not withdrawable."
   ],
   "permanent_partner_discount": {
     "code": "6VGN4MU6",
