@@ -29,8 +29,21 @@
       ],
       "min_trading_days": 5,
       "evaluation_access_days": 30,
-      "payout_cap_rule": "First four approved payouts capped by account size; cap rises 10% per approved payout through fourth; uncapped from fifth",
-      "payout_cap": null
+      "payout_cap_rule": "Erste Auszahlung bis 900 $; für die nächsten 3 genehmigten Auszahlungen jeweils 10 % höher laut Anbieter (Berechnungsbasis der Steigerung prüfen); ab 5. keine feste Obergrenze.",
+      "payout_cap": null,
+      "payout_min_usd": 900,
+      "payout_min_conflict": "Englische Futures-FAQ und AGB: 900 USD; deutsche Futures/CFD-FAQ: 1000 USD. Vor Antrag maßgebliche Vertragsversion prüfen.",
+      "payout_caps_usd": {
+        "payout_1": 900,
+        "payout_2": 990,
+        "payout_3": 1080,
+        "payout_4": 1170,
+        "payout_5_plus": null
+      },
+      "profit_split_initial_percent": 100,
+      "profit_split_initial_cumulative_usd": 8000,
+      "payout_source": "https://4proptrader.com/en/futures/profit-info",
+      "payout_conditions": "Erste 4 genehmigte Auszahlungen kontoabhängig begrenzt; ab 5. ohne feste Obergrenze. Zunächst 100 % auf kumuliert 8.000 $ Auszahlungen, danach 95 %."
     },
     {
       "id": "4pt-futures-25000",
@@ -57,8 +70,21 @@
       ],
       "min_trading_days": 5,
       "evaluation_access_days": 30,
-      "payout_cap_rule": "First four approved payouts capped by account size; cap rises 10% per approved payout through fourth; uncapped from fifth",
-      "payout_cap": null
+      "payout_cap_rule": "Erste Auszahlung bis 1.500 $; für die nächsten 3 genehmigten Auszahlungen jeweils 10 % höher laut Anbieter (Berechnungsbasis der Steigerung prüfen); ab 5. keine feste Obergrenze.",
+      "payout_cap": null,
+      "payout_min_usd": 900,
+      "payout_min_conflict": "Englische Futures-FAQ und AGB: 900 USD; deutsche Futures/CFD-FAQ: 1000 USD. Vor Antrag maßgebliche Vertragsversion prüfen.",
+      "payout_caps_usd": {
+        "payout_1": 1500,
+        "payout_2": 1650,
+        "payout_3": 1800,
+        "payout_4": 1950,
+        "payout_5_plus": null
+      },
+      "profit_split_initial_percent": 100,
+      "profit_split_initial_cumulative_usd": 8000,
+      "payout_source": "https://4proptrader.com/en/futures/profit-info",
+      "payout_conditions": "Erste 4 genehmigte Auszahlungen kontoabhängig begrenzt; ab 5. ohne feste Obergrenze. Zunächst 100 % auf kumuliert 8.000 $ Auszahlungen, danach 95 %."
     },
     {
       "id": "4pt-futures-50000",
@@ -85,8 +111,21 @@
       ],
       "min_trading_days": 5,
       "evaluation_access_days": 30,
-      "payout_cap_rule": "First four approved payouts capped by account size; cap rises 10% per approved payout through fourth; uncapped from fifth",
-      "payout_cap": null
+      "payout_cap_rule": "Erste Auszahlung bis 2.000 $; für die nächsten 3 genehmigten Auszahlungen jeweils 10 % höher laut Anbieter (Berechnungsbasis der Steigerung prüfen); ab 5. keine feste Obergrenze.",
+      "payout_cap": null,
+      "payout_min_usd": 900,
+      "payout_min_conflict": "Englische Futures-FAQ und AGB: 900 USD; deutsche Futures/CFD-FAQ: 1000 USD. Vor Antrag maßgebliche Vertragsversion prüfen.",
+      "payout_caps_usd": {
+        "payout_1": 2000,
+        "payout_2": 2200,
+        "payout_3": 2400,
+        "payout_4": 2600,
+        "payout_5_plus": null
+      },
+      "profit_split_initial_percent": 100,
+      "profit_split_initial_cumulative_usd": 8000,
+      "payout_source": "https://4proptrader.com/en/futures/profit-info",
+      "payout_conditions": "Erste 4 genehmigte Auszahlungen kontoabhängig begrenzt; ab 5. ohne feste Obergrenze. Zunächst 100 % auf kumuliert 8.000 $ Auszahlungen, danach 95 %."
     },
     {
       "id": "4pt-futures-100000",
@@ -113,8 +152,21 @@
       ],
       "min_trading_days": 5,
       "evaluation_access_days": 30,
-      "payout_cap_rule": "First four approved payouts capped by account size; cap rises 10% per approved payout through fourth; uncapped from fifth",
-      "payout_cap": null
+      "payout_cap_rule": "Erste Auszahlung bis 2.500 $; für die nächsten 3 genehmigten Auszahlungen jeweils 10 % höher laut Anbieter (Berechnungsbasis der Steigerung prüfen); ab 5. keine feste Obergrenze.",
+      "payout_cap": null,
+      "payout_min_usd": 900,
+      "payout_min_conflict": "Englische Futures-FAQ und AGB: 900 USD; deutsche Futures/CFD-FAQ: 1000 USD. Vor Antrag maßgebliche Vertragsversion prüfen.",
+      "payout_caps_usd": {
+        "payout_1": 2500,
+        "payout_2": 2750,
+        "payout_3": 3000,
+        "payout_4": 3250,
+        "payout_5_plus": null
+      },
+      "profit_split_initial_percent": 100,
+      "profit_split_initial_cumulative_usd": 8000,
+      "payout_source": "https://4proptrader.com/en/futures/profit-info",
+      "payout_conditions": "Erste 4 genehmigte Auszahlungen kontoabhängig begrenzt; ab 5. ohne feste Obergrenze. Zunächst 100 % auf kumuliert 8.000 $ Auszahlungen, danach 95 %."
     },
     {
       "id": "4pt-futures-150000",
@@ -141,8 +193,21 @@
       ],
       "min_trading_days": 5,
       "evaluation_access_days": 30,
-      "payout_cap_rule": "First four approved payouts capped by account size; cap rises 10% per approved payout through fourth; uncapped from fifth",
-      "payout_cap": null
+      "payout_cap_rule": "Erste Auszahlung bis 3.000 $; für die nächsten 3 genehmigten Auszahlungen jeweils 10 % höher laut Anbieter (Berechnungsbasis der Steigerung prüfen); ab 5. keine feste Obergrenze.",
+      "payout_cap": null,
+      "payout_min_usd": 900,
+      "payout_min_conflict": "Englische Futures-FAQ und AGB: 900 USD; deutsche Futures/CFD-FAQ: 1000 USD. Vor Antrag maßgebliche Vertragsversion prüfen.",
+      "payout_caps_usd": {
+        "payout_1": 3000,
+        "payout_2": 3300,
+        "payout_3": 3600,
+        "payout_4": 3900,
+        "payout_5_plus": null
+      },
+      "profit_split_initial_percent": 100,
+      "profit_split_initial_cumulative_usd": 8000,
+      "payout_source": "https://4proptrader.com/en/futures/profit-info",
+      "payout_conditions": "Erste 4 genehmigte Auszahlungen kontoabhängig begrenzt; ab 5. ohne feste Obergrenze. Zunächst 100 % auf kumuliert 8.000 $ Auszahlungen, danach 95 %."
     },
     {
       "id": "4pt-futures-250000",
@@ -169,16 +234,27 @@
       ],
       "min_trading_days": 5,
       "evaluation_access_days": 30,
-      "payout_cap_rule": "First four approved payouts capped by account size; cap rises 10% per approved payout through fourth; uncapped from fifth",
-      "payout_cap": null
+      "payout_cap_rule": "Erste Auszahlung bis 4.000 $; für die nächsten 3 genehmigten Auszahlungen jeweils 10 % höher laut Anbieter (Berechnungsbasis der Steigerung prüfen); ab 5. keine feste Obergrenze.",
+      "payout_cap": null,
+      "payout_min_usd": 900,
+      "payout_min_conflict": "Englische Futures-FAQ und AGB: 900 USD; deutsche Futures/CFD-FAQ: 1000 USD. Vor Antrag maßgebliche Vertragsversion prüfen.",
+      "payout_caps_usd": {
+        "payout_1": 4000,
+        "payout_2": 4400,
+        "payout_3": 4800,
+        "payout_4": 5200,
+        "payout_5_plus": null
+      },
+      "profit_split_initial_percent": 100,
+      "profit_split_initial_cumulative_usd": 8000,
+      "payout_source": "https://4proptrader.com/en/futures/profit-info",
+      "payout_conditions": "Erste 4 genehmigte Auszahlungen kontoabhängig begrenzt; ab 5. ohne feste Obergrenze. Zunächst 100 % auf kumuliert 8.000 $ Auszahlungen, danach 95 %."
     }
   ],
   "offers": [],
   "notes": [
-    "Futures evaluations are one-time purchases valid for 30 days; extension costs extra.",
-    "Performance fee is one-time and covers one year.",
-    "DXFeed Level 2 optional and billed separately.",
-    "Official FAQ confirms at least five trading days, 95% reward split, and payout caps on the first four approved payouts. The FAQ contains conflicting older subscription and newer one-time-payment statements; checkout terms govern."
+    "Official FAQ confirms at least five trading days, 95% reward split, and payout caps on the first four approved payouts. The FAQ contains conflicting older subscription and newer one-time-payment statements; checkout terms govern.",
+    "Official EN Futures FAQ and Terms state $900 minimum while DE FAQ states $1000; explicitly disclose conflict; progressive 10% cap increase base not unambiguously specified."
   ],
   "affiliate_status": "pending_reactivation",
   "affiliate_commissions_status": "user_reports_unpaid_commissions",
