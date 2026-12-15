@@ -35,9 +35,7 @@
       "payout_min_conflict": "Englische Futures-FAQ und AGB: 900 USD; deutsche Futures/CFD-FAQ: 1000 USD. Vor Antrag maßgebliche Vertragsversion prüfen.",
       "payout_caps_usd": {
         "payout_1": 900,
-        "payout_2": 990,
-        "payout_3": 1080,
-        "payout_4": 1170,
+        "payouts_2_to_4": "Steigerung laut Anbieter jeweils 10 %; Berechnungsbasis nicht eindeutig",
         "payout_5_plus": null
       },
       "profit_split_initial_percent": 100,
@@ -76,9 +74,7 @@
       "payout_min_conflict": "Englische Futures-FAQ und AGB: 900 USD; deutsche Futures/CFD-FAQ: 1000 USD. Vor Antrag maßgebliche Vertragsversion prüfen.",
       "payout_caps_usd": {
         "payout_1": 1500,
-        "payout_2": 1650,
-        "payout_3": 1800,
-        "payout_4": 1950,
+        "payouts_2_to_4": "Steigerung laut Anbieter jeweils 10 %; Berechnungsbasis nicht eindeutig",
         "payout_5_plus": null
       },
       "profit_split_initial_percent": 100,
@@ -117,9 +113,7 @@
       "payout_min_conflict": "Englische Futures-FAQ und AGB: 900 USD; deutsche Futures/CFD-FAQ: 1000 USD. Vor Antrag maßgebliche Vertragsversion prüfen.",
       "payout_caps_usd": {
         "payout_1": 2000,
-        "payout_2": 2200,
-        "payout_3": 2400,
-        "payout_4": 2600,
+        "payouts_2_to_4": "Steigerung laut Anbieter jeweils 10 %; Berechnungsbasis nicht eindeutig",
         "payout_5_plus": null
       },
       "profit_split_initial_percent": 100,
@@ -158,9 +152,7 @@
       "payout_min_conflict": "Englische Futures-FAQ und AGB: 900 USD; deutsche Futures/CFD-FAQ: 1000 USD. Vor Antrag maßgebliche Vertragsversion prüfen.",
       "payout_caps_usd": {
         "payout_1": 2500,
-        "payout_2": 2750,
-        "payout_3": 3000,
-        "payout_4": 3250,
+        "payouts_2_to_4": "Steigerung laut Anbieter jeweils 10 %; Berechnungsbasis nicht eindeutig",
         "payout_5_plus": null
       },
       "profit_split_initial_percent": 100,
@@ -199,9 +191,7 @@
       "payout_min_conflict": "Englische Futures-FAQ und AGB: 900 USD; deutsche Futures/CFD-FAQ: 1000 USD. Vor Antrag maßgebliche Vertragsversion prüfen.",
       "payout_caps_usd": {
         "payout_1": 3000,
-        "payout_2": 3300,
-        "payout_3": 3600,
-        "payout_4": 3900,
+        "payouts_2_to_4": "Steigerung laut Anbieter jeweils 10 %; Berechnungsbasis nicht eindeutig",
         "payout_5_plus": null
       },
       "profit_split_initial_percent": 100,
@@ -240,9 +230,7 @@
       "payout_min_conflict": "Englische Futures-FAQ und AGB: 900 USD; deutsche Futures/CFD-FAQ: 1000 USD. Vor Antrag maßgebliche Vertragsversion prüfen.",
       "payout_caps_usd": {
         "payout_1": 4000,
-        "payout_2": 4400,
-        "payout_3": 4800,
-        "payout_4": 5200,
+        "payouts_2_to_4": "Steigerung laut Anbieter jeweils 10 %; Berechnungsbasis nicht eindeutig",
         "payout_5_plus": null
       },
       "profit_split_initial_percent": 100,
