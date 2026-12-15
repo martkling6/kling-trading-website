@@ -39,7 +39,8 @@ const rows=[
 const extra=[
 ['Preisstatus',m=>m.price_status?'Beobachteter Checkout-Preis':'Angegebener Einstiegspreis'],
 ['Teilnahmegebühr erstattbar',m=>m.fee_refundable===true?'Ja, nach erster beantragter Auszahlung':m.fee_refundable===false?'Nein':'Nicht angegeben'],
-['Profit Split',m=>m.profit_split_percent!=null?m.profit_split_percent+' %':'Nicht angegeben'],
+['Profit Split',m=>m.profit_split_percent!=null?m.profit_split_percent+' %'+(m.provider==='4proptrader'?'<small style="display:block">Erste 8.000 $ Rewards laut Anbieter zu 100 %</small>':''):'Nicht angegeben'],
+['Auszahlungslimit',m=>m.payout_cap_rule||'Nicht angegeben'],
 ['Mindesthandelstage',m=>m.min_qualifying_days!=null?m.min_qualifying_days+' profitable Tage'+(m.qualifying_profit_usd!=null?' (je mindestens '+fmt(m.qualifying_profit_usd)+')':''):m.min_trading_days!=null?String(m.min_trading_days):'Nicht angegeben'],
 ['Konsistenzregel',m=>m.consistency_percent!=null?m.consistency_percent+' %'+(m.provider==='ftmo'&&m.family==='ftmo_1step'?' (für neue Konten ab 05.10.2026)':''):'Nicht angegeben'],
 ['Gewinnziel Phase 2',m=>m.profit_target_phase2!=null?fmt(m.profit_target_phase2):'Nicht angegeben']
