@@ -1,0 +1,478 @@
+{
+  "version": "1.0",
+  "updated_at": "2026-12-15",
+  "provider": "bulenox",
+  "currency": "USD",
+  "affiliate_url": "https://bulenox.com/member/aff/go/mkling91",
+  "models": [
+    {
+      "id": "bulenox-qualification-option1-25000",
+      "family": "qualification",
+      "option": 1,
+      "size": 25000,
+      "price": 145,
+      "activation": 143,
+      "drawdown": "intraday_trailing",
+      "drawdown_usd": 1500,
+      "platform": "Rithmic",
+      "payout_cap": null,
+      "profit_target": 1500
+    },
+    {
+      "id": "bulenox-qualification-option1-50000",
+      "family": "qualification",
+      "option": 1,
+      "size": 50000,
+      "price": 175,
+      "activation": 148,
+      "drawdown": "intraday_trailing",
+      "drawdown_usd": 2500,
+      "platform": "Rithmic",
+      "payout_cap": null,
+      "profit_target": 3000
+    },
+    {
+      "id": "bulenox-qualification-option1-100000",
+      "family": "qualification",
+      "option": 1,
+      "size": 100000,
+      "price": 215,
+      "activation": 248,
+      "drawdown": "intraday_trailing",
+      "drawdown_usd": 3000,
+      "platform": "Rithmic",
+      "payout_cap": null,
+      "profit_target": 6000
+    },
+    {
+      "id": "bulenox-qualification-option1-150000",
+      "family": "qualification",
+      "option": 1,
+      "size": 150000,
+      "price": 325,
+      "activation": 498,
+      "drawdown": "intraday_trailing",
+      "drawdown_usd": 4500,
+      "platform": "Rithmic",
+      "payout_cap": null,
+      "profit_target": 9000
+    },
+    {
+      "id": "bulenox-qualification-option2-25000",
+      "family": "qualification",
+      "option": 2,
+      "size": 25000,
+      "price": 145,
+      "activation": 143,
+      "drawdown": "end_of_day",
+      "drawdown_usd": 1500,
+      "platform": "Rithmic",
+      "payout_cap": null,
+      "profit_target": 1500
+    },
+    {
+      "id": "bulenox-qualification-option2-50000",
+      "family": "qualification",
+      "option": 2,
+      "size": 50000,
+      "price": 175,
+      "activation": 148,
+      "drawdown": "end_of_day",
+      "drawdown_usd": 2500,
+      "platform": "Rithmic",
+      "payout_cap": null,
+      "profit_target": 3000
+    },
+    {
+      "id": "bulenox-qualification-option2-100000",
+      "family": "qualification",
+      "option": 2,
+      "size": 100000,
+      "price": 215,
+      "activation": 248,
+      "drawdown": "end_of_day",
+      "drawdown_usd": 3000,
+      "platform": "Rithmic",
+      "payout_cap": null,
+      "profit_target": 6000
+    },
+    {
+      "id": "bulenox-qualification-option2-150000",
+      "family": "qualification",
+      "option": 2,
+      "size": 150000,
+      "price": 325,
+      "activation": 498,
+      "drawdown": "end_of_day",
+      "drawdown_usd": 4500,
+      "platform": "Rithmic",
+      "payout_cap": null,
+      "profit_target": 9000
+    },
+    {
+      "id": "bulenox-fast_track-option1-25000",
+      "family": "fast_track",
+      "option": 1,
+      "size": 25000,
+      "price": 338,
+      "activation": 0,
+      "drawdown": "intraday_trailing",
+      "drawdown_usd": 1000,
+      "platform": "Rithmic",
+      "payout_cap": null,
+      "profit_target": null
+    },
+    {
+      "id": "bulenox-fast_track-option1-50000",
+      "family": "fast_track",
+      "option": 1,
+      "size": 50000,
+      "price": 488,
+      "activation": 0,
+      "drawdown": "intraday_trailing",
+      "drawdown_usd": 2000,
+      "platform": "Rithmic",
+      "payout_cap": null,
+      "profit_target": null
+    },
+    {
+      "id": "bulenox-fast_track-option1-100000",
+      "family": "fast_track",
+      "option": 1,
+      "size": 100000,
+      "price": 648,
+      "activation": 0,
+      "drawdown": "intraday_trailing",
+      "drawdown_usd": 4000,
+      "platform": "Rithmic",
+      "payout_cap": null,
+      "profit_target": null
+    },
+    {
+      "id": "bulenox-fast_track-option1-150000",
+      "family": "fast_track",
+      "option": 1,
+      "size": 150000,
+      "price": 788,
+      "activation": 0,
+      "drawdown": "intraday_trailing",
+      "drawdown_usd": 5500,
+      "platform": "Rithmic",
+      "payout_cap": null,
+      "profit_target": null
+    },
+    {
+      "id": "bulenox-fast_track-option2-25000",
+      "family": "fast_track",
+      "option": 2,
+      "size": 25000,
+      "price": 338,
+      "activation": 0,
+      "drawdown": "end_of_day",
+      "drawdown_usd": 1000,
+      "platform": "Rithmic",
+      "payout_cap": null,
+      "profit_target": null
+    },
+    {
+      "id": "bulenox-fast_track-option2-50000",
+      "family": "fast_track",
+      "option": 2,
+      "size": 50000,
+      "price": 488,
+      "activation": 0,
+      "drawdown": "end_of_day",
+      "drawdown_usd": 2000,
+      "platform": "Rithmic",
+      "payout_cap": null,
+      "profit_target": null
+    },
+    {
+      "id": "bulenox-fast_track-option2-100000",
+      "family": "fast_track",
+      "option": 2,
+      "size": 100000,
+      "price": 648,
+      "activation": 0,
+      "drawdown": "end_of_day",
+      "drawdown_usd": 4000,
+      "platform": "Rithmic",
+      "payout_cap": null,
+      "profit_target": null
+    },
+    {
+      "id": "bulenox-fast_track-option2-150000",
+      "family": "fast_track",
+      "option": 2,
+      "size": 150000,
+      "price": 788,
+      "activation": 0,
+      "drawdown": "end_of_day",
+      "drawdown_usd": 5500,
+      "platform": "Rithmic",
+      "payout_cap": null,
+      "profit_target": null
+    },
+    {
+      "id": "bulenox-momentum-option1-25000",
+      "family": "momentum",
+      "option": 1,
+      "size": 25000,
+      "price": 94,
+      "activation": 0,
+      "drawdown": "intraday_trailing",
+      "drawdown_usd": 1000,
+      "platform": "Rithmic",
+      "payout_cap": null,
+      "profit_target": 1500
+    },
+    {
+      "id": "bulenox-momentum-option1-50000",
+      "family": "momentum",
+      "option": 1,
+      "size": 50000,
+      "price": 143,
+      "activation": 0,
+      "drawdown": "intraday_trailing",
+      "drawdown_usd": 2000,
+      "platform": "Rithmic",
+      "payout_cap": null,
+      "profit_target": 3000
+    },
+    {
+      "id": "bulenox-momentum-option1-100000",
+      "family": "momentum",
+      "option": 1,
+      "size": 100000,
+      "price": 248,
+      "activation": 0,
+      "drawdown": "intraday_trailing",
+      "drawdown_usd": 3000,
+      "platform": "Rithmic",
+      "payout_cap": null,
+      "profit_target": 6000
+    },
+    {
+      "id": "bulenox-momentum-option1-150000",
+      "family": "momentum",
+      "option": 1,
+      "size": 150000,
+      "price": 358,
+      "activation": 0,
+      "drawdown": "intraday_trailing",
+      "drawdown_usd": 4500,
+      "platform": "Rithmic",
+      "payout_cap": null,
+      "profit_target": 9000
+    },
+    {
+      "id": "bulenox-momentum-option2-25000",
+      "family": "momentum",
+      "option": 2,
+      "size": 25000,
+      "price": 94,
+      "activation": 0,
+      "drawdown": "end_of_day",
+      "drawdown_usd": 1000,
+      "platform": "Rithmic",
+      "payout_cap": null,
+      "profit_target": 1500
+    },
+    {
+      "id": "bulenox-momentum-option2-50000",
+      "family": "momentum",
+      "option": 2,
+      "size": 50000,
+      "price": 143,
+      "activation": 0,
+      "drawdown": "end_of_day",
+      "drawdown_usd": 2000,
+      "platform": "Rithmic",
+      "payout_cap": null,
+      "profit_target": 3000
+    },
+    {
+      "id": "bulenox-momentum-option2-100000",
+      "family": "momentum",
+      "option": 2,
+      "size": 100000,
+      "price": 248,
+      "activation": 0,
+      "drawdown": "end_of_day",
+      "drawdown_usd": 3000,
+      "platform": "Rithmic",
+      "payout_cap": null,
+      "profit_target": 6000
+    },
+    {
+      "id": "bulenox-momentum-option2-150000",
+      "family": "momentum",
+      "option": 2,
+      "size": 150000,
+      "price": 358,
+      "activation": 0,
+      "drawdown": "end_of_day",
+      "drawdown_usd": 4500,
+      "platform": "Rithmic",
+      "payout_cap": null,
+      "profit_target": 9000
+    }
+  ],
+  "offers": [
+    {
+      "id": "kling89",
+      "code": "kling89",
+      "percent": 89,
+      "families": [
+        "qualification"
+      ],
+      "options": [
+        1
+      ],
+      "valid_through_date": "2026-12-31",
+      "expires_at": "2027-01-01T00:00:00+01:00",
+      "expiry_timezone": "Europe/Berlin",
+      "expiry_policy": "conservative_unconfirmed_time",
+      "source": "user_supplied_affiliate_dashboard_screenshot_2026-12-15",
+      "requires_code": true,
+      "requires_affiliate_link": "unverified",
+      "checkout_verified": false
+    },
+    {
+      "id": "kling75",
+      "code": "kling75",
+      "percent": 75,
+      "families": [
+        "qualification"
+      ],
+      "options": [
+        2
+      ],
+      "valid_through_date": "2026-12-31",
+      "expires_at": "2027-01-01T00:00:00+01:00",
+      "expiry_timezone": "Europe/Berlin",
+      "expiry_policy": "conservative_unconfirmed_time",
+      "source": "user_supplied_affiliate_dashboard_screenshot_2026-12-15",
+      "requires_code": true,
+      "requires_affiliate_link": "unverified",
+      "checkout_verified": false
+    },
+    {
+      "id": "kling45",
+      "code": "kling45",
+      "percent": 45,
+      "families": [
+        "qualification"
+      ],
+      "options": [
+        1,
+        2
+      ],
+      "valid_through_date": "2026-12-31",
+      "expires_at": "2027-01-01T00:00:00+01:00",
+      "expiry_timezone": "Europe/Berlin",
+      "expiry_policy": "conservative_unconfirmed_time",
+      "source": "user_supplied_affiliate_dashboard_screenshot_2026-12-15",
+      "requires_code": true,
+      "requires_affiliate_link": "unverified",
+      "checkout_verified": false
+    },
+    {
+      "id": "kling-fast",
+      "code": "kling",
+      "percent": 40,
+      "families": [
+        "fast_track"
+      ],
+      "options": [
+        1,
+        2
+      ],
+      "valid_through_date": "2026-12-31",
+      "expires_at": "2027-01-01T00:00:00+01:00",
+      "expiry_timezone": "Europe/Berlin",
+      "expiry_policy": "conservative_unconfirmed_time",
+      "source": "user_supplied_affiliate_dashboard_screenshot_2026-12-15",
+      "requires_code": true,
+      "requires_affiliate_link": "unverified",
+      "checkout_verified": false
+    },
+    {
+      "id": "kling-momentum2",
+      "code": "kling",
+      "percent": 30,
+      "families": [
+        "momentum"
+      ],
+      "options": [
+        2
+      ],
+      "valid_through_date": "2026-12-31",
+      "expires_at": "2027-01-01T00:00:00+01:00",
+      "expiry_timezone": "Europe/Berlin",
+      "expiry_policy": "conservative_unconfirmed_time",
+      "source": "user_supplied_affiliate_dashboard_screenshot_2026-12-15",
+      "requires_code": true,
+      "requires_affiliate_link": "unverified",
+      "checkout_verified": false
+    },
+    {
+      "id": "kling-qualification1",
+      "code": "kling",
+      "percent": 89,
+      "families": [
+        "qualification"
+      ],
+      "options": [
+        1
+      ],
+      "valid_through_date": "2026-12-31",
+      "expires_at": "2027-01-01T00:00:00+01:00",
+      "expiry_timezone": "Europe/Berlin",
+      "expiry_policy": "conservative_unconfirmed_time",
+      "source": "user_supplied_affiliate_dashboard_screenshot_2026-12-15",
+      "requires_code": true,
+      "requires_affiliate_link": "unverified",
+      "checkout_verified": false
+    },
+    {
+      "id": "kling-qualification2",
+      "code": "kling",
+      "percent": 75,
+      "families": [
+        "qualification"
+      ],
+      "options": [
+        2
+      ],
+      "valid_through_date": "2026-12-31",
+      "expires_at": "2027-01-01T00:00:00+01:00",
+      "expiry_timezone": "Europe/Berlin",
+      "expiry_policy": "conservative_unconfirmed_time",
+      "source": "user_supplied_affiliate_dashboard_screenshot_2026-12-15",
+      "requires_code": true,
+      "requires_affiliate_link": "unverified",
+      "checkout_verified": false
+    },
+    {
+      "id": "kling-momentum1",
+      "code": "kling",
+      "percent_min": 35,
+      "percent_max": 61,
+      "families": [
+        "momentum"
+      ],
+      "options": [
+        1
+      ],
+      "valid_through_date": "2026-12-31",
+      "expires_at": "2027-01-01T00:00:00+01:00",
+      "expiry_timezone": "Europe/Berlin",
+      "expiry_policy": "conservative_unconfirmed_time",
+      "source": "user_supplied_affiliate_dashboard_screenshot_2026-12-15",
+      "requires_code": true,
+      "requires_affiliate_link": "unverified",
+      "checkout_verified": false
+    }
+  ]
+}
