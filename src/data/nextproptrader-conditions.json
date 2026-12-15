@@ -143,7 +143,20 @@
       "source": "https://nextproptrader.com/de"
     }
   ],
-  "offers": [],
+  "offers": [
+    {
+      "id": "nxt-partner-tgf10",
+      "code": "TGF10",
+      "percent": 10,
+      "scope": "futures_evaluation",
+      "permanent": true,
+      "expires_at": null,
+      "source": "partner_information_supplied_by_owner_2026-12-15",
+      "affiliate_url": "https://nextproptrader.com/partner/kling",
+      "status": "partner_reported_active",
+      "checkout_verified": false
+    }
+  ],
   "sources": [
     "https://nextproptrader.com/de",
     "https://nextproptrader.com/de/faq?category=npt-kb-evaluation",
@@ -151,6 +164,8 @@
   ],
   "notes": [
     "95 EUR funded fee is monthly, not a one-time activation fee; one monthly fee covers up to five active funded accounts per trader.",
-    "No affiliate-specific discount has been verified; none shown."
-  ]
+    "Permanent partner code TGF10: 10% as reported by partner; use own partner landing page.",
+    "Temporary campaigns are announced by email and should be updated separately after verification."
+  ],
+  "promotion_update_source": "NextPropTrader partner emails; temporary promotions should only replace baseline after verification"
 }
