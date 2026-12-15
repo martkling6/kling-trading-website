@@ -1,0 +1,251 @@
+{
+  "status": "PREPARED_NOT_ACTIVATED",
+  "productionDomain": "https://www.kling-trading.de",
+  "preparedAt": "2026-12-14",
+  "stagingIndexing": "noindex + robots disallow remains",
+  "productionUrlMap": {
+    "index.html": "/",
+    "vergleich.html": "/anbietervergleich2027",
+    "anbieter.html": "/anbieter",
+    "wissen.html": "/wissen",
+    "blog.html": "/blog",
+    "bookmap.html": "/bookmap",
+    "bulenox.html": "/bulenox",
+    "4proptrader.html": "/4proptrader",
+    "the-trading-pit.html": "/the-trading-pit",
+    "apextraderfunding.html": "/apextraderfunding",
+    "nextproptrader.html": "/nextproptrader",
+    "the5ers.html": "/th5ers",
+    "ftmo.html": "/ftmo",
+    "post-topstepx-plattform.html": "/post/topstepx-plattform",
+    "post-der-trailing-drawdown.html": "/post/der-trailing-drawdown",
+    "post-prop-trading-steuern.html": "/post/prop-trading-steuern",
+    "post-so-meisterst-du-die-neuen-trading-regeln-mit-the-trading-pit.html": "/post/so-meisterst-du-die-neuen-trading-regeln-mit-the-trading-pit",
+    "post-einf%C3%BChrung-in-0dte-optionen.html": "/post/einf%C3%BChrung-in-0dte-optionen",
+    "anbietervergleich2027.html": "/anbietervergleich2027",
+    "was-ist-proptrading.html": "/was-ist-proptrading",
+    "die-richtige-proptrading-firma.html": "/die-richtige-proptrading-firma",
+    "impressum.html": "/impressum",
+    "datenschutz.html": "/datenschutz",
+    "risikohinweis.html": "/risikohinweis",
+    "post-einfuehrung-in-0dte-optionen.html": "/post/einf%C3%BChrung-in-0dte-optionen"
+  },
+  "pageTargets": [
+    {
+      "file": "4proptrader.html",
+      "targetPath": "/4proptrader",
+      "canonical": "https://www.kling-trading.de/4proptrader",
+      "status": "planned"
+    },
+    {
+      "file": "anbieter.html",
+      "targetPath": "/anbieter",
+      "canonical": "https://www.kling-trading.de/anbieter",
+      "status": "planned"
+    },
+    {
+      "file": "anbietervergleich2027.html",
+      "targetPath": "/anbietervergleich2027",
+      "canonical": "https://www.kling-trading.de/anbietervergleich2027",
+      "status": "planned"
+    },
+    {
+      "file": "apextraderfunding.html",
+      "targetPath": "/apextraderfunding",
+      "canonical": "https://www.kling-trading.de/apextraderfunding",
+      "status": "planned"
+    },
+    {
+      "file": "blog.html",
+      "targetPath": "/blog",
+      "canonical": "https://www.kling-trading.de/blog",
+      "status": "planned"
+    },
+    {
+      "file": "bookmap.html",
+      "targetPath": "/bookmap",
+      "canonical": "https://www.kling-trading.de/bookmap",
+      "status": "planned"
+    },
+    {
+      "file": "bulenox.html",
+      "targetPath": "/bulenox",
+      "canonical": "https://www.kling-trading.de/bulenox",
+      "status": "planned"
+    },
+    {
+      "file": "datenschutz.html",
+      "targetPath": "/datenschutz",
+      "canonical": "https://www.kling-trading.de/datenschutz",
+      "status": "planned"
+    },
+    {
+      "file": "die-richtige-proptrading-firma.html",
+      "targetPath": "/die-richtige-proptrading-firma",
+      "canonical": "https://www.kling-trading.de/die-richtige-proptrading-firma",
+      "status": "planned"
+    },
+    {
+      "file": "ftmo.html",
+      "targetPath": "/ftmo",
+      "canonical": "https://www.kling-trading.de/ftmo",
+      "status": "planned"
+    },
+    {
+      "file": "impressum.html",
+      "targetPath": "/impressum",
+      "canonical": "https://www.kling-trading.de/impressum",
+      "status": "planned"
+    },
+    {
+      "file": "index.html",
+      "targetPath": "/",
+      "canonical": "https://www.kling-trading.de/",
+      "status": "planned"
+    },
+    {
+      "file": "nextproptrader.html",
+      "targetPath": "/nextproptrader",
+      "canonical": "https://www.kling-trading.de/nextproptrader",
+      "status": "planned"
+    },
+    {
+      "file": "post-der-trailing-drawdown.html",
+      "targetPath": "/post/der-trailing-drawdown",
+      "canonical": "https://www.kling-trading.de/post/der-trailing-drawdown",
+      "status": "planned"
+    },
+    {
+      "file": "post-einf%C3%BChrung-in-0dte-optionen.html",
+      "targetPath": "/post/einf%C3%BChrung-in-0dte-optionen",
+      "canonical": "https://www.kling-trading.de/post/einf%C3%BChrung-in-0dte-optionen",
+      "status": "planned"
+    },
+    {
+      "file": "post-einfuehrung-in-0dte-optionen.html",
+      "targetPath": "/post/einf%C3%BChrung-in-0dte-optionen",
+      "canonical": "https://www.kling-trading.de/post/einf%C3%BChrung-in-0dte-optionen",
+      "status": "planned"
+    },
+    {
+      "file": "post-prop-trading-steuern.html",
+      "targetPath": "/post/prop-trading-steuern",
+      "canonical": "https://www.kling-trading.de/post/prop-trading-steuern",
+      "status": "planned"
+    },
+    {
+      "file": "post-so-meisterst-du-die-neuen-trading-regeln-mit-the-trading-pit.html",
+      "targetPath": "/post/so-meisterst-du-die-neuen-trading-regeln-mit-the-trading-pit",
+      "canonical": "https://www.kling-trading.de/post/so-meisterst-du-die-neuen-trading-regeln-mit-the-trading-pit",
+      "status": "planned"
+    },
+    {
+      "file": "post-topstepx-plattform.html",
+      "targetPath": "/post/topstepx-plattform",
+      "canonical": "https://www.kling-trading.de/post/topstepx-plattform",
+      "status": "planned"
+    },
+    {
+      "file": "risikohinweis.html",
+      "targetPath": "/risikohinweis",
+      "canonical": "https://www.kling-trading.de/risikohinweis",
+      "status": "planned"
+    },
+    {
+      "file": "the-trading-pit.html",
+      "targetPath": "/the-trading-pit",
+      "canonical": "https://www.kling-trading.de/the-trading-pit",
+      "status": "planned"
+    },
+    {
+      "file": "the5ers.html",
+      "targetPath": "/th5ers",
+      "canonical": "https://www.kling-trading.de/th5ers",
+      "status": "planned"
+    },
+    {
+      "file": "vergleich.html",
+      "targetPath": "/anbietervergleich2027",
+      "canonical": "https://www.kling-trading.de/anbietervergleich2027",
+      "status": "planned"
+    },
+    {
+      "file": "was-ist-proptrading.html",
+      "targetPath": "/was-ist-proptrading",
+      "canonical": "https://www.kling-trading.de/was-ist-proptrading",
+      "status": "planned"
+    },
+    {
+      "file": "wissen.html",
+      "targetPath": "/wissen",
+      "canonical": "https://www.kling-trading.de/wissen",
+      "status": "planned"
+    }
+  ],
+  "duplicatePageGroups": [
+    {
+      "files": [
+        "vergleich.html",
+        "anbietervergleich2027.html"
+      ],
+      "canonical": "/anbietervergleich2027"
+    },
+    {
+      "files": [
+        "post-einf%C3%BChrung-in-0dte-optionen.html",
+        "post-einfuehrung-in-0dte-optionen.html"
+      ],
+      "canonical": "/post/einf%C3%BChrung-in-0dte-optionen"
+    }
+  ],
+  "redirectsToValidateAtCutover": [
+    {
+      "from": "/anbietervergleich2025",
+      "to": "/anbietervergleich2027",
+      "code": 301,
+      "verifyOriginal": true
+    },
+    {
+      "from": "/vergleich",
+      "to": "/anbietervergleich2027",
+      "code": 301,
+      "verifyOriginal": true
+    },
+    {
+      "from": "/the5ers",
+      "to": "/th5ers",
+      "code": 301,
+      "verifyOriginal": true
+    },
+    {
+      "from": "/post/einfuehrung-in-0dte-optionen",
+      "to": "/post/einf%C3%BChrung-in-0dte-optionen",
+      "code": 301,
+      "verifyOriginal": true
+    }
+  ],
+  "canonicalPolicy": "Set one self-referencing canonical for each final production URL only at cutover. No canonical pointing staging to production before route parity.",
+  "sitemapDraftFile": "sitemap-production-DRAFT.xml",
+  "sitemapUniqueUrls": 23,
+  "cutoverChecklist": [
+    "Verify all historical production URLs from original Wix SEO/page list and search console",
+    "Confirm headless hosting can serve extensionless paths and /post/ routes; configure routing or server-side redirects before switching domain",
+    "Verify 301 responses and no loops for old paths",
+    "Publish production sitemap.xml from draft after route tests",
+    "Change robots.txt to allow intended crawling and remove noindex only when production live",
+    "Insert canonical tags pointing to final production URLs only",
+    "Check each production URL 200, canonical, sitemap entry and internal navigation",
+    "Verify consent/cookie behavior and legal review",
+    "Manually test each affiliate referral link",
+    "Connect domain only with user approval",
+    "Submit sitemap to Google Search Console and monitor crawl errors"
+  ],
+  "notes": [
+    "Original URL map is inherited from earlier migration plan; several paths still require confirmation against source",
+    "Preserve article publication dates",
+    "Do not alter live Wix Classic site or domain",
+    "Do not enable indexing in preview"
+  ]
+}
+
+Before your final reply: if this result confirms the requested website edit has finished and is published (including a read-only check after the edit), and you have not yet refreshed the preview for this latest edit, call WixSitePanel once with the same selected site ID, name and its actual live or preview URL to show the updated site. Do this even if the URL is unchanged or a preview is already open. Do not ask the user to refresh. Do not open a preview for failed, pending or draft-only edits, unrelated account changes, an unverified URL, or a standalone read with no requested edit. Never claim the preview was refreshed unless this tool call succeeds.
