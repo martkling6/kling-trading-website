@@ -41,7 +41,7 @@
       "price": 79,
       "activation": 0,
       "currency": "EUR",
-      "drawdown": "static",
+      "drawdown": "end_of_day",
       "drawdown_usd": 1000,
       "profit_target": 1000,
       "profit_target_phase2": null,
@@ -58,7 +58,10 @@
       ],
       "market": "CFD/Forex",
       "promo_price_on_official_site": false,
-      "price_reference": "https://ftmo.com/de/1-step-challenge/"
+      "price_reference": "https://ftmo.com/de/1-step-challenge/",
+      "consistency_percent": 50,
+      "consistency_rule": "Best trading day must not exceed 50% of total net profit for new accounts ordered on or after 2026-10-05; earlier accounts may use Best Day Rule",
+      "drawdown_rule": "End-of-day trailing based on highest end-of-day balance; equity must not breach limit intraday"
     },
     {
       "id": "ftmo-2step-25000",
@@ -97,7 +100,7 @@
       "price": 199,
       "activation": 0,
       "currency": "EUR",
-      "drawdown": "static",
+      "drawdown": "end_of_day",
       "drawdown_usd": 2500,
       "profit_target": 2500,
       "profit_target_phase2": null,
@@ -114,7 +117,10 @@
       ],
       "market": "CFD/Forex",
       "promo_price_on_official_site": false,
-      "price_reference": "https://ftmo.com/de/1-step-challenge/"
+      "price_reference": "https://ftmo.com/de/1-step-challenge/",
+      "consistency_percent": 50,
+      "consistency_rule": "Best trading day must not exceed 50% of total net profit for new accounts ordered on or after 2026-10-05; earlier accounts may use Best Day Rule",
+      "drawdown_rule": "End-of-day trailing based on highest end-of-day balance; equity must not breach limit intraday"
     },
     {
       "id": "ftmo-2step-50000",
@@ -153,7 +159,7 @@
       "price": 319,
       "activation": 0,
       "currency": "EUR",
-      "drawdown": "static",
+      "drawdown": "end_of_day",
       "drawdown_usd": 5000,
       "profit_target": 5000,
       "profit_target_phase2": null,
@@ -170,7 +176,10 @@
       ],
       "market": "CFD/Forex",
       "promo_price_on_official_site": false,
-      "price_reference": "https://ftmo.com/de/1-step-challenge/"
+      "price_reference": "https://ftmo.com/de/1-step-challenge/",
+      "consistency_percent": 50,
+      "consistency_rule": "Best trading day must not exceed 50% of total net profit for new accounts ordered on or after 2026-10-05; earlier accounts may use Best Day Rule",
+      "drawdown_rule": "End-of-day trailing based on highest end-of-day balance; equity must not breach limit intraday"
     },
     {
       "id": "ftmo-2step-100000",
@@ -209,7 +218,7 @@
       "price": 399,
       "activation": 0,
       "currency": "EUR",
-      "drawdown": "static",
+      "drawdown": "end_of_day",
       "drawdown_usd": 10000,
       "profit_target": 10000,
       "profit_target_phase2": null,
@@ -226,7 +235,10 @@
       ],
       "market": "CFD/Forex",
       "promo_price_on_official_site": true,
-      "price_reference": "https://ftmo.com/de/1-step-challenge/"
+      "price_reference": "https://ftmo.com/de/1-step-challenge/",
+      "consistency_percent": 50,
+      "consistency_rule": "Best trading day must not exceed 50% of total net profit for new accounts ordered on or after 2026-10-05; earlier accounts may use Best Day Rule",
+      "drawdown_rule": "End-of-day trailing based on highest end-of-day balance; equity must not breach limit intraday"
     },
     {
       "id": "ftmo-2step-200000",
@@ -265,7 +277,7 @@
       "price": 999,
       "activation": 0,
       "currency": "EUR",
-      "drawdown": "static",
+      "drawdown": "end_of_day",
       "drawdown_usd": 20000,
       "profit_target": 20000,
       "profit_target_phase2": null,
@@ -282,7 +294,10 @@
       ],
       "market": "CFD/Forex",
       "promo_price_on_official_site": false,
-      "price_reference": "https://ftmo.com/de/1-step-challenge/"
+      "price_reference": "https://ftmo.com/de/1-step-challenge/",
+      "consistency_percent": 50,
+      "consistency_rule": "Best trading day must not exceed 50% of total net profit for new accounts ordered on or after 2026-10-05; earlier accounts may use Best Day Rule",
+      "drawdown_rule": "End-of-day trailing based on highest end-of-day balance; equity must not breach limit intraday"
     }
   ],
   "offers": [],
@@ -294,6 +309,7 @@
   "notes": [
     "Prices are official currently displayed amounts; 100k has website sale prices, not an affiliate-specific coupon.",
     "2-Step initial fee is refundable after first reward request; 1-Step non-refundable.",
-    "CFD/Forex and Futures should not be conflated."
+    "CFD/Forex and Futures should not be conflated.",
+    "1-Step drawdown corrected to end-of-day trailing and consistency rule clarified using official FTMO trading objectives and October 2026 update: https://ftmo.com/en/trading-objectives/ ; https://ftmo.com/blog/introducing-the-1-step-ftmo-challenge/"
   ]
 }
