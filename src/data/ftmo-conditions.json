@@ -30,7 +30,28 @@
       ],
       "market": "CFD/Forex",
       "promo_price_on_official_site": false,
-      "price_reference": "https://ftmo.com/de/2-step-challenge/"
+      "price_reference": "https://ftmo.com/de/2-step-challenge/",
+      "payout_cap": null,
+      "payout_cap_rule": "Keine allgemeine kontoabhängige Auszahlungshöchstgrenze in der offiziellen FTMO-FAQ genannt; Limits einzelner Auszahlungsmethoden gelten",
+      "payout_min_usd": 20,
+      "payout_min_by_method_usd": {
+        "bank_transfer": 20,
+        "visa_direct_mastercard_send": 20,
+        "crypto": 50,
+        "skrill": null
+      },
+      "payout_method_limits_usd": {
+        "visa_direct_mastercard_send": 20000,
+        "skrill": 3000
+      },
+      "payout_earliest_request_days_after_first_trade": 14,
+      "payout_review_business_days": "1–2",
+      "payout_transfer_business_days_after_invoice": "1–2",
+      "payout_conditions": "Reward-Antrag ab Tag 14 nach dem ersten Trade auf dem FTMO Account; vor Antrag alle offenen Positionen und Pending Orders schließen; Handelsziele und Vertragsbedingungen einhalten.",
+      "payout_source": "https://ftmo.com/de/faq/wie-kann-ich-meine-belohnung-erhalten/",
+      "payout_fee_usd": 0,
+      "profit_split_upgrade_percent": 90,
+      "profit_split_upgrade_condition": "Scaling Plan oder Premium Programme"
     },
     {
       "id": "ftmo-1step-10000",
@@ -61,7 +82,28 @@
       "price_reference": "https://ftmo.com/de/1-step-challenge/",
       "consistency_percent": 50,
       "consistency_rule": "Best trading day must not exceed 50% of total net profit for new accounts ordered on or after 2026-10-05; earlier accounts may use Best Day Rule",
-      "drawdown_rule": "End-of-day trailing based on highest end-of-day balance; equity must not breach limit intraday"
+      "drawdown_rule": "End-of-day trailing based on highest end-of-day balance; equity must not breach limit intraday",
+      "payout_cap": null,
+      "payout_cap_rule": "Keine allgemeine kontoabhängige Auszahlungshöchstgrenze in der offiziellen FTMO-FAQ genannt; Limits einzelner Auszahlungsmethoden gelten",
+      "payout_min_usd": 20,
+      "payout_min_by_method_usd": {
+        "bank_transfer": 20,
+        "visa_direct_mastercard_send": 20,
+        "crypto": 50,
+        "skrill": null
+      },
+      "payout_method_limits_usd": {
+        "visa_direct_mastercard_send": 20000,
+        "skrill": 3000
+      },
+      "payout_earliest_request_days_after_first_trade": 14,
+      "payout_review_business_days": "1–2",
+      "payout_transfer_business_days_after_invoice": "1–2",
+      "payout_conditions": "Reward-Antrag ab Tag 14 nach dem ersten Trade auf dem FTMO Account; vor Antrag alle offenen Positionen und Pending Orders schließen; Handelsziele und Vertragsbedingungen einhalten.",
+      "payout_source": "https://ftmo.com/de/faq/wie-kann-ich-meine-belohnung-erhalten/",
+      "payout_fee_usd": 0,
+      "profit_split_upgrade_percent": null,
+      "profit_split_upgrade_condition": null
     },
     {
       "id": "ftmo-2step-25000",
@@ -89,7 +131,28 @@
       ],
       "market": "CFD/Forex",
       "promo_price_on_official_site": false,
-      "price_reference": "https://ftmo.com/de/2-step-challenge/"
+      "price_reference": "https://ftmo.com/de/2-step-challenge/",
+      "payout_cap": null,
+      "payout_cap_rule": "Keine allgemeine kontoabhängige Auszahlungshöchstgrenze in der offiziellen FTMO-FAQ genannt; Limits einzelner Auszahlungsmethoden gelten",
+      "payout_min_usd": 20,
+      "payout_min_by_method_usd": {
+        "bank_transfer": 20,
+        "visa_direct_mastercard_send": 20,
+        "crypto": 50,
+        "skrill": null
+      },
+      "payout_method_limits_usd": {
+        "visa_direct_mastercard_send": 20000,
+        "skrill": 3000
+      },
+      "payout_earliest_request_days_after_first_trade": 14,
+      "payout_review_business_days": "1–2",
+      "payout_transfer_business_days_after_invoice": "1–2",
+      "payout_conditions": "Reward-Antrag ab Tag 14 nach dem ersten Trade auf dem FTMO Account; vor Antrag alle offenen Positionen und Pending Orders schließen; Handelsziele und Vertragsbedingungen einhalten.",
+      "payout_source": "https://ftmo.com/de/faq/wie-kann-ich-meine-belohnung-erhalten/",
+      "payout_fee_usd": 0,
+      "profit_split_upgrade_percent": 90,
+      "profit_split_upgrade_condition": "Scaling Plan oder Premium Programme"
     },
     {
       "id": "ftmo-1step-25000",
@@ -120,7 +183,28 @@
       "price_reference": "https://ftmo.com/de/1-step-challenge/",
       "consistency_percent": 50,
       "consistency_rule": "Best trading day must not exceed 50% of total net profit for new accounts ordered on or after 2026-10-05; earlier accounts may use Best Day Rule",
-      "drawdown_rule": "End-of-day trailing based on highest end-of-day balance; equity must not breach limit intraday"
+      "drawdown_rule": "End-of-day trailing based on highest end-of-day balance; equity must not breach limit intraday",
+      "payout_cap": null,
+      "payout_cap_rule": "Keine allgemeine kontoabhängige Auszahlungshöchstgrenze in der offiziellen FTMO-FAQ genannt; Limits einzelner Auszahlungsmethoden gelten",
+      "payout_min_usd": 20,
+      "payout_min_by_method_usd": {
+        "bank_transfer": 20,
+        "visa_direct_mastercard_send": 20,
+        "crypto": 50,
+        "skrill": null
+      },
+      "payout_method_limits_usd": {
+        "visa_direct_mastercard_send": 20000,
+        "skrill": 3000
+      },
+      "payout_earliest_request_days_after_first_trade": 14,
+      "payout_review_business_days": "1–2",
+      "payout_transfer_business_days_after_invoice": "1–2",
+      "payout_conditions": "Reward-Antrag ab Tag 14 nach dem ersten Trade auf dem FTMO Account; vor Antrag alle offenen Positionen und Pending Orders schließen; Handelsziele und Vertragsbedingungen einhalten.",
+      "payout_source": "https://ftmo.com/de/faq/wie-kann-ich-meine-belohnung-erhalten/",
+      "payout_fee_usd": 0,
+      "profit_split_upgrade_percent": null,
+      "profit_split_upgrade_condition": null
     },
     {
       "id": "ftmo-2step-50000",
@@ -148,7 +232,28 @@
       ],
       "market": "CFD/Forex",
       "promo_price_on_official_site": false,
-      "price_reference": "https://ftmo.com/de/2-step-challenge/"
+      "price_reference": "https://ftmo.com/de/2-step-challenge/",
+      "payout_cap": null,
+      "payout_cap_rule": "Keine allgemeine kontoabhängige Auszahlungshöchstgrenze in der offiziellen FTMO-FAQ genannt; Limits einzelner Auszahlungsmethoden gelten",
+      "payout_min_usd": 20,
+      "payout_min_by_method_usd": {
+        "bank_transfer": 20,
+        "visa_direct_mastercard_send": 20,
+        "crypto": 50,
+        "skrill": null
+      },
+      "payout_method_limits_usd": {
+        "visa_direct_mastercard_send": 20000,
+        "skrill": 3000
+      },
+      "payout_earliest_request_days_after_first_trade": 14,
+      "payout_review_business_days": "1–2",
+      "payout_transfer_business_days_after_invoice": "1–2",
+      "payout_conditions": "Reward-Antrag ab Tag 14 nach dem ersten Trade auf dem FTMO Account; vor Antrag alle offenen Positionen und Pending Orders schließen; Handelsziele und Vertragsbedingungen einhalten.",
+      "payout_source": "https://ftmo.com/de/faq/wie-kann-ich-meine-belohnung-erhalten/",
+      "payout_fee_usd": 0,
+      "profit_split_upgrade_percent": 90,
+      "profit_split_upgrade_condition": "Scaling Plan oder Premium Programme"
     },
     {
       "id": "ftmo-1step-50000",
@@ -179,7 +284,28 @@
       "price_reference": "https://ftmo.com/de/1-step-challenge/",
       "consistency_percent": 50,
       "consistency_rule": "Best trading day must not exceed 50% of total net profit for new accounts ordered on or after 2026-10-05; earlier accounts may use Best Day Rule",
-      "drawdown_rule": "End-of-day trailing based on highest end-of-day balance; equity must not breach limit intraday"
+      "drawdown_rule": "End-of-day trailing based on highest end-of-day balance; equity must not breach limit intraday",
+      "payout_cap": null,
+      "payout_cap_rule": "Keine allgemeine kontoabhängige Auszahlungshöchstgrenze in der offiziellen FTMO-FAQ genannt; Limits einzelner Auszahlungsmethoden gelten",
+      "payout_min_usd": 20,
+      "payout_min_by_method_usd": {
+        "bank_transfer": 20,
+        "visa_direct_mastercard_send": 20,
+        "crypto": 50,
+        "skrill": null
+      },
+      "payout_method_limits_usd": {
+        "visa_direct_mastercard_send": 20000,
+        "skrill": 3000
+      },
+      "payout_earliest_request_days_after_first_trade": 14,
+      "payout_review_business_days": "1–2",
+      "payout_transfer_business_days_after_invoice": "1–2",
+      "payout_conditions": "Reward-Antrag ab Tag 14 nach dem ersten Trade auf dem FTMO Account; vor Antrag alle offenen Positionen und Pending Orders schließen; Handelsziele und Vertragsbedingungen einhalten.",
+      "payout_source": "https://ftmo.com/de/faq/wie-kann-ich-meine-belohnung-erhalten/",
+      "payout_fee_usd": 0,
+      "profit_split_upgrade_percent": null,
+      "profit_split_upgrade_condition": null
     },
     {
       "id": "ftmo-2step-100000",
@@ -207,7 +333,28 @@
       ],
       "market": "CFD/Forex",
       "promo_price_on_official_site": true,
-      "price_reference": "https://ftmo.com/de/2-step-challenge/"
+      "price_reference": "https://ftmo.com/de/2-step-challenge/",
+      "payout_cap": null,
+      "payout_cap_rule": "Keine allgemeine kontoabhängige Auszahlungshöchstgrenze in der offiziellen FTMO-FAQ genannt; Limits einzelner Auszahlungsmethoden gelten",
+      "payout_min_usd": 20,
+      "payout_min_by_method_usd": {
+        "bank_transfer": 20,
+        "visa_direct_mastercard_send": 20,
+        "crypto": 50,
+        "skrill": null
+      },
+      "payout_method_limits_usd": {
+        "visa_direct_mastercard_send": 20000,
+        "skrill": 3000
+      },
+      "payout_earliest_request_days_after_first_trade": 14,
+      "payout_review_business_days": "1–2",
+      "payout_transfer_business_days_after_invoice": "1–2",
+      "payout_conditions": "Reward-Antrag ab Tag 14 nach dem ersten Trade auf dem FTMO Account; vor Antrag alle offenen Positionen und Pending Orders schließen; Handelsziele und Vertragsbedingungen einhalten.",
+      "payout_source": "https://ftmo.com/de/faq/wie-kann-ich-meine-belohnung-erhalten/",
+      "payout_fee_usd": 0,
+      "profit_split_upgrade_percent": 90,
+      "profit_split_upgrade_condition": "Scaling Plan oder Premium Programme"
     },
     {
       "id": "ftmo-1step-100000",
@@ -238,7 +385,28 @@
       "price_reference": "https://ftmo.com/de/1-step-challenge/",
       "consistency_percent": 50,
       "consistency_rule": "Best trading day must not exceed 50% of total net profit for new accounts ordered on or after 2026-10-05; earlier accounts may use Best Day Rule",
-      "drawdown_rule": "End-of-day trailing based on highest end-of-day balance; equity must not breach limit intraday"
+      "drawdown_rule": "End-of-day trailing based on highest end-of-day balance; equity must not breach limit intraday",
+      "payout_cap": null,
+      "payout_cap_rule": "Keine allgemeine kontoabhängige Auszahlungshöchstgrenze in der offiziellen FTMO-FAQ genannt; Limits einzelner Auszahlungsmethoden gelten",
+      "payout_min_usd": 20,
+      "payout_min_by_method_usd": {
+        "bank_transfer": 20,
+        "visa_direct_mastercard_send": 20,
+        "crypto": 50,
+        "skrill": null
+      },
+      "payout_method_limits_usd": {
+        "visa_direct_mastercard_send": 20000,
+        "skrill": 3000
+      },
+      "payout_earliest_request_days_after_first_trade": 14,
+      "payout_review_business_days": "1–2",
+      "payout_transfer_business_days_after_invoice": "1–2",
+      "payout_conditions": "Reward-Antrag ab Tag 14 nach dem ersten Trade auf dem FTMO Account; vor Antrag alle offenen Positionen und Pending Orders schließen; Handelsziele und Vertragsbedingungen einhalten.",
+      "payout_source": "https://ftmo.com/de/faq/wie-kann-ich-meine-belohnung-erhalten/",
+      "payout_fee_usd": 0,
+      "profit_split_upgrade_percent": null,
+      "profit_split_upgrade_condition": null
     },
     {
       "id": "ftmo-2step-200000",
@@ -266,7 +434,28 @@
       ],
       "market": "CFD/Forex",
       "promo_price_on_official_site": false,
-      "price_reference": "https://ftmo.com/de/2-step-challenge/"
+      "price_reference": "https://ftmo.com/de/2-step-challenge/",
+      "payout_cap": null,
+      "payout_cap_rule": "Keine allgemeine kontoabhängige Auszahlungshöchstgrenze in der offiziellen FTMO-FAQ genannt; Limits einzelner Auszahlungsmethoden gelten",
+      "payout_min_usd": 20,
+      "payout_min_by_method_usd": {
+        "bank_transfer": 20,
+        "visa_direct_mastercard_send": 20,
+        "crypto": 50,
+        "skrill": null
+      },
+      "payout_method_limits_usd": {
+        "visa_direct_mastercard_send": 20000,
+        "skrill": 3000
+      },
+      "payout_earliest_request_days_after_first_trade": 14,
+      "payout_review_business_days": "1–2",
+      "payout_transfer_business_days_after_invoice": "1–2",
+      "payout_conditions": "Reward-Antrag ab Tag 14 nach dem ersten Trade auf dem FTMO Account; vor Antrag alle offenen Positionen und Pending Orders schließen; Handelsziele und Vertragsbedingungen einhalten.",
+      "payout_source": "https://ftmo.com/de/faq/wie-kann-ich-meine-belohnung-erhalten/",
+      "payout_fee_usd": 0,
+      "profit_split_upgrade_percent": 90,
+      "profit_split_upgrade_condition": "Scaling Plan oder Premium Programme"
     },
     {
       "id": "ftmo-1step-200000",
@@ -297,7 +486,28 @@
       "price_reference": "https://ftmo.com/de/1-step-challenge/",
       "consistency_percent": 50,
       "consistency_rule": "Best trading day must not exceed 50% of total net profit for new accounts ordered on or after 2026-10-05; earlier accounts may use Best Day Rule",
-      "drawdown_rule": "End-of-day trailing based on highest end-of-day balance; equity must not breach limit intraday"
+      "drawdown_rule": "End-of-day trailing based on highest end-of-day balance; equity must not breach limit intraday",
+      "payout_cap": null,
+      "payout_cap_rule": "Keine allgemeine kontoabhängige Auszahlungshöchstgrenze in der offiziellen FTMO-FAQ genannt; Limits einzelner Auszahlungsmethoden gelten",
+      "payout_min_usd": 20,
+      "payout_min_by_method_usd": {
+        "bank_transfer": 20,
+        "visa_direct_mastercard_send": 20,
+        "crypto": 50,
+        "skrill": null
+      },
+      "payout_method_limits_usd": {
+        "visa_direct_mastercard_send": 20000,
+        "skrill": 3000
+      },
+      "payout_earliest_request_days_after_first_trade": 14,
+      "payout_review_business_days": "1–2",
+      "payout_transfer_business_days_after_invoice": "1–2",
+      "payout_conditions": "Reward-Antrag ab Tag 14 nach dem ersten Trade auf dem FTMO Account; vor Antrag alle offenen Positionen und Pending Orders schließen; Handelsziele und Vertragsbedingungen einhalten.",
+      "payout_source": "https://ftmo.com/de/faq/wie-kann-ich-meine-belohnung-erhalten/",
+      "payout_fee_usd": 0,
+      "profit_split_upgrade_percent": null,
+      "profit_split_upgrade_condition": null
     }
   ],
   "offers": [],
@@ -310,6 +520,8 @@
     "Prices are official currently displayed amounts; 100k has website sale prices, not an affiliate-specific coupon.",
     "2-Step initial fee is refundable after first reward request; 1-Step non-refundable.",
     "CFD/Forex and Futures should not be conflated.",
-    "1-Step drawdown corrected to end-of-day trailing and consistency rule clarified using official FTMO trading objectives and October 2026 update: https://ftmo.com/en/trading-objectives/ ; https://ftmo.com/blog/introducing-the-1-step-ftmo-challenge/"
+    "1-Step drawdown corrected to end-of-day trailing and consistency rule clarified using official FTMO trading objectives and October 2026 update: https://ftmo.com/en/trading-objectives/ ; https://ftmo.com/blog/introducing-the-1-step-ftmo-challenge/",
+    "FTMO Reward FAQ checked 2026-12-15: earliest claim day 14 after first trade on FTMO Account; minimum closed profit $20 bank/Visa/Mastercard, $50 crypto; payment method limits not account payout caps; no general fixed payout cap specified.",
+    "1-Step 90% reward; 2-Step standard 80%, up to 90% after Scaling Plan/Premium Programme qualification."
   ]
 }
