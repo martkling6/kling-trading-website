@@ -1,5 +1,6 @@
 ---
 export const prerender = true;
+export function getStaticPaths(){
 const pages = import.meta.glob('../legacy/*.html', { query: '?raw', import: 'default', eager: true }) as Record<string, string>;
 const canonical: Record<string,string> = {
   'index.html':'','vergleich.html':'anbietervergleich2027',
@@ -18,8 +19,8 @@ for (const {file,html} of entries) {
  const path = decodeURIComponent(slug(file));
  if (!routeMap.has(path) || file === 'anbietervergleich2027.html' || file === 'post-einf%C3%BChrung-in-0dte-optionen.html') routeMap.set(path,html);
 }
-export function getStaticPaths(){
- return [...routeMap.entries()].filter(([path])=>Boolean(path)).map(([path,html])=>({params:{slug:path},props:{html}}));
+
+return [...routeMap.entries()].filter(([path])=>Boolean(path)).map(([path,html])=>({params:{slug:path},props:{html}}));
 }
 const { html } = Astro.props;
 const page = html.replace(/(href|src)=(["'])style\.css\2/g,'$1=$2/style.css$2');
