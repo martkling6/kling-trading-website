@@ -96,5 +96,22 @@
       "profit_target": 10000
     }
   ],
-  "offers": []
+  "offers": [
+    {
+      "code": "FLASH87",
+      "discount_percent": 87,
+      "observed_on": "2026-12-15",
+      "expiry_date": null,
+      "status": "observed_public_not_expiry_verified",
+      "prices_eur": {
+        "10000": 14.17,
+        "25000": 15.47,
+        "50000": 19.37,
+        "100000": 32.37,
+        "150000": 40.17,
+        "250000": 68.77
+      }
+    }
+  ],
+  "affiliate_status": "pending_reactivation"
 }
