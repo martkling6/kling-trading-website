@@ -1,0 +1,749 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-15",
+  "provider": "bulenox",
+  "currency": "USD",
+  "affiliate_url": "https://bulenox.com/member/aff/go/mkling91",
+  "source_discrepancies": [
+    "Qualification: accounts-pricing says one-time 30-day, signup says monthly. Do not label as definitively monthly or one-time until verified.",
+    "Fast Track: help center shows $2,000 50K drawdown, signup shows $2,250. Verify.",
+    "Momentum: help center and checkout disagree on drawdown values for some sizes.",
+    "Codes screenshot end date has no timezone; conservatively hide from 2027-01-01 00:00 Europe/Berlin.",
+    "Discount codes not checkout-tested. Avoid showing discounted checkout totals as guaranteed."
+  ],
+  "models": [
+    {
+      "id": "bulenox-qualification-option1-25000",
+      "provider": "bulenox",
+      "family": "qualification",
+      "option": 1,
+      "account_size_usd": 25000,
+      "base_price_usd": 145,
+      "price_basis": "CONFLICT_monthly_vs_one_time",
+      "profit_target_usd": 1500,
+      "drawdown_type": "intraday_trailing",
+      "drawdown_usd": 1500,
+      "contract_limit_minis": 3,
+      "daily_loss_limit_usd": null,
+      "payout_cap_usd": null,
+      "payout_cap_status": "not_verified",
+      "min_qualification_days": 0,
+      "news_trading": true,
+      "overnight_holding": false,
+      "verification_status": "partial_conflicting_price_basis",
+      "sources": [
+        "https://bulenox.com/accounts-pricing",
+        "https://bulenox.com/member/signup"
+      ]
+    },
+    {
+      "id": "bulenox-qualification-option1-50000",
+      "provider": "bulenox",
+      "family": "qualification",
+      "option": 1,
+      "account_size_usd": 50000,
+      "base_price_usd": 175,
+      "price_basis": "CONFLICT_monthly_vs_one_time",
+      "profit_target_usd": 3000,
+      "drawdown_type": "intraday_trailing",
+      "drawdown_usd": 2500,
+      "contract_limit_minis": 7,
+      "daily_loss_limit_usd": null,
+      "payout_cap_usd": null,
+      "payout_cap_status": "not_verified",
+      "min_qualification_days": 0,
+      "news_trading": true,
+      "overnight_holding": false,
+      "verification_status": "partial_conflicting_price_basis",
+      "sources": [
+        "https://bulenox.com/accounts-pricing",
+        "https://bulenox.com/member/signup"
+      ]
+    },
+    {
+      "id": "bulenox-qualification-option1-100000",
+      "provider": "bulenox",
+      "family": "qualification",
+      "option": 1,
+      "account_size_usd": 100000,
+      "base_price_usd": 215,
+      "price_basis": "CONFLICT_monthly_vs_one_time",
+      "profit_target_usd": 6000,
+      "drawdown_type": "intraday_trailing",
+      "drawdown_usd": 3000,
+      "contract_limit_minis": 12,
+      "daily_loss_limit_usd": null,
+      "payout_cap_usd": null,
+      "payout_cap_status": "not_verified",
+      "min_qualification_days": 0,
+      "news_trading": true,
+      "overnight_holding": false,
+      "verification_status": "partial_conflicting_price_basis",
+      "sources": [
+        "https://bulenox.com/accounts-pricing",
+        "https://bulenox.com/member/signup"
+      ]
+    },
+    {
+      "id": "bulenox-qualification-option1-150000",
+      "provider": "bulenox",
+      "family": "qualification",
+      "option": 1,
+      "account_size_usd": 150000,
+      "base_price_usd": 325,
+      "price_basis": "CONFLICT_monthly_vs_one_time",
+      "profit_target_usd": 9000,
+      "drawdown_type": "intraday_trailing",
+      "drawdown_usd": 4500,
+      "contract_limit_minis": 15,
+      "daily_loss_limit_usd": null,
+      "payout_cap_usd": null,
+      "payout_cap_status": "not_verified",
+      "min_qualification_days": 0,
+      "news_trading": true,
+      "overnight_holding": false,
+      "verification_status": "partial_conflicting_price_basis",
+      "sources": [
+        "https://bulenox.com/accounts-pricing",
+        "https://bulenox.com/member/signup"
+      ]
+    },
+    {
+      "id": "bulenox-qualification-option2-25000",
+      "provider": "bulenox",
+      "family": "qualification",
+      "option": 2,
+      "account_size_usd": 25000,
+      "base_price_usd": 145,
+      "price_basis": "CONFLICT_monthly_vs_one_time",
+      "profit_target_usd": 1500,
+      "drawdown_type": "end_of_day",
+      "drawdown_usd": 1500,
+      "contract_limit_minis": 3,
+      "daily_loss_limit_usd": 500,
+      "payout_cap_usd": null,
+      "payout_cap_status": "not_verified",
+      "min_qualification_days": 0,
+      "news_trading": true,
+      "overnight_holding": false,
+      "verification_status": "partial_conflicting_price_basis",
+      "sources": [
+        "https://bulenox.com/accounts-pricing",
+        "https://bulenox.com/member/signup"
+      ]
+    },
+    {
+      "id": "bulenox-qualification-option2-50000",
+      "provider": "bulenox",
+      "family": "qualification",
+      "option": 2,
+      "account_size_usd": 50000,
+      "base_price_usd": 175,
+      "price_basis": "CONFLICT_monthly_vs_one_time",
+      "profit_target_usd": 3000,
+      "drawdown_type": "end_of_day",
+      "drawdown_usd": 2500,
+      "contract_limit_minis": 7,
+      "daily_loss_limit_usd": 1100,
+      "payout_cap_usd": null,
+      "payout_cap_status": "not_verified",
+      "min_qualification_days": 0,
+      "news_trading": true,
+      "overnight_holding": false,
+      "verification_status": "partial_conflicting_price_basis",
+      "sources": [
+        "https://bulenox.com/accounts-pricing",
+        "https://bulenox.com/member/signup"
+      ]
+    },
+    {
+      "id": "bulenox-qualification-option2-100000",
+      "provider": "bulenox",
+      "family": "qualification",
+      "option": 2,
+      "account_size_usd": 100000,
+      "base_price_usd": 215,
+      "price_basis": "CONFLICT_monthly_vs_one_time",
+      "profit_target_usd": 6000,
+      "drawdown_type": "end_of_day",
+      "drawdown_usd": 3000,
+      "contract_limit_minis": 12,
+      "daily_loss_limit_usd": 2200,
+      "payout_cap_usd": null,
+      "payout_cap_status": "not_verified",
+      "min_qualification_days": 0,
+      "news_trading": true,
+      "overnight_holding": false,
+      "verification_status": "partial_conflicting_price_basis",
+      "sources": [
+        "https://bulenox.com/accounts-pricing",
+        "https://bulenox.com/member/signup"
+      ]
+    },
+    {
+      "id": "bulenox-qualification-option2-150000",
+      "provider": "bulenox",
+      "family": "qualification",
+      "option": 2,
+      "account_size_usd": 150000,
+      "base_price_usd": 325,
+      "price_basis": "CONFLICT_monthly_vs_one_time",
+      "profit_target_usd": 9000,
+      "drawdown_type": "end_of_day",
+      "drawdown_usd": 4500,
+      "contract_limit_minis": 15,
+      "daily_loss_limit_usd": 3300,
+      "payout_cap_usd": null,
+      "payout_cap_status": "not_verified",
+      "min_qualification_days": 0,
+      "news_trading": true,
+      "overnight_holding": false,
+      "verification_status": "partial_conflicting_price_basis",
+      "sources": [
+        "https://bulenox.com/accounts-pricing",
+        "https://bulenox.com/member/signup"
+      ]
+    },
+    {
+      "id": "bulenox-fast_track-option1-25000",
+      "provider": "bulenox",
+      "family": "fast_track",
+      "option": 1,
+      "account_size_usd": 25000,
+      "base_price_usd": 338,
+      "price_basis": "one_time",
+      "profit_target_usd": null,
+      "drawdown_type": "intraday_trailing",
+      "drawdown_usd": 1000,
+      "contract_limit_minis": 3,
+      "daily_loss_limit_usd": null,
+      "payout_cap_usd": null,
+      "payout_cap_status": "not_verified",
+      "min_qualification_days": null,
+      "news_trading": true,
+      "overnight_holding": false,
+      "verification_status": "partial_drawdown_conflict_checkout",
+      "sources": [
+        "https://bulenox.com/help-center/fast-track",
+        "https://bulenox.com/member/signup"
+      ]
+    },
+    {
+      "id": "bulenox-fast_track-option1-50000",
+      "provider": "bulenox",
+      "family": "fast_track",
+      "option": 1,
+      "account_size_usd": 50000,
+      "base_price_usd": 488,
+      "price_basis": "one_time",
+      "profit_target_usd": null,
+      "drawdown_type": "intraday_trailing",
+      "drawdown_usd": 2000,
+      "contract_limit_minis": 7,
+      "daily_loss_limit_usd": null,
+      "payout_cap_usd": null,
+      "payout_cap_status": "not_verified",
+      "min_qualification_days": null,
+      "news_trading": true,
+      "overnight_holding": false,
+      "verification_status": "partial_drawdown_conflict_checkout",
+      "sources": [
+        "https://bulenox.com/help-center/fast-track",
+        "https://bulenox.com/member/signup"
+      ]
+    },
+    {
+      "id": "bulenox-fast_track-option1-100000",
+      "provider": "bulenox",
+      "family": "fast_track",
+      "option": 1,
+      "account_size_usd": 100000,
+      "base_price_usd": 648,
+      "price_basis": "one_time",
+      "profit_target_usd": null,
+      "drawdown_type": "intraday_trailing",
+      "drawdown_usd": 4000,
+      "contract_limit_minis": 12,
+      "daily_loss_limit_usd": null,
+      "payout_cap_usd": null,
+      "payout_cap_status": "not_verified",
+      "min_qualification_days": null,
+      "news_trading": true,
+      "overnight_holding": false,
+      "verification_status": "partial_drawdown_conflict_checkout",
+      "sources": [
+        "https://bulenox.com/help-center/fast-track",
+        "https://bulenox.com/member/signup"
+      ]
+    },
+    {
+      "id": "bulenox-fast_track-option1-150000",
+      "provider": "bulenox",
+      "family": "fast_track",
+      "option": 1,
+      "account_size_usd": 150000,
+      "base_price_usd": 788,
+      "price_basis": "one_time",
+      "profit_target_usd": null,
+      "drawdown_type": "intraday_trailing",
+      "drawdown_usd": 5500,
+      "contract_limit_minis": 15,
+      "daily_loss_limit_usd": null,
+      "payout_cap_usd": null,
+      "payout_cap_status": "not_verified",
+      "min_qualification_days": null,
+      "news_trading": true,
+      "overnight_holding": false,
+      "verification_status": "partial_drawdown_conflict_checkout",
+      "sources": [
+        "https://bulenox.com/help-center/fast-track",
+        "https://bulenox.com/member/signup"
+      ]
+    },
+    {
+      "id": "bulenox-fast_track-option2-25000",
+      "provider": "bulenox",
+      "family": "fast_track",
+      "option": 2,
+      "account_size_usd": 25000,
+      "base_price_usd": 338,
+      "price_basis": "one_time",
+      "profit_target_usd": null,
+      "drawdown_type": "end_of_day",
+      "drawdown_usd": 1000,
+      "contract_limit_minis": 2,
+      "daily_loss_limit_usd": null,
+      "payout_cap_usd": null,
+      "payout_cap_status": "not_verified",
+      "min_qualification_days": null,
+      "news_trading": true,
+      "overnight_holding": false,
+      "verification_status": "partial_drawdown_conflict_checkout",
+      "sources": [
+        "https://bulenox.com/help-center/fast-track",
+        "https://bulenox.com/member/signup"
+      ]
+    },
+    {
+      "id": "bulenox-fast_track-option2-50000",
+      "provider": "bulenox",
+      "family": "fast_track",
+      "option": 2,
+      "account_size_usd": 50000,
+      "base_price_usd": 488,
+      "price_basis": "one_time",
+      "profit_target_usd": null,
+      "drawdown_type": "end_of_day",
+      "drawdown_usd": 2000,
+      "contract_limit_minis": 4,
+      "daily_loss_limit_usd": 1200,
+      "payout_cap_usd": null,
+      "payout_cap_status": "not_verified",
+      "min_qualification_days": null,
+      "news_trading": true,
+      "overnight_holding": false,
+      "verification_status": "partial_drawdown_conflict_checkout",
+      "sources": [
+        "https://bulenox.com/help-center/fast-track",
+        "https://bulenox.com/member/signup"
+      ]
+    },
+    {
+      "id": "bulenox-fast_track-option2-100000",
+      "provider": "bulenox",
+      "family": "fast_track",
+      "option": 2,
+      "account_size_usd": 100000,
+      "base_price_usd": 648,
+      "price_basis": "one_time",
+      "profit_target_usd": null,
+      "drawdown_type": "end_of_day",
+      "drawdown_usd": 4000,
+      "contract_limit_minis": 8,
+      "daily_loss_limit_usd": 2500,
+      "payout_cap_usd": null,
+      "payout_cap_status": "not_verified",
+      "min_qualification_days": null,
+      "news_trading": true,
+      "overnight_holding": false,
+      "verification_status": "partial_drawdown_conflict_checkout",
+      "sources": [
+        "https://bulenox.com/help-center/fast-track",
+        "https://bulenox.com/member/signup"
+      ]
+    },
+    {
+      "id": "bulenox-fast_track-option2-150000",
+      "provider": "bulenox",
+      "family": "fast_track",
+      "option": 2,
+      "account_size_usd": 150000,
+      "base_price_usd": 788,
+      "price_basis": "one_time",
+      "profit_target_usd": null,
+      "drawdown_type": "end_of_day",
+      "drawdown_usd": 5500,
+      "contract_limit_minis": 12,
+      "daily_loss_limit_usd": 3300,
+      "payout_cap_usd": null,
+      "payout_cap_status": "not_verified",
+      "min_qualification_days": null,
+      "news_trading": true,
+      "overnight_holding": false,
+      "verification_status": "partial_drawdown_conflict_checkout",
+      "sources": [
+        "https://bulenox.com/help-center/fast-track",
+        "https://bulenox.com/member/signup"
+      ]
+    },
+    {
+      "id": "bulenox-momentum-option1-25000",
+      "provider": "bulenox",
+      "family": "momentum",
+      "option": 1,
+      "account_size_usd": 25000,
+      "base_price_usd": 94,
+      "price_basis": "one_time_30_days",
+      "profit_target_usd": 1500,
+      "drawdown_type": "intraday_trailing",
+      "drawdown_usd": 1000,
+      "contract_limit_minis": 3,
+      "daily_loss_limit_usd": null,
+      "payout_cap_usd": null,
+      "payout_cap_status": "not_verified",
+      "min_qualification_days": null,
+      "news_trading": true,
+      "overnight_holding": false,
+      "verification_status": "partial",
+      "sources": [
+        "https://bulenox.com/help-center/momentum",
+        "https://bulenox.com/member/signup"
+      ]
+    },
+    {
+      "id": "bulenox-momentum-option1-50000",
+      "provider": "bulenox",
+      "family": "momentum",
+      "option": 1,
+      "account_size_usd": 50000,
+      "base_price_usd": 143,
+      "price_basis": "one_time_30_days",
+      "profit_target_usd": 3000,
+      "drawdown_type": "intraday_trailing",
+      "drawdown_usd": 2000,
+      "contract_limit_minis": 7,
+      "daily_loss_limit_usd": null,
+      "payout_cap_usd": null,
+      "payout_cap_status": "not_verified",
+      "min_qualification_days": null,
+      "news_trading": true,
+      "overnight_holding": false,
+      "verification_status": "partial",
+      "sources": [
+        "https://bulenox.com/help-center/momentum",
+        "https://bulenox.com/member/signup"
+      ]
+    },
+    {
+      "id": "bulenox-momentum-option1-100000",
+      "provider": "bulenox",
+      "family": "momentum",
+      "option": 1,
+      "account_size_usd": 100000,
+      "base_price_usd": 248,
+      "price_basis": "one_time_30_days",
+      "profit_target_usd": 6000,
+      "drawdown_type": "intraday_trailing",
+      "drawdown_usd": 3000,
+      "contract_limit_minis": 12,
+      "daily_loss_limit_usd": null,
+      "payout_cap_usd": null,
+      "payout_cap_status": "not_verified",
+      "min_qualification_days": null,
+      "news_trading": true,
+      "overnight_holding": false,
+      "verification_status": "partial",
+      "sources": [
+        "https://bulenox.com/help-center/momentum",
+        "https://bulenox.com/member/signup"
+      ]
+    },
+    {
+      "id": "bulenox-momentum-option1-150000",
+      "provider": "bulenox",
+      "family": "momentum",
+      "option": 1,
+      "account_size_usd": 150000,
+      "base_price_usd": 358,
+      "price_basis": "one_time_30_days",
+      "profit_target_usd": 9000,
+      "drawdown_type": "intraday_trailing",
+      "drawdown_usd": 4500,
+      "contract_limit_minis": 15,
+      "daily_loss_limit_usd": null,
+      "payout_cap_usd": null,
+      "payout_cap_status": "not_verified",
+      "min_qualification_days": null,
+      "news_trading": true,
+      "overnight_holding": false,
+      "verification_status": "partial",
+      "sources": [
+        "https://bulenox.com/help-center/momentum",
+        "https://bulenox.com/member/signup"
+      ]
+    },
+    {
+      "id": "bulenox-momentum-option2-25000",
+      "provider": "bulenox",
+      "family": "momentum",
+      "option": 2,
+      "account_size_usd": 25000,
+      "base_price_usd": 94,
+      "price_basis": "one_time_30_days",
+      "profit_target_usd": 1500,
+      "drawdown_type": "end_of_day",
+      "drawdown_usd": 1000,
+      "contract_limit_minis": 2,
+      "daily_loss_limit_usd": 600,
+      "payout_cap_usd": null,
+      "payout_cap_status": "not_verified",
+      "min_qualification_days": null,
+      "news_trading": true,
+      "overnight_holding": false,
+      "verification_status": "partial",
+      "sources": [
+        "https://bulenox.com/help-center/momentum",
+        "https://bulenox.com/member/signup"
+      ]
+    },
+    {
+      "id": "bulenox-momentum-option2-50000",
+      "provider": "bulenox",
+      "family": "momentum",
+      "option": 2,
+      "account_size_usd": 50000,
+      "base_price_usd": 143,
+      "price_basis": "one_time_30_days",
+      "profit_target_usd": 3000,
+      "drawdown_type": "end_of_day",
+      "drawdown_usd": 2000,
+      "contract_limit_minis": 4,
+      "daily_loss_limit_usd": 1200,
+      "payout_cap_usd": null,
+      "payout_cap_status": "not_verified",
+      "min_qualification_days": null,
+      "news_trading": true,
+      "overnight_holding": false,
+      "verification_status": "partial",
+      "sources": [
+        "https://bulenox.com/help-center/momentum",
+        "https://bulenox.com/member/signup"
+      ]
+    },
+    {
+      "id": "bulenox-momentum-option2-100000",
+      "provider": "bulenox",
+      "family": "momentum",
+      "option": 2,
+      "account_size_usd": 100000,
+      "base_price_usd": 248,
+      "price_basis": "one_time_30_days",
+      "profit_target_usd": 6000,
+      "drawdown_type": "end_of_day",
+      "drawdown_usd": 3000,
+      "contract_limit_minis": 8,
+      "daily_loss_limit_usd": 2500,
+      "payout_cap_usd": null,
+      "payout_cap_status": "not_verified",
+      "min_qualification_days": null,
+      "news_trading": true,
+      "overnight_holding": false,
+      "verification_status": "partial",
+      "sources": [
+        "https://bulenox.com/help-center/momentum",
+        "https://bulenox.com/member/signup"
+      ]
+    },
+    {
+      "id": "bulenox-momentum-option2-150000",
+      "provider": "bulenox",
+      "family": "momentum",
+      "option": 2,
+      "account_size_usd": 150000,
+      "base_price_usd": 358,
+      "price_basis": "one_time_30_days",
+      "profit_target_usd": 9000,
+      "drawdown_type": "end_of_day",
+      "drawdown_usd": 4500,
+      "contract_limit_minis": 12,
+      "daily_loss_limit_usd": 3300,
+      "payout_cap_usd": null,
+      "payout_cap_status": "not_verified",
+      "min_qualification_days": null,
+      "news_trading": true,
+      "overnight_holding": false,
+      "verification_status": "partial",
+      "sources": [
+        "https://bulenox.com/help-center/momentum",
+        "https://bulenox.com/member/signup"
+      ]
+    }
+  ],
+  "offers": [
+    {
+      "id": "kling89",
+      "code": "kling89",
+      "percent": 89,
+      "families": [
+        "qualification"
+      ],
+      "options": [
+        1
+      ],
+      "valid_through_date": "2026-12-31",
+      "expires_at": "2027-01-01T00:00:00+01:00",
+      "expiry_timezone": "Europe/Berlin",
+      "expiry_policy": "conservative_unconfirmed_time",
+      "source": "user_supplied_affiliate_dashboard_screenshot_2026-12-15",
+      "requires_code": true,
+      "requires_affiliate_link": "unverified",
+      "checkout_verified": false
+    },
+    {
+      "id": "kling75",
+      "code": "kling75",
+      "percent": 75,
+      "families": [
+        "qualification"
+      ],
+      "options": [
+        2
+      ],
+      "valid_through_date": "2026-12-31",
+      "expires_at": "2027-01-01T00:00:00+01:00",
+      "expiry_timezone": "Europe/Berlin",
+      "expiry_policy": "conservative_unconfirmed_time",
+      "source": "user_supplied_affiliate_dashboard_screenshot_2026-12-15",
+      "requires_code": true,
+      "requires_affiliate_link": "unverified",
+      "checkout_verified": false
+    },
+    {
+      "id": "kling45",
+      "code": "kling45",
+      "percent": 45,
+      "families": [
+        "qualification"
+      ],
+      "options": [
+        1,
+        2
+      ],
+      "valid_through_date": "2026-12-31",
+      "expires_at": "2027-01-01T00:00:00+01:00",
+      "expiry_timezone": "Europe/Berlin",
+      "expiry_policy": "conservative_unconfirmed_time",
+      "source": "user_supplied_affiliate_dashboard_screenshot_2026-12-15",
+      "requires_code": true,
+      "requires_affiliate_link": "unverified",
+      "checkout_verified": false
+    },
+    {
+      "id": "kling-fast",
+      "code": "kling",
+      "percent": 40,
+      "families": [
+        "fast_track"
+      ],
+      "options": [
+        1,
+        2
+      ],
+      "valid_through_date": "2026-12-31",
+      "expires_at": "2027-01-01T00:00:00+01:00",
+      "expiry_timezone": "Europe/Berlin",
+      "expiry_policy": "conservative_unconfirmed_time",
+      "source": "user_supplied_affiliate_dashboard_screenshot_2026-12-15",
+      "requires_code": true,
+      "requires_affiliate_link": "unverified",
+      "checkout_verified": false
+    },
+    {
+      "id": "kling-momentum2",
+      "code": "kling",
+      "percent": 30,
+      "families": [
+        "momentum"
+      ],
+      "options": [
+        2
+      ],
+      "valid_through_date": "2026-12-31",
+      "expires_at": "2027-01-01T00:00:00+01:00",
+      "expiry_timezone": "Europe/Berlin",
+      "expiry_policy": "conservative_unconfirmed_time",
+      "source": "user_supplied_affiliate_dashboard_screenshot_2026-12-15",
+      "requires_code": true,
+      "requires_affiliate_link": "unverified",
+      "checkout_verified": false
+    },
+    {
+      "id": "kling-qualification1",
+      "code": "kling",
+      "percent": 89,
+      "families": [
+        "qualification"
+      ],
+      "options": [
+        1
+      ],
+      "valid_through_date": "2026-12-31",
+      "expires_at": "2027-01-01T00:00:00+01:00",
+      "expiry_timezone": "Europe/Berlin",
+      "expiry_policy": "conservative_unconfirmed_time",
+      "source": "user_supplied_affiliate_dashboard_screenshot_2026-12-15",
+      "requires_code": true,
+      "requires_affiliate_link": "unverified",
+      "checkout_verified": false
+    },
+    {
+      "id": "kling-qualification2",
+      "code": "kling",
+      "percent": 75,
+      "families": [
+        "qualification"
+      ],
+      "options": [
+        2
+      ],
+      "valid_through_date": "2026-12-31",
+      "expires_at": "2027-01-01T00:00:00+01:00",
+      "expiry_timezone": "Europe/Berlin",
+      "expiry_policy": "conservative_unconfirmed_time",
+      "source": "user_supplied_affiliate_dashboard_screenshot_2026-12-15",
+      "requires_code": true,
+      "requires_affiliate_link": "unverified",
+      "checkout_verified": false
+    },
+    {
+      "id": "kling-momentum1",
+      "code": "kling",
+      "percent_min": 35,
+      "percent_max": 61,
+      "families": [
+        "momentum"
+      ],
+      "options": [
+        1
+      ],
+      "valid_through_date": "2026-12-31",
+      "expires_at": "2027-01-01T00:00:00+01:00",
+      "expiry_timezone": "Europe/Berlin",
+      "expiry_policy": "conservative_unconfirmed_time",
+      "source": "user_supplied_affiliate_dashboard_screenshot_2026-12-15",
+      "requires_code": true,
+      "requires_affiliate_link": "unverified",
+      "checkout_verified": false
+    }
+  ]
+}
