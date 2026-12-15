@@ -26,7 +26,11 @@
         "https://4proptrader.com/en/futures-funded-account",
         "https://4proptrader.com/de/futures/most-popular-questions",
         "https://4proptrader.com/de/futures/evaluation-rules-parameters"
-      ]
+      ],
+      "min_trading_days": 5,
+      "evaluation_access_days": 30,
+      "payout_cap_rule": "First four approved payouts capped by account size; cap rises 10% per approved payout through fourth; uncapped from fifth",
+      "payout_cap": null
     },
     {
       "id": "4pt-futures-25000",
@@ -50,7 +54,11 @@
         "https://4proptrader.com/en/futures-funded-account",
         "https://4proptrader.com/de/futures/most-popular-questions",
         "https://4proptrader.com/de/futures/evaluation-rules-parameters"
-      ]
+      ],
+      "min_trading_days": 5,
+      "evaluation_access_days": 30,
+      "payout_cap_rule": "First four approved payouts capped by account size; cap rises 10% per approved payout through fourth; uncapped from fifth",
+      "payout_cap": null
     },
     {
       "id": "4pt-futures-50000",
@@ -74,7 +82,11 @@
         "https://4proptrader.com/en/futures-funded-account",
         "https://4proptrader.com/de/futures/most-popular-questions",
         "https://4proptrader.com/de/futures/evaluation-rules-parameters"
-      ]
+      ],
+      "min_trading_days": 5,
+      "evaluation_access_days": 30,
+      "payout_cap_rule": "First four approved payouts capped by account size; cap rises 10% per approved payout through fourth; uncapped from fifth",
+      "payout_cap": null
     },
     {
       "id": "4pt-futures-100000",
@@ -98,7 +110,11 @@
         "https://4proptrader.com/en/futures-funded-account",
         "https://4proptrader.com/de/futures/most-popular-questions",
         "https://4proptrader.com/de/futures/evaluation-rules-parameters"
-      ]
+      ],
+      "min_trading_days": 5,
+      "evaluation_access_days": 30,
+      "payout_cap_rule": "First four approved payouts capped by account size; cap rises 10% per approved payout through fourth; uncapped from fifth",
+      "payout_cap": null
     },
     {
       "id": "4pt-futures-150000",
@@ -122,7 +138,11 @@
         "https://4proptrader.com/en/futures-funded-account",
         "https://4proptrader.com/de/futures/most-popular-questions",
         "https://4proptrader.com/de/futures/evaluation-rules-parameters"
-      ]
+      ],
+      "min_trading_days": 5,
+      "evaluation_access_days": 30,
+      "payout_cap_rule": "First four approved payouts capped by account size; cap rises 10% per approved payout through fourth; uncapped from fifth",
+      "payout_cap": null
     },
     {
       "id": "4pt-futures-250000",
@@ -146,15 +166,24 @@
         "https://4proptrader.com/en/futures-funded-account",
         "https://4proptrader.com/de/futures/most-popular-questions",
         "https://4proptrader.com/de/futures/evaluation-rules-parameters"
-      ]
+      ],
+      "min_trading_days": 5,
+      "evaluation_access_days": 30,
+      "payout_cap_rule": "First four approved payouts capped by account size; cap rises 10% per approved payout through fourth; uncapped from fifth",
+      "payout_cap": null
     }
   ],
   "offers": [],
   "notes": [
     "Futures evaluations are one-time purchases valid for 30 days; extension costs extra.",
     "Performance fee is one-time and covers one year.",
-    "DXFeed Level 2 optional and billed separately."
+    "DXFeed Level 2 optional and billed separately.",
+    "Official FAQ confirms at least five trading days, 95% reward split, and payout caps on the first four approved payouts. The FAQ contains conflicting older subscription and newer one-time-payment statements; checkout terms govern."
   ],
   "affiliate_status": "pending_reactivation",
-  "affiliate_commissions_status": "user_reports_unpaid_commissions"
+  "affiliate_commissions_status": "user_reports_unpaid_commissions",
+  "sources": [
+    "https://4proptrader.com/en/futures-funded-account",
+    "https://4proptrader.com/en/faq/futures"
+  ]
 }
