@@ -36,7 +36,12 @@
       ],
       "master_activation_fee_usd": 143,
       "master_activation_fee_basis": "one_time_after_qualification_approval",
-      "qualification_plus_activation_usd": 288
+      "qualification_plus_activation_usd": 288,
+      "payout_cap_rule": "Auszahlungen erst nach bestandener Qualification und Aktivierung des Master-Kontos; genaue Auszahlungsstaffel nicht verifiziert",
+      "payout_conditions": "Qualification selbst ist nicht auszahlungsberechtigt; Master-Freigabe nach Prüfung",
+      "payout_frequency": "Master-Konto: gesonderte Auszahlungsregeln",
+      "payout_source": "https://bulenox.com/help-center/master",
+      "min_trading_days": 0
     },
     {
       "id": "bulenox-qualification-option1-50000",
@@ -63,7 +68,12 @@
       ],
       "master_activation_fee_usd": 148,
       "master_activation_fee_basis": "one_time_after_qualification_approval",
-      "qualification_plus_activation_usd": 323
+      "qualification_plus_activation_usd": 323,
+      "payout_cap_rule": "Auszahlungen erst nach bestandener Qualification und Aktivierung des Master-Kontos; genaue Auszahlungsstaffel nicht verifiziert",
+      "payout_conditions": "Qualification selbst ist nicht auszahlungsberechtigt; Master-Freigabe nach Prüfung",
+      "payout_frequency": "Master-Konto: gesonderte Auszahlungsregeln",
+      "payout_source": "https://bulenox.com/help-center/master",
+      "min_trading_days": 0
     },
     {
       "id": "bulenox-qualification-option1-100000",
@@ -90,7 +100,12 @@
       ],
       "master_activation_fee_usd": 248,
       "master_activation_fee_basis": "one_time_after_qualification_approval",
-      "qualification_plus_activation_usd": 463
+      "qualification_plus_activation_usd": 463,
+      "payout_cap_rule": "Auszahlungen erst nach bestandener Qualification und Aktivierung des Master-Kontos; genaue Auszahlungsstaffel nicht verifiziert",
+      "payout_conditions": "Qualification selbst ist nicht auszahlungsberechtigt; Master-Freigabe nach Prüfung",
+      "payout_frequency": "Master-Konto: gesonderte Auszahlungsregeln",
+      "payout_source": "https://bulenox.com/help-center/master",
+      "min_trading_days": 0
     },
     {
       "id": "bulenox-qualification-option1-150000",
@@ -117,7 +132,12 @@
       ],
       "master_activation_fee_usd": 498,
       "master_activation_fee_basis": "one_time_after_qualification_approval",
-      "qualification_plus_activation_usd": 823
+      "qualification_plus_activation_usd": 823,
+      "payout_cap_rule": "Auszahlungen erst nach bestandener Qualification und Aktivierung des Master-Kontos; genaue Auszahlungsstaffel nicht verifiziert",
+      "payout_conditions": "Qualification selbst ist nicht auszahlungsberechtigt; Master-Freigabe nach Prüfung",
+      "payout_frequency": "Master-Konto: gesonderte Auszahlungsregeln",
+      "payout_source": "https://bulenox.com/help-center/master",
+      "min_trading_days": 0
     },
     {
       "id": "bulenox-qualification-option2-25000",
@@ -144,7 +164,12 @@
       ],
       "master_activation_fee_usd": 143,
       "master_activation_fee_basis": "one_time_after_qualification_approval",
-      "qualification_plus_activation_usd": 288
+      "qualification_plus_activation_usd": 288,
+      "payout_cap_rule": "Auszahlungen erst nach bestandener Qualification und Aktivierung des Master-Kontos; genaue Auszahlungsstaffel nicht verifiziert",
+      "payout_conditions": "Qualification selbst ist nicht auszahlungsberechtigt; Master-Freigabe nach Prüfung",
+      "payout_frequency": "Master-Konto: gesonderte Auszahlungsregeln",
+      "payout_source": "https://bulenox.com/help-center/master",
+      "min_trading_days": 0
     },
     {
       "id": "bulenox-qualification-option2-50000",
@@ -171,7 +196,12 @@
       ],
       "master_activation_fee_usd": 148,
       "master_activation_fee_basis": "one_time_after_qualification_approval",
-      "qualification_plus_activation_usd": 323
+      "qualification_plus_activation_usd": 323,
+      "payout_cap_rule": "Auszahlungen erst nach bestandener Qualification und Aktivierung des Master-Kontos; genaue Auszahlungsstaffel nicht verifiziert",
+      "payout_conditions": "Qualification selbst ist nicht auszahlungsberechtigt; Master-Freigabe nach Prüfung",
+      "payout_frequency": "Master-Konto: gesonderte Auszahlungsregeln",
+      "payout_source": "https://bulenox.com/help-center/master",
+      "min_trading_days": 0
     },
     {
       "id": "bulenox-qualification-option2-100000",
@@ -198,7 +228,12 @@
       ],
       "master_activation_fee_usd": 248,
       "master_activation_fee_basis": "one_time_after_qualification_approval",
-      "qualification_plus_activation_usd": 463
+      "qualification_plus_activation_usd": 463,
+      "payout_cap_rule": "Auszahlungen erst nach bestandener Qualification und Aktivierung des Master-Kontos; genaue Auszahlungsstaffel nicht verifiziert",
+      "payout_conditions": "Qualification selbst ist nicht auszahlungsberechtigt; Master-Freigabe nach Prüfung",
+      "payout_frequency": "Master-Konto: gesonderte Auszahlungsregeln",
+      "payout_source": "https://bulenox.com/help-center/master",
+      "min_trading_days": 0
     },
     {
       "id": "bulenox-qualification-option2-150000",
@@ -225,7 +260,12 @@
       ],
       "master_activation_fee_usd": 498,
       "master_activation_fee_basis": "one_time_after_qualification_approval",
-      "qualification_plus_activation_usd": 823
+      "qualification_plus_activation_usd": 823,
+      "payout_cap_rule": "Auszahlungen erst nach bestandener Qualification und Aktivierung des Master-Kontos; genaue Auszahlungsstaffel nicht verifiziert",
+      "payout_conditions": "Qualification selbst ist nicht auszahlungsberechtigt; Master-Freigabe nach Prüfung",
+      "payout_frequency": "Master-Konto: gesonderte Auszahlungsregeln",
+      "payout_source": "https://bulenox.com/help-center/master",
+      "min_trading_days": 0
     },
     {
       "id": "bulenox-fast_track-option1-25000",
@@ -251,7 +291,11 @@
         "https://bulenox.com/member/signup"
       ],
       "master_activation_fee_usd": 0,
-      "master_activation_fee_basis": "none"
+      "master_activation_fee_basis": "none",
+      "payout_cap_rule": "Auszahlungsantrag an Handelstagen möglich; genaue Auszahlungsstaffel nicht verifiziert",
+      "payout_conditions": "Kein vorgelagertes Qualification-Ziel; konkrete Gewinn- und Auszahlungsbedingungen des Fast-Track-Kontos gelten",
+      "payout_frequency": "Auszahlungsanträge an Handelstagen möglich",
+      "payout_source": "https://bulenox.com/help-center/fast-track"
     },
     {
       "id": "bulenox-fast_track-option1-50000",
@@ -277,7 +321,11 @@
         "https://bulenox.com/member/signup"
       ],
       "master_activation_fee_usd": 0,
-      "master_activation_fee_basis": "none"
+      "master_activation_fee_basis": "none",
+      "payout_cap_rule": "Auszahlungsantrag an Handelstagen möglich; genaue Auszahlungsstaffel nicht verifiziert",
+      "payout_conditions": "Kein vorgelagertes Qualification-Ziel; konkrete Gewinn- und Auszahlungsbedingungen des Fast-Track-Kontos gelten",
+      "payout_frequency": "Auszahlungsanträge an Handelstagen möglich",
+      "payout_source": "https://bulenox.com/help-center/fast-track"
     },
     {
       "id": "bulenox-fast_track-option1-100000",
@@ -303,7 +351,11 @@
         "https://bulenox.com/member/signup"
       ],
       "master_activation_fee_usd": 0,
-      "master_activation_fee_basis": "none"
+      "master_activation_fee_basis": "none",
+      "payout_cap_rule": "Auszahlungsantrag an Handelstagen möglich; genaue Auszahlungsstaffel nicht verifiziert",
+      "payout_conditions": "Kein vorgelagertes Qualification-Ziel; konkrete Gewinn- und Auszahlungsbedingungen des Fast-Track-Kontos gelten",
+      "payout_frequency": "Auszahlungsanträge an Handelstagen möglich",
+      "payout_source": "https://bulenox.com/help-center/fast-track"
     },
     {
       "id": "bulenox-fast_track-option1-150000",
@@ -329,7 +381,11 @@
         "https://bulenox.com/member/signup"
       ],
       "master_activation_fee_usd": 0,
-      "master_activation_fee_basis": "none"
+      "master_activation_fee_basis": "none",
+      "payout_cap_rule": "Auszahlungsantrag an Handelstagen möglich; genaue Auszahlungsstaffel nicht verifiziert",
+      "payout_conditions": "Kein vorgelagertes Qualification-Ziel; konkrete Gewinn- und Auszahlungsbedingungen des Fast-Track-Kontos gelten",
+      "payout_frequency": "Auszahlungsanträge an Handelstagen möglich",
+      "payout_source": "https://bulenox.com/help-center/fast-track"
     },
     {
       "id": "bulenox-fast_track-option2-25000",
@@ -355,7 +411,11 @@
         "https://bulenox.com/member/signup"
       ],
       "master_activation_fee_usd": 0,
-      "master_activation_fee_basis": "none"
+      "master_activation_fee_basis": "none",
+      "payout_cap_rule": "Auszahlungsantrag an Handelstagen möglich; genaue Auszahlungsstaffel nicht verifiziert",
+      "payout_conditions": "Kein vorgelagertes Qualification-Ziel; konkrete Gewinn- und Auszahlungsbedingungen des Fast-Track-Kontos gelten",
+      "payout_frequency": "Auszahlungsanträge an Handelstagen möglich",
+      "payout_source": "https://bulenox.com/help-center/fast-track"
     },
     {
       "id": "bulenox-fast_track-option2-50000",
@@ -381,7 +441,11 @@
         "https://bulenox.com/member/signup"
       ],
       "master_activation_fee_usd": 0,
-      "master_activation_fee_basis": "none"
+      "master_activation_fee_basis": "none",
+      "payout_cap_rule": "Auszahlungsantrag an Handelstagen möglich; genaue Auszahlungsstaffel nicht verifiziert",
+      "payout_conditions": "Kein vorgelagertes Qualification-Ziel; konkrete Gewinn- und Auszahlungsbedingungen des Fast-Track-Kontos gelten",
+      "payout_frequency": "Auszahlungsanträge an Handelstagen möglich",
+      "payout_source": "https://bulenox.com/help-center/fast-track"
     },
     {
       "id": "bulenox-fast_track-option2-100000",
@@ -407,7 +471,11 @@
         "https://bulenox.com/member/signup"
       ],
       "master_activation_fee_usd": 0,
-      "master_activation_fee_basis": "none"
+      "master_activation_fee_basis": "none",
+      "payout_cap_rule": "Auszahlungsantrag an Handelstagen möglich; genaue Auszahlungsstaffel nicht verifiziert",
+      "payout_conditions": "Kein vorgelagertes Qualification-Ziel; konkrete Gewinn- und Auszahlungsbedingungen des Fast-Track-Kontos gelten",
+      "payout_frequency": "Auszahlungsanträge an Handelstagen möglich",
+      "payout_source": "https://bulenox.com/help-center/fast-track"
     },
     {
       "id": "bulenox-fast_track-option2-150000",
@@ -433,7 +501,11 @@
         "https://bulenox.com/member/signup"
       ],
       "master_activation_fee_usd": 0,
-      "master_activation_fee_basis": "none"
+      "master_activation_fee_basis": "none",
+      "payout_cap_rule": "Auszahlungsantrag an Handelstagen möglich; genaue Auszahlungsstaffel nicht verifiziert",
+      "payout_conditions": "Kein vorgelagertes Qualification-Ziel; konkrete Gewinn- und Auszahlungsbedingungen des Fast-Track-Kontos gelten",
+      "payout_frequency": "Auszahlungsanträge an Handelstagen möglich",
+      "payout_source": "https://bulenox.com/help-center/fast-track"
     },
     {
       "id": "bulenox-momentum-option1-25000",
@@ -459,7 +531,12 @@
         "https://bulenox.com/member/signup"
       ],
       "master_activation_fee_usd": 0,
-      "master_activation_fee_basis": "none"
+      "master_activation_fee_basis": "none",
+      "payout_cap_rule": "Auszahlungsantrag an Handelstagen nach Aktivierung des Momentum Master möglich; genaue Auszahlungsstaffel nicht verifiziert",
+      "payout_conditions": "Momentum-Qualifikation und anschließende kostenlose Master-Aktivierung erforderlich",
+      "payout_frequency": "Auszahlungsanträge an Handelstagen möglich",
+      "payout_source": "https://bulenox.com/help-center/momentum",
+      "consistency_percent": 35
     },
     {
       "id": "bulenox-momentum-option1-50000",
@@ -485,7 +562,12 @@
         "https://bulenox.com/member/signup"
       ],
       "master_activation_fee_usd": 0,
-      "master_activation_fee_basis": "none"
+      "master_activation_fee_basis": "none",
+      "payout_cap_rule": "Auszahlungsantrag an Handelstagen nach Aktivierung des Momentum Master möglich; genaue Auszahlungsstaffel nicht verifiziert",
+      "payout_conditions": "Momentum-Qualifikation und anschließende kostenlose Master-Aktivierung erforderlich",
+      "payout_frequency": "Auszahlungsanträge an Handelstagen möglich",
+      "payout_source": "https://bulenox.com/help-center/momentum",
+      "consistency_percent": 35
     },
     {
       "id": "bulenox-momentum-option1-100000",
@@ -511,7 +593,12 @@
         "https://bulenox.com/member/signup"
       ],
       "master_activation_fee_usd": 0,
-      "master_activation_fee_basis": "none"
+      "master_activation_fee_basis": "none",
+      "payout_cap_rule": "Auszahlungsantrag an Handelstagen nach Aktivierung des Momentum Master möglich; genaue Auszahlungsstaffel nicht verifiziert",
+      "payout_conditions": "Momentum-Qualifikation und anschließende kostenlose Master-Aktivierung erforderlich",
+      "payout_frequency": "Auszahlungsanträge an Handelstagen möglich",
+      "payout_source": "https://bulenox.com/help-center/momentum",
+      "consistency_percent": 35
     },
     {
       "id": "bulenox-momentum-option1-150000",
@@ -537,7 +624,12 @@
         "https://bulenox.com/member/signup"
       ],
       "master_activation_fee_usd": 0,
-      "master_activation_fee_basis": "none"
+      "master_activation_fee_basis": "none",
+      "payout_cap_rule": "Auszahlungsantrag an Handelstagen nach Aktivierung des Momentum Master möglich; genaue Auszahlungsstaffel nicht verifiziert",
+      "payout_conditions": "Momentum-Qualifikation und anschließende kostenlose Master-Aktivierung erforderlich",
+      "payout_frequency": "Auszahlungsanträge an Handelstagen möglich",
+      "payout_source": "https://bulenox.com/help-center/momentum",
+      "consistency_percent": 35
     },
     {
       "id": "bulenox-momentum-option2-25000",
@@ -563,7 +655,12 @@
         "https://bulenox.com/member/signup"
       ],
       "master_activation_fee_usd": 0,
-      "master_activation_fee_basis": "none"
+      "master_activation_fee_basis": "none",
+      "payout_cap_rule": "Auszahlungsantrag an Handelstagen nach Aktivierung des Momentum Master möglich; genaue Auszahlungsstaffel nicht verifiziert",
+      "payout_conditions": "Momentum-Qualifikation und anschließende kostenlose Master-Aktivierung erforderlich",
+      "payout_frequency": "Auszahlungsanträge an Handelstagen möglich",
+      "payout_source": "https://bulenox.com/help-center/momentum",
+      "consistency_percent": 35
     },
     {
       "id": "bulenox-momentum-option2-50000",
@@ -589,7 +686,12 @@
         "https://bulenox.com/member/signup"
       ],
       "master_activation_fee_usd": 0,
-      "master_activation_fee_basis": "none"
+      "master_activation_fee_basis": "none",
+      "payout_cap_rule": "Auszahlungsantrag an Handelstagen nach Aktivierung des Momentum Master möglich; genaue Auszahlungsstaffel nicht verifiziert",
+      "payout_conditions": "Momentum-Qualifikation und anschließende kostenlose Master-Aktivierung erforderlich",
+      "payout_frequency": "Auszahlungsanträge an Handelstagen möglich",
+      "payout_source": "https://bulenox.com/help-center/momentum",
+      "consistency_percent": 35
     },
     {
       "id": "bulenox-momentum-option2-100000",
@@ -615,7 +717,12 @@
         "https://bulenox.com/member/signup"
       ],
       "master_activation_fee_usd": 0,
-      "master_activation_fee_basis": "none"
+      "master_activation_fee_basis": "none",
+      "payout_cap_rule": "Auszahlungsantrag an Handelstagen nach Aktivierung des Momentum Master möglich; genaue Auszahlungsstaffel nicht verifiziert",
+      "payout_conditions": "Momentum-Qualifikation und anschließende kostenlose Master-Aktivierung erforderlich",
+      "payout_frequency": "Auszahlungsanträge an Handelstagen möglich",
+      "payout_source": "https://bulenox.com/help-center/momentum",
+      "consistency_percent": 35
     },
     {
       "id": "bulenox-momentum-option2-150000",
@@ -641,7 +748,12 @@
         "https://bulenox.com/member/signup"
       ],
       "master_activation_fee_usd": 0,
-      "master_activation_fee_basis": "none"
+      "master_activation_fee_basis": "none",
+      "payout_cap_rule": "Auszahlungsantrag an Handelstagen nach Aktivierung des Momentum Master möglich; genaue Auszahlungsstaffel nicht verifiziert",
+      "payout_conditions": "Momentum-Qualifikation und anschließende kostenlose Master-Aktivierung erforderlich",
+      "payout_frequency": "Auszahlungsanträge an Handelstagen möglich",
+      "payout_source": "https://bulenox.com/help-center/momentum",
+      "consistency_percent": 35
     }
   ],
   "offers": [
@@ -807,5 +919,29 @@
     "Fast Track: one-time purchase, no activation fee or monthly subscription.",
     "Momentum: one-time 30-day qualification purchase, Momentum Master activation included.",
     "Non-professional market data included; professional market data extra; third-party API fee may apply."
-  ]
+  ],
+  "payout_verification": {
+    "verified_on": "2026-12-15",
+    "status": "partial_official",
+    "sources": [
+      "https://bulenox.com/",
+      "https://bulenox.com/help-center/master",
+      "https://bulenox.com/help-center/fast-track",
+      "https://bulenox.com/help-center/momentum"
+    ],
+    "verified": [
+      "Qualification pass has no minimum trading days",
+      "Qualification must pass review before Master activation",
+      "Fast Track and Momentum permit payout requests on trading days",
+      "Momentum Master activation fee is zero",
+      "Momentum help center names a 35% consistency rule"
+    ],
+    "unverified": [
+      "Exact payout caps per account size and payout number",
+      "Minimum payout amounts",
+      "Specific qualifying profit day thresholds",
+      "Precise profit split for each program"
+    ],
+    "note": "Bulenox help-center accordion sections are not accessible in the public HTML response. Do not infer hidden numeric rules from headings or marketing summaries."
+  }
 }
