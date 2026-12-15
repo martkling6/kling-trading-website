@@ -29,6 +29,9 @@ for (const url of urls) {
   if (!/<title>[^<]+<\/title>/i.test(html)) errors.push('Seitentitel fehlt: ' + url);
 }
 if (!urls.length) errors.push('Sitemap enthält keine URLs.');
+for (const url of urls) { const pathname = new URL(url).pathname; if (pathname !== '/' && !pathname.endsWith('.html')) errors.push('Sitemap enthält nicht veröffentlichte Clean-URL: '+url); }
+const builtFiles = new Set(urls.map(url => decodeURIComponent(new URL(url).pathname)));
+for (const url of urls) { if (url !== origin+'/' && !url.endsWith('.html')) errors.push('Nicht-kanonische Sitemap-URL: '+url); }
 
 const providerFiles = ['bulenox','4proptrader','thetradingpit','nextproptrader','ftmo','the5ers'];
 const modelIds = new Set();
