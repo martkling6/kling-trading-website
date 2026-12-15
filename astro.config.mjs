@@ -1,2 +1,2 @@
 import { defineConfig } from 'astro/config';
-export default defineConfig({output:'static',build:{format:'directory'},site:'https://www.kling-trading.de'});
+export default defineConfig({output:'static',build:{format:'file'},site:'https://www.kling-trading.de'});
