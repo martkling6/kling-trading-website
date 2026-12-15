@@ -22,7 +22,7 @@ for (const {file,html} of entries) {
 
 // Preserve existing internal links and previously published flat blog URLs.
 for (const {file,html} of entries) {
- if (file.startsWith('post-')) routeMap.set(file.replace(/\\.html$/,''),html);
+ if (file.startsWith('post-')) routeMap.set(file.replace(/\.html$/,''),html);
  if (file === 'the5ers.html') routeMap.set('the5ers',html);
 }
 return [...routeMap.entries()].filter(([path])=>Boolean(path)).map(([path,html])=>({params:{slug:path},props:{html}}));
