@@ -29,6 +29,40 @@ for (const url of urls) {
   if (!/<title>[^<]+<\/title>/i.test(html)) errors.push('Seitentitel fehlt: ' + url);
 }
 if (!urls.length) errors.push('Sitemap enthält keine URLs.');
+
+const providerFiles = ['bulenox','4proptrader','thetradingpit','nextproptrader','ftmo','the5ers'];
+const modelIds = new Set();
+const warnings = [];
+let modelCount = 0;
+for (const provider of providerFiles) {
+  const file = 'public/data/' + provider + '-conditions.json';
+  if (!existsSync(file)) { errors.push('Anbieterdaten fehlen: ' + file); continue; }
+  let data;
+  try { data = JSON.parse(readFileSync(file, 'utf8')); }
+  catch (error) { errors.push('Ungültiges JSON: ' + file + ': ' + error.message); continue; }
+  if (!Array.isArray(data.models) || !data.models.length) {
+    errors.push('Keine Kontomodelle: ' + file);
+    continue;
+  }
+  if (!data.updated_at) warnings.push(provider + ': Aktualisierungsdatum fehlt');
+  if (!data.affiliate_url) warnings.push(provider + ': Anbieterlink fehlt');
+  for (const [index, model] of data.models.entries()) {
+    const id = model.id || provider + '[Index ' + index + ']';
+    modelCount++;
+    if (!model.id) errors.push('Modell-ID fehlt: ' + id);
+    if (modelIds.has(model.id)) errors.push('Doppelte Modell-ID: ' + id);
+    modelIds.add(model.id);
+    if (!Number.isFinite(model.size) || model.size <= 0) errors.push('Ungültige Kontogröße: ' + id);
+    if (!Number.isFinite(model.price) || model.price < 0) errors.push('Ungültiger Einstiegspreis: ' + id);
+    if (model.activation != null && (!Number.isFinite(model.activation) || model.activation < 0)) errors.push('Ungültige Zusatzgebühr: ' + id);
+    if (model.drawdown != null && !['static','end_of_day','intraday_trailing'].includes(model.drawdown)) warnings.push('Unbekanntes Drawdown-Modell: ' + id);
+    if (model.payout_cap == null && !model.payout_cap_rule) warnings.push('Auszahlungslimit nicht dokumentiert: ' + id);
+    if (!model.payout_conditions) warnings.push('Auszahlungsbedingungen nicht dokumentiert: ' + id);
+  }
+}
+if (warnings.length) console.warn('Datenhinweise (' + warnings.length + '):\\n' + warnings.map(w => ' - ' + w).join('\\n'));
+console.log('Anbieterdaten geprüft: ' + providerFiles.length + ' Anbieter, ' + modelCount + ' Kontomodelle.');
+
 if (errors.length) {
   console.error('SEO-/Build-Prüfung fehlgeschlagen (' + errors.length + '):\n' + errors.map(e => ' - ' + e).join('\n'));
   process.exitCode = 1;
