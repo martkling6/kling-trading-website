@@ -1,0 +1,5 @@
+---
+import html from '../legacy/index.html?raw';
+const page = html.replace(/(href|src)=(['"])style\.css\2/g,'$1=$2/style.css$2');
+---
+<Fragment set:html={page} />
