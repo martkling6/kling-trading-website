@@ -149,40 +149,11 @@
       ]
     }
   ],
-  "offers": [
-    {
-      "id": "4pt-public-flash87-20261215",
-      "code": "FLASH87",
-      "discount_percent": 87,
-      "source_type": "public_website_user_screenshots",
-      "observed_on": "2026-12-15",
-      "expiry_date": null,
-      "validity": "observed_not_expiry_verified",
-      "affiliate_exclusive": false,
-      "affiliate_commission_eligibility": "not_confirmed",
-      "account_sizes_usd": [
-        10000,
-        25000,
-        50000,
-        100000,
-        150000,
-        250000
-      ],
-      "displayed_prices_eur": {
-        "10000": 14.17,
-        "25000": 15.47,
-        "50000": 19.37,
-        "100000": 32.37,
-        "150000": 40.17,
-        "250000": 68.77
-      }
-    }
-  ],
+  "offers": [],
   "notes": [
     "Futures evaluations are one-time purchases valid for 30 days; extension costs extra.",
     "Performance fee is one-time and covers one year.",
-    "DXFeed Level 2 optional and billed separately.",
-    "FLASH87 public-site screenshot captured 2026-12-15; no expiry shown. Do not treat as permanently active or affiliate-exclusive."
+    "DXFeed Level 2 optional and billed separately."
   ],
   "affiliate_status": "pending_reactivation",
   "affiliate_commissions_status": "user_reports_unpaid_commissions"
