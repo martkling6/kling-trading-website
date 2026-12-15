@@ -25,7 +25,7 @@
       "contract_limit_minis": 3,
       "daily_loss_limit_usd": null,
       "payout_cap_usd": null,
-      "payout_cap_status": "not_verified",
+      "payout_cap_status": "crosschecked_secondary_official_accordion_unreadable",
       "min_qualification_days": 0,
       "news_trading": true,
       "overnight_holding": false,
@@ -37,11 +37,22 @@
       "master_activation_fee_usd": 143,
       "master_activation_fee_basis": "one_time_after_qualification_approval",
       "qualification_plus_activation_usd": 288,
-      "payout_cap_rule": "Auszahlungen erst nach bestandener Qualification und Aktivierung des Master-Kontos; genaue Auszahlungsstaffel nicht verifiziert",
-      "payout_conditions": "Qualification selbst ist nicht auszahlungsberechtigt; Master-Freigabe nach Prüfung",
+      "payout_cap_rule": "Auszahlung 1–3: maximal 1.000 $ je Antrag; ab Auszahlung 4 keine feste Dollar-Obergrenze, Antrag laut neueren Regeln unter 50 % des gesamten Master-Gewinns",
+      "payout_conditions": "Nach bestandener Qualification: Master-Konto, 10 Handelstage je Auszahlung, 40 % Konsistenz, Sicherheitsreserve 1.600 $ oberhalb des Startkapitals, mindestens 1.000 $ Antrag; Auszahlung regulär mittwochs.",
       "payout_frequency": "Master-Konto: gesonderte Auszahlungsregeln",
       "payout_source": "https://bulenox.com/help-center/master",
-      "min_trading_days": 0
+      "min_trading_days": 0,
+      "profit_split_percent": 90,
+      "payout_min_usd": 1000,
+      "payout_caps_usd": {
+        "payouts_1_to_3": 1000,
+        "payout_4_plus": null
+      },
+      "payout_after_third_rule": "requested_amount_less_than_50_percent_total_master_profit",
+      "safety_reserve_usd": 1600,
+      "min_trading_days_per_payout": 10,
+      "consistency_percent": 40,
+      "payout_rule_evidence": "secondary_sources_crosschecked_2026-12-15_official_accordion_not_machine_readable"
     },
     {
       "id": "bulenox-qualification-option1-50000",
@@ -57,7 +68,7 @@
       "contract_limit_minis": 7,
       "daily_loss_limit_usd": null,
       "payout_cap_usd": null,
-      "payout_cap_status": "not_verified",
+      "payout_cap_status": "crosschecked_secondary_official_accordion_unreadable",
       "min_qualification_days": 0,
       "news_trading": true,
       "overnight_holding": false,
@@ -69,11 +80,22 @@
       "master_activation_fee_usd": 148,
       "master_activation_fee_basis": "one_time_after_qualification_approval",
       "qualification_plus_activation_usd": 323,
-      "payout_cap_rule": "Auszahlungen erst nach bestandener Qualification und Aktivierung des Master-Kontos; genaue Auszahlungsstaffel nicht verifiziert",
-      "payout_conditions": "Qualification selbst ist nicht auszahlungsberechtigt; Master-Freigabe nach Prüfung",
+      "payout_cap_rule": "Auszahlung 1–3: maximal 1.500 $ je Antrag; ab Auszahlung 4 keine feste Dollar-Obergrenze, Antrag laut neueren Regeln unter 50 % des gesamten Master-Gewinns",
+      "payout_conditions": "Nach bestandener Qualification: Master-Konto, 10 Handelstage je Auszahlung, 40 % Konsistenz, Sicherheitsreserve 2.600 $ oberhalb des Startkapitals, mindestens 1.000 $ Antrag; Auszahlung regulär mittwochs.",
       "payout_frequency": "Master-Konto: gesonderte Auszahlungsregeln",
       "payout_source": "https://bulenox.com/help-center/master",
-      "min_trading_days": 0
+      "min_trading_days": 0,
+      "profit_split_percent": 90,
+      "payout_min_usd": 1000,
+      "payout_caps_usd": {
+        "payouts_1_to_3": 1500,
+        "payout_4_plus": null
+      },
+      "payout_after_third_rule": "requested_amount_less_than_50_percent_total_master_profit",
+      "safety_reserve_usd": 2600,
+      "min_trading_days_per_payout": 10,
+      "consistency_percent": 40,
+      "payout_rule_evidence": "secondary_sources_crosschecked_2026-12-15_official_accordion_not_machine_readable"
     },
     {
       "id": "bulenox-qualification-option1-100000",
@@ -89,7 +111,7 @@
       "contract_limit_minis": 12,
       "daily_loss_limit_usd": null,
       "payout_cap_usd": null,
-      "payout_cap_status": "not_verified",
+      "payout_cap_status": "crosschecked_secondary_official_accordion_unreadable",
       "min_qualification_days": 0,
       "news_trading": true,
       "overnight_holding": false,
@@ -101,11 +123,22 @@
       "master_activation_fee_usd": 248,
       "master_activation_fee_basis": "one_time_after_qualification_approval",
       "qualification_plus_activation_usd": 463,
-      "payout_cap_rule": "Auszahlungen erst nach bestandener Qualification und Aktivierung des Master-Kontos; genaue Auszahlungsstaffel nicht verifiziert",
-      "payout_conditions": "Qualification selbst ist nicht auszahlungsberechtigt; Master-Freigabe nach Prüfung",
+      "payout_cap_rule": "Auszahlung 1–3: maximal 1.750 $ je Antrag; ab Auszahlung 4 keine feste Dollar-Obergrenze, Antrag laut neueren Regeln unter 50 % des gesamten Master-Gewinns",
+      "payout_conditions": "Nach bestandener Qualification: Master-Konto, 10 Handelstage je Auszahlung, 40 % Konsistenz, Sicherheitsreserve 3.100 $ oberhalb des Startkapitals, mindestens 1.000 $ Antrag; Auszahlung regulär mittwochs.",
       "payout_frequency": "Master-Konto: gesonderte Auszahlungsregeln",
       "payout_source": "https://bulenox.com/help-center/master",
-      "min_trading_days": 0
+      "min_trading_days": 0,
+      "profit_split_percent": 90,
+      "payout_min_usd": 1000,
+      "payout_caps_usd": {
+        "payouts_1_to_3": 1750,
+        "payout_4_plus": null
+      },
+      "payout_after_third_rule": "requested_amount_less_than_50_percent_total_master_profit",
+      "safety_reserve_usd": 3100,
+      "min_trading_days_per_payout": 10,
+      "consistency_percent": 40,
+      "payout_rule_evidence": "secondary_sources_crosschecked_2026-12-15_official_accordion_not_machine_readable"
     },
     {
       "id": "bulenox-qualification-option1-150000",
@@ -121,7 +154,7 @@
       "contract_limit_minis": 15,
       "daily_loss_limit_usd": null,
       "payout_cap_usd": null,
-      "payout_cap_status": "not_verified",
+      "payout_cap_status": "crosschecked_secondary_official_accordion_unreadable",
       "min_qualification_days": 0,
       "news_trading": true,
       "overnight_holding": false,
@@ -133,11 +166,22 @@
       "master_activation_fee_usd": 498,
       "master_activation_fee_basis": "one_time_after_qualification_approval",
       "qualification_plus_activation_usd": 823,
-      "payout_cap_rule": "Auszahlungen erst nach bestandener Qualification und Aktivierung des Master-Kontos; genaue Auszahlungsstaffel nicht verifiziert",
-      "payout_conditions": "Qualification selbst ist nicht auszahlungsberechtigt; Master-Freigabe nach Prüfung",
+      "payout_cap_rule": "Auszahlung 1–3: maximal 2.000 $ je Antrag; ab Auszahlung 4 keine feste Dollar-Obergrenze, Antrag laut neueren Regeln unter 50 % des gesamten Master-Gewinns",
+      "payout_conditions": "Nach bestandener Qualification: Master-Konto, 10 Handelstage je Auszahlung, 40 % Konsistenz, Sicherheitsreserve 4.600 $ oberhalb des Startkapitals, mindestens 1.000 $ Antrag; Auszahlung regulär mittwochs.",
       "payout_frequency": "Master-Konto: gesonderte Auszahlungsregeln",
       "payout_source": "https://bulenox.com/help-center/master",
-      "min_trading_days": 0
+      "min_trading_days": 0,
+      "profit_split_percent": 90,
+      "payout_min_usd": 1000,
+      "payout_caps_usd": {
+        "payouts_1_to_3": 2000,
+        "payout_4_plus": null
+      },
+      "payout_after_third_rule": "requested_amount_less_than_50_percent_total_master_profit",
+      "safety_reserve_usd": 4600,
+      "min_trading_days_per_payout": 10,
+      "consistency_percent": 40,
+      "payout_rule_evidence": "secondary_sources_crosschecked_2026-12-15_official_accordion_not_machine_readable"
     },
     {
       "id": "bulenox-qualification-option2-25000",
@@ -153,7 +197,7 @@
       "contract_limit_minis": 3,
       "daily_loss_limit_usd": 500,
       "payout_cap_usd": null,
-      "payout_cap_status": "not_verified",
+      "payout_cap_status": "crosschecked_secondary_official_accordion_unreadable",
       "min_qualification_days": 0,
       "news_trading": true,
       "overnight_holding": false,
@@ -165,11 +209,22 @@
       "master_activation_fee_usd": 143,
       "master_activation_fee_basis": "one_time_after_qualification_approval",
       "qualification_plus_activation_usd": 288,
-      "payout_cap_rule": "Auszahlungen erst nach bestandener Qualification und Aktivierung des Master-Kontos; genaue Auszahlungsstaffel nicht verifiziert",
-      "payout_conditions": "Qualification selbst ist nicht auszahlungsberechtigt; Master-Freigabe nach Prüfung",
+      "payout_cap_rule": "Auszahlung 1–3: maximal 1.000 $ je Antrag; ab Auszahlung 4 keine feste Dollar-Obergrenze, Antrag laut neueren Regeln unter 50 % des gesamten Master-Gewinns",
+      "payout_conditions": "Nach bestandener Qualification: Master-Konto, 10 Handelstage je Auszahlung, 40 % Konsistenz, Sicherheitsreserve 1.600 $ oberhalb des Startkapitals, mindestens 1.000 $ Antrag; Auszahlung regulär mittwochs.",
       "payout_frequency": "Master-Konto: gesonderte Auszahlungsregeln",
       "payout_source": "https://bulenox.com/help-center/master",
-      "min_trading_days": 0
+      "min_trading_days": 0,
+      "profit_split_percent": 90,
+      "payout_min_usd": 1000,
+      "payout_caps_usd": {
+        "payouts_1_to_3": 1000,
+        "payout_4_plus": null
+      },
+      "payout_after_third_rule": "requested_amount_less_than_50_percent_total_master_profit",
+      "safety_reserve_usd": 1600,
+      "min_trading_days_per_payout": 10,
+      "consistency_percent": 40,
+      "payout_rule_evidence": "secondary_sources_crosschecked_2026-12-15_official_accordion_not_machine_readable"
     },
     {
       "id": "bulenox-qualification-option2-50000",
@@ -185,7 +240,7 @@
       "contract_limit_minis": 7,
       "daily_loss_limit_usd": 1100,
       "payout_cap_usd": null,
-      "payout_cap_status": "not_verified",
+      "payout_cap_status": "crosschecked_secondary_official_accordion_unreadable",
       "min_qualification_days": 0,
       "news_trading": true,
       "overnight_holding": false,
@@ -197,11 +252,22 @@
       "master_activation_fee_usd": 148,
       "master_activation_fee_basis": "one_time_after_qualification_approval",
       "qualification_plus_activation_usd": 323,
-      "payout_cap_rule": "Auszahlungen erst nach bestandener Qualification und Aktivierung des Master-Kontos; genaue Auszahlungsstaffel nicht verifiziert",
-      "payout_conditions": "Qualification selbst ist nicht auszahlungsberechtigt; Master-Freigabe nach Prüfung",
+      "payout_cap_rule": "Auszahlung 1–3: maximal 1.500 $ je Antrag; ab Auszahlung 4 keine feste Dollar-Obergrenze, Antrag laut neueren Regeln unter 50 % des gesamten Master-Gewinns",
+      "payout_conditions": "Nach bestandener Qualification: Master-Konto, 10 Handelstage je Auszahlung, 40 % Konsistenz, Sicherheitsreserve 2.600 $ oberhalb des Startkapitals, mindestens 1.000 $ Antrag; Auszahlung regulär mittwochs.",
       "payout_frequency": "Master-Konto: gesonderte Auszahlungsregeln",
       "payout_source": "https://bulenox.com/help-center/master",
-      "min_trading_days": 0
+      "min_trading_days": 0,
+      "profit_split_percent": 90,
+      "payout_min_usd": 1000,
+      "payout_caps_usd": {
+        "payouts_1_to_3": 1500,
+        "payout_4_plus": null
+      },
+      "payout_after_third_rule": "requested_amount_less_than_50_percent_total_master_profit",
+      "safety_reserve_usd": 2600,
+      "min_trading_days_per_payout": 10,
+      "consistency_percent": 40,
+      "payout_rule_evidence": "secondary_sources_crosschecked_2026-12-15_official_accordion_not_machine_readable"
     },
     {
       "id": "bulenox-qualification-option2-100000",
@@ -217,7 +283,7 @@
       "contract_limit_minis": 12,
       "daily_loss_limit_usd": 2200,
       "payout_cap_usd": null,
-      "payout_cap_status": "not_verified",
+      "payout_cap_status": "crosschecked_secondary_official_accordion_unreadable",
       "min_qualification_days": 0,
       "news_trading": true,
       "overnight_holding": false,
@@ -229,11 +295,22 @@
       "master_activation_fee_usd": 248,
       "master_activation_fee_basis": "one_time_after_qualification_approval",
       "qualification_plus_activation_usd": 463,
-      "payout_cap_rule": "Auszahlungen erst nach bestandener Qualification und Aktivierung des Master-Kontos; genaue Auszahlungsstaffel nicht verifiziert",
-      "payout_conditions": "Qualification selbst ist nicht auszahlungsberechtigt; Master-Freigabe nach Prüfung",
+      "payout_cap_rule": "Auszahlung 1–3: maximal 1.750 $ je Antrag; ab Auszahlung 4 keine feste Dollar-Obergrenze, Antrag laut neueren Regeln unter 50 % des gesamten Master-Gewinns",
+      "payout_conditions": "Nach bestandener Qualification: Master-Konto, 10 Handelstage je Auszahlung, 40 % Konsistenz, Sicherheitsreserve 3.100 $ oberhalb des Startkapitals, mindestens 1.000 $ Antrag; Auszahlung regulär mittwochs.",
       "payout_frequency": "Master-Konto: gesonderte Auszahlungsregeln",
       "payout_source": "https://bulenox.com/help-center/master",
-      "min_trading_days": 0
+      "min_trading_days": 0,
+      "profit_split_percent": 90,
+      "payout_min_usd": 1000,
+      "payout_caps_usd": {
+        "payouts_1_to_3": 1750,
+        "payout_4_plus": null
+      },
+      "payout_after_third_rule": "requested_amount_less_than_50_percent_total_master_profit",
+      "safety_reserve_usd": 3100,
+      "min_trading_days_per_payout": 10,
+      "consistency_percent": 40,
+      "payout_rule_evidence": "secondary_sources_crosschecked_2026-12-15_official_accordion_not_machine_readable"
     },
     {
       "id": "bulenox-qualification-option2-150000",
@@ -249,7 +326,7 @@
       "contract_limit_minis": 15,
       "daily_loss_limit_usd": 3300,
       "payout_cap_usd": null,
-      "payout_cap_status": "not_verified",
+      "payout_cap_status": "crosschecked_secondary_official_accordion_unreadable",
       "min_qualification_days": 0,
       "news_trading": true,
       "overnight_holding": false,
@@ -261,11 +338,22 @@
       "master_activation_fee_usd": 498,
       "master_activation_fee_basis": "one_time_after_qualification_approval",
       "qualification_plus_activation_usd": 823,
-      "payout_cap_rule": "Auszahlungen erst nach bestandener Qualification und Aktivierung des Master-Kontos; genaue Auszahlungsstaffel nicht verifiziert",
-      "payout_conditions": "Qualification selbst ist nicht auszahlungsberechtigt; Master-Freigabe nach Prüfung",
+      "payout_cap_rule": "Auszahlung 1–3: maximal 2.000 $ je Antrag; ab Auszahlung 4 keine feste Dollar-Obergrenze, Antrag laut neueren Regeln unter 50 % des gesamten Master-Gewinns",
+      "payout_conditions": "Nach bestandener Qualification: Master-Konto, 10 Handelstage je Auszahlung, 40 % Konsistenz, Sicherheitsreserve 4.600 $ oberhalb des Startkapitals, mindestens 1.000 $ Antrag; Auszahlung regulär mittwochs.",
       "payout_frequency": "Master-Konto: gesonderte Auszahlungsregeln",
       "payout_source": "https://bulenox.com/help-center/master",
-      "min_trading_days": 0
+      "min_trading_days": 0,
+      "profit_split_percent": 90,
+      "payout_min_usd": 1000,
+      "payout_caps_usd": {
+        "payouts_1_to_3": 2000,
+        "payout_4_plus": null
+      },
+      "payout_after_third_rule": "requested_amount_less_than_50_percent_total_master_profit",
+      "safety_reserve_usd": 4600,
+      "min_trading_days_per_payout": 10,
+      "consistency_percent": 40,
+      "payout_rule_evidence": "secondary_sources_crosschecked_2026-12-15_official_accordion_not_machine_readable"
     },
     {
       "id": "bulenox-fast_track-option1-25000",
@@ -281,7 +369,7 @@
       "contract_limit_minis": 3,
       "daily_loss_limit_usd": null,
       "payout_cap_usd": null,
-      "payout_cap_status": "not_verified",
+      "payout_cap_status": "crosschecked_secondary_official_accordion_unreadable",
       "min_qualification_days": null,
       "news_trading": true,
       "overnight_holding": false,
@@ -292,10 +380,25 @@
       ],
       "master_activation_fee_usd": 0,
       "master_activation_fee_basis": "none",
-      "payout_cap_rule": "Auszahlungsantrag an Handelstagen möglich; genaue Auszahlungsstaffel nicht verifiziert",
-      "payout_conditions": "Kein vorgelagertes Qualification-Ziel; konkrete Gewinn- und Auszahlungsbedingungen des Fast-Track-Kontos gelten",
+      "payout_cap_rule": "Auszahlung 1–3: maximal 1.000 $; ab Auszahlung 4: maximal 1.250 $",
+      "payout_conditions": "Keine Mindesthandelstage; erster Auszahlungszyklus: 1.500 $ Gewinnziel; folgende Zyklen: 1.000 $ neuer Gewinn; Konsistenz 20 % / 25 % / 30 % (Auszahlung 1 / 2 / ab 3).",
       "payout_frequency": "Auszahlungsanträge an Handelstagen möglich",
-      "payout_source": "https://bulenox.com/help-center/fast-track"
+      "payout_source": "https://bulenox.com/help-center/fast-track",
+      "profit_split_percent": 90,
+      "payout_min_usd": 1000,
+      "payout_caps_usd": {
+        "payouts_1_to_3": 1000,
+        "payout_4_plus": 1250
+      },
+      "min_trading_days_per_payout": 0,
+      "payout_profit_goal_first_usd": 1500,
+      "payout_profit_goal_subsequent_usd": 1000,
+      "consistency_by_payout_percent": {
+        "first": 20,
+        "second": 25,
+        "third_plus": 30
+      },
+      "payout_rule_evidence": "secondary_sources_crosschecked_2026-12-15_official_accordion_not_machine_readable"
     },
     {
       "id": "bulenox-fast_track-option1-50000",
@@ -311,7 +414,7 @@
       "contract_limit_minis": 7,
       "daily_loss_limit_usd": null,
       "payout_cap_usd": null,
-      "payout_cap_status": "not_verified",
+      "payout_cap_status": "crosschecked_secondary_official_accordion_unreadable",
       "min_qualification_days": null,
       "news_trading": true,
       "overnight_holding": false,
@@ -322,10 +425,25 @@
       ],
       "master_activation_fee_usd": 0,
       "master_activation_fee_basis": "none",
-      "payout_cap_rule": "Auszahlungsantrag an Handelstagen möglich; genaue Auszahlungsstaffel nicht verifiziert",
-      "payout_conditions": "Kein vorgelagertes Qualification-Ziel; konkrete Gewinn- und Auszahlungsbedingungen des Fast-Track-Kontos gelten",
+      "payout_cap_rule": "Auszahlung 1–3: maximal 2.000 $; ab Auszahlung 4: maximal 2.500 $",
+      "payout_conditions": "Keine Mindesthandelstage; erster Auszahlungszyklus: 3.000 $ Gewinnziel; folgende Zyklen: 2.000 $ neuer Gewinn; Konsistenz 20 % / 25 % / 30 % (Auszahlung 1 / 2 / ab 3).",
       "payout_frequency": "Auszahlungsanträge an Handelstagen möglich",
-      "payout_source": "https://bulenox.com/help-center/fast-track"
+      "payout_source": "https://bulenox.com/help-center/fast-track",
+      "profit_split_percent": 90,
+      "payout_min_usd": 1000,
+      "payout_caps_usd": {
+        "payouts_1_to_3": 2000,
+        "payout_4_plus": 2500
+      },
+      "min_trading_days_per_payout": 0,
+      "payout_profit_goal_first_usd": 3000,
+      "payout_profit_goal_subsequent_usd": 2000,
+      "consistency_by_payout_percent": {
+        "first": 20,
+        "second": 25,
+        "third_plus": 30
+      },
+      "payout_rule_evidence": "secondary_sources_crosschecked_2026-12-15_official_accordion_not_machine_readable"
     },
     {
       "id": "bulenox-fast_track-option1-100000",
@@ -341,7 +459,7 @@
       "contract_limit_minis": 12,
       "daily_loss_limit_usd": null,
       "payout_cap_usd": null,
-      "payout_cap_status": "not_verified",
+      "payout_cap_status": "crosschecked_secondary_official_accordion_unreadable",
       "min_qualification_days": null,
       "news_trading": true,
       "overnight_holding": false,
@@ -352,10 +470,25 @@
       ],
       "master_activation_fee_usd": 0,
       "master_activation_fee_basis": "none",
-      "payout_cap_rule": "Auszahlungsantrag an Handelstagen möglich; genaue Auszahlungsstaffel nicht verifiziert",
-      "payout_conditions": "Kein vorgelagertes Qualification-Ziel; konkrete Gewinn- und Auszahlungsbedingungen des Fast-Track-Kontos gelten",
+      "payout_cap_rule": "Auszahlung 1–3: maximal 2.500 $; ab Auszahlung 4: maximal 3.000 $",
+      "payout_conditions": "Keine Mindesthandelstage; erster Auszahlungszyklus: 6.000 $ Gewinnziel; folgende Zyklen: 3.000 $ neuer Gewinn; Konsistenz 20 % / 25 % / 30 % (Auszahlung 1 / 2 / ab 3).",
       "payout_frequency": "Auszahlungsanträge an Handelstagen möglich",
-      "payout_source": "https://bulenox.com/help-center/fast-track"
+      "payout_source": "https://bulenox.com/help-center/fast-track",
+      "profit_split_percent": 90,
+      "payout_min_usd": 1000,
+      "payout_caps_usd": {
+        "payouts_1_to_3": 2500,
+        "payout_4_plus": 3000
+      },
+      "min_trading_days_per_payout": 0,
+      "payout_profit_goal_first_usd": 6000,
+      "payout_profit_goal_subsequent_usd": 3000,
+      "consistency_by_payout_percent": {
+        "first": 20,
+        "second": 25,
+        "third_plus": 30
+      },
+      "payout_rule_evidence": "secondary_sources_crosschecked_2026-12-15_official_accordion_not_machine_readable"
     },
     {
       "id": "bulenox-fast_track-option1-150000",
@@ -371,7 +504,7 @@
       "contract_limit_minis": 15,
       "daily_loss_limit_usd": null,
       "payout_cap_usd": null,
-      "payout_cap_status": "not_verified",
+      "payout_cap_status": "crosschecked_secondary_official_accordion_unreadable",
       "min_qualification_days": null,
       "news_trading": true,
       "overnight_holding": false,
@@ -382,10 +515,25 @@
       ],
       "master_activation_fee_usd": 0,
       "master_activation_fee_basis": "none",
-      "payout_cap_rule": "Auszahlungsantrag an Handelstagen möglich; genaue Auszahlungsstaffel nicht verifiziert",
-      "payout_conditions": "Kein vorgelagertes Qualification-Ziel; konkrete Gewinn- und Auszahlungsbedingungen des Fast-Track-Kontos gelten",
+      "payout_cap_rule": "Auszahlung 1–3: maximal 3.000 $; ab Auszahlung 4: maximal 3.500 $",
+      "payout_conditions": "Keine Mindesthandelstage; erster Auszahlungszyklus: 9.000 $ Gewinnziel; folgende Zyklen: 4.500 $ neuer Gewinn; Konsistenz 20 % / 25 % / 30 % (Auszahlung 1 / 2 / ab 3).",
       "payout_frequency": "Auszahlungsanträge an Handelstagen möglich",
-      "payout_source": "https://bulenox.com/help-center/fast-track"
+      "payout_source": "https://bulenox.com/help-center/fast-track",
+      "profit_split_percent": 90,
+      "payout_min_usd": 1000,
+      "payout_caps_usd": {
+        "payouts_1_to_3": 3000,
+        "payout_4_plus": 3500
+      },
+      "min_trading_days_per_payout": 0,
+      "payout_profit_goal_first_usd": 9000,
+      "payout_profit_goal_subsequent_usd": 4500,
+      "consistency_by_payout_percent": {
+        "first": 20,
+        "second": 25,
+        "third_plus": 30
+      },
+      "payout_rule_evidence": "secondary_sources_crosschecked_2026-12-15_official_accordion_not_machine_readable"
     },
     {
       "id": "bulenox-fast_track-option2-25000",
@@ -401,7 +549,7 @@
       "contract_limit_minis": 2,
       "daily_loss_limit_usd": null,
       "payout_cap_usd": null,
-      "payout_cap_status": "not_verified",
+      "payout_cap_status": "crosschecked_secondary_official_accordion_unreadable",
       "min_qualification_days": null,
       "news_trading": true,
       "overnight_holding": false,
@@ -412,10 +560,25 @@
       ],
       "master_activation_fee_usd": 0,
       "master_activation_fee_basis": "none",
-      "payout_cap_rule": "Auszahlungsantrag an Handelstagen möglich; genaue Auszahlungsstaffel nicht verifiziert",
-      "payout_conditions": "Kein vorgelagertes Qualification-Ziel; konkrete Gewinn- und Auszahlungsbedingungen des Fast-Track-Kontos gelten",
+      "payout_cap_rule": "Auszahlung 1–3: maximal 1.000 $; ab Auszahlung 4: maximal 1.250 $",
+      "payout_conditions": "Keine Mindesthandelstage; erster Auszahlungszyklus: 1.500 $ Gewinnziel; folgende Zyklen: 1.000 $ neuer Gewinn; Konsistenz 20 % / 25 % / 30 % (Auszahlung 1 / 2 / ab 3).",
       "payout_frequency": "Auszahlungsanträge an Handelstagen möglich",
-      "payout_source": "https://bulenox.com/help-center/fast-track"
+      "payout_source": "https://bulenox.com/help-center/fast-track",
+      "profit_split_percent": 90,
+      "payout_min_usd": 1000,
+      "payout_caps_usd": {
+        "payouts_1_to_3": 1000,
+        "payout_4_plus": 1250
+      },
+      "min_trading_days_per_payout": 0,
+      "payout_profit_goal_first_usd": 1500,
+      "payout_profit_goal_subsequent_usd": 1000,
+      "consistency_by_payout_percent": {
+        "first": 20,
+        "second": 25,
+        "third_plus": 30
+      },
+      "payout_rule_evidence": "secondary_sources_crosschecked_2026-12-15_official_accordion_not_machine_readable"
     },
     {
       "id": "bulenox-fast_track-option2-50000",
@@ -431,7 +594,7 @@
       "contract_limit_minis": 4,
       "daily_loss_limit_usd": 1200,
       "payout_cap_usd": null,
-      "payout_cap_status": "not_verified",
+      "payout_cap_status": "crosschecked_secondary_official_accordion_unreadable",
       "min_qualification_days": null,
       "news_trading": true,
       "overnight_holding": false,
@@ -442,10 +605,25 @@
       ],
       "master_activation_fee_usd": 0,
       "master_activation_fee_basis": "none",
-      "payout_cap_rule": "Auszahlungsantrag an Handelstagen möglich; genaue Auszahlungsstaffel nicht verifiziert",
-      "payout_conditions": "Kein vorgelagertes Qualification-Ziel; konkrete Gewinn- und Auszahlungsbedingungen des Fast-Track-Kontos gelten",
+      "payout_cap_rule": "Auszahlung 1–3: maximal 2.000 $; ab Auszahlung 4: maximal 2.500 $",
+      "payout_conditions": "Keine Mindesthandelstage; erster Auszahlungszyklus: 3.000 $ Gewinnziel; folgende Zyklen: 2.000 $ neuer Gewinn; Konsistenz 20 % / 25 % / 30 % (Auszahlung 1 / 2 / ab 3).",
       "payout_frequency": "Auszahlungsanträge an Handelstagen möglich",
-      "payout_source": "https://bulenox.com/help-center/fast-track"
+      "payout_source": "https://bulenox.com/help-center/fast-track",
+      "profit_split_percent": 90,
+      "payout_min_usd": 1000,
+      "payout_caps_usd": {
+        "payouts_1_to_3": 2000,
+        "payout_4_plus": 2500
+      },
+      "min_trading_days_per_payout": 0,
+      "payout_profit_goal_first_usd": 3000,
+      "payout_profit_goal_subsequent_usd": 2000,
+      "consistency_by_payout_percent": {
+        "first": 20,
+        "second": 25,
+        "third_plus": 30
+      },
+      "payout_rule_evidence": "secondary_sources_crosschecked_2026-12-15_official_accordion_not_machine_readable"
     },
     {
       "id": "bulenox-fast_track-option2-100000",
@@ -461,7 +639,7 @@
       "contract_limit_minis": 8,
       "daily_loss_limit_usd": 2500,
       "payout_cap_usd": null,
-      "payout_cap_status": "not_verified",
+      "payout_cap_status": "crosschecked_secondary_official_accordion_unreadable",
       "min_qualification_days": null,
       "news_trading": true,
       "overnight_holding": false,
@@ -472,10 +650,25 @@
       ],
       "master_activation_fee_usd": 0,
       "master_activation_fee_basis": "none",
-      "payout_cap_rule": "Auszahlungsantrag an Handelstagen möglich; genaue Auszahlungsstaffel nicht verifiziert",
-      "payout_conditions": "Kein vorgelagertes Qualification-Ziel; konkrete Gewinn- und Auszahlungsbedingungen des Fast-Track-Kontos gelten",
+      "payout_cap_rule": "Auszahlung 1–3: maximal 2.500 $; ab Auszahlung 4: maximal 3.000 $",
+      "payout_conditions": "Keine Mindesthandelstage; erster Auszahlungszyklus: 6.000 $ Gewinnziel; folgende Zyklen: 3.000 $ neuer Gewinn; Konsistenz 20 % / 25 % / 30 % (Auszahlung 1 / 2 / ab 3).",
       "payout_frequency": "Auszahlungsanträge an Handelstagen möglich",
-      "payout_source": "https://bulenox.com/help-center/fast-track"
+      "payout_source": "https://bulenox.com/help-center/fast-track",
+      "profit_split_percent": 90,
+      "payout_min_usd": 1000,
+      "payout_caps_usd": {
+        "payouts_1_to_3": 2500,
+        "payout_4_plus": 3000
+      },
+      "min_trading_days_per_payout": 0,
+      "payout_profit_goal_first_usd": 6000,
+      "payout_profit_goal_subsequent_usd": 3000,
+      "consistency_by_payout_percent": {
+        "first": 20,
+        "second": 25,
+        "third_plus": 30
+      },
+      "payout_rule_evidence": "secondary_sources_crosschecked_2026-12-15_official_accordion_not_machine_readable"
     },
     {
       "id": "bulenox-fast_track-option2-150000",
@@ -491,7 +684,7 @@
       "contract_limit_minis": 12,
       "daily_loss_limit_usd": 3300,
       "payout_cap_usd": null,
-      "payout_cap_status": "not_verified",
+      "payout_cap_status": "crosschecked_secondary_official_accordion_unreadable",
       "min_qualification_days": null,
       "news_trading": true,
       "overnight_holding": false,
@@ -502,10 +695,25 @@
       ],
       "master_activation_fee_usd": 0,
       "master_activation_fee_basis": "none",
-      "payout_cap_rule": "Auszahlungsantrag an Handelstagen möglich; genaue Auszahlungsstaffel nicht verifiziert",
-      "payout_conditions": "Kein vorgelagertes Qualification-Ziel; konkrete Gewinn- und Auszahlungsbedingungen des Fast-Track-Kontos gelten",
+      "payout_cap_rule": "Auszahlung 1–3: maximal 3.000 $; ab Auszahlung 4: maximal 3.500 $",
+      "payout_conditions": "Keine Mindesthandelstage; erster Auszahlungszyklus: 9.000 $ Gewinnziel; folgende Zyklen: 4.500 $ neuer Gewinn; Konsistenz 20 % / 25 % / 30 % (Auszahlung 1 / 2 / ab 3).",
       "payout_frequency": "Auszahlungsanträge an Handelstagen möglich",
-      "payout_source": "https://bulenox.com/help-center/fast-track"
+      "payout_source": "https://bulenox.com/help-center/fast-track",
+      "profit_split_percent": 90,
+      "payout_min_usd": 1000,
+      "payout_caps_usd": {
+        "payouts_1_to_3": 3000,
+        "payout_4_plus": 3500
+      },
+      "min_trading_days_per_payout": 0,
+      "payout_profit_goal_first_usd": 9000,
+      "payout_profit_goal_subsequent_usd": 4500,
+      "consistency_by_payout_percent": {
+        "first": 20,
+        "second": 25,
+        "third_plus": 30
+      },
+      "payout_rule_evidence": "secondary_sources_crosschecked_2026-12-15_official_accordion_not_machine_readable"
     },
     {
       "id": "bulenox-momentum-option1-25000",
@@ -521,7 +729,7 @@
       "contract_limit_minis": 3,
       "daily_loss_limit_usd": null,
       "payout_cap_usd": null,
-      "payout_cap_status": "not_verified",
+      "payout_cap_status": "crosschecked_secondary_official_accordion_unreadable",
       "min_qualification_days": null,
       "news_trading": true,
       "overnight_holding": false,
@@ -532,11 +740,23 @@
       ],
       "master_activation_fee_usd": 0,
       "master_activation_fee_basis": "none",
-      "payout_cap_rule": "Auszahlungsantrag an Handelstagen nach Aktivierung des Momentum Master möglich; genaue Auszahlungsstaffel nicht verifiziert",
-      "payout_conditions": "Momentum-Qualifikation und anschließende kostenlose Master-Aktivierung erforderlich",
+      "payout_cap_rule": "Maximal Auszahlung 1 / 2 / 3 / ab 4: 1.000 $ / 1.000 $ / 1.000 $ / 1.000 $",
+      "payout_conditions": "Momentum Master: 5 qualifizierende Gewinntage pro Auszahlungszyklus, 35 % Konsistenz, Mindestkontostand 26.500 $, Restreserve nach Auszahlung 1.000 $ oberhalb des Startkapitals.",
       "payout_frequency": "Auszahlungsanträge an Handelstagen möglich",
       "payout_source": "https://bulenox.com/help-center/momentum",
-      "consistency_percent": 35
+      "consistency_percent": 35,
+      "profit_split_percent": 90,
+      "payout_min_usd": 500,
+      "payout_caps_usd": {
+        "payout_1": 1000,
+        "payout_2": 1000,
+        "payout_3": 1000,
+        "payout_4_plus": 1000
+      },
+      "safety_reserve_usd": 1000,
+      "min_qualifying_days_per_payout": 5,
+      "payout_min_balance_usd": 26500,
+      "payout_rule_evidence": "secondary_sources_crosschecked_2026-12-15_official_accordion_not_machine_readable"
     },
     {
       "id": "bulenox-momentum-option1-50000",
@@ -552,7 +772,7 @@
       "contract_limit_minis": 7,
       "daily_loss_limit_usd": null,
       "payout_cap_usd": null,
-      "payout_cap_status": "not_verified",
+      "payout_cap_status": "crosschecked_secondary_official_accordion_unreadable",
       "min_qualification_days": null,
       "news_trading": true,
       "overnight_holding": false,
@@ -563,11 +783,23 @@
       ],
       "master_activation_fee_usd": 0,
       "master_activation_fee_basis": "none",
-      "payout_cap_rule": "Auszahlungsantrag an Handelstagen nach Aktivierung des Momentum Master möglich; genaue Auszahlungsstaffel nicht verifiziert",
-      "payout_conditions": "Momentum-Qualifikation und anschließende kostenlose Master-Aktivierung erforderlich",
+      "payout_cap_rule": "Maximal Auszahlung 1 / 2 / 3 / ab 4: 1.500 $ / 2.000 $ / 2.500 $ / 3.000 $",
+      "payout_conditions": "Momentum Master: 5 qualifizierende Gewinntage pro Auszahlungszyklus, 35 % Konsistenz, Mindestkontostand 53.000 $, Restreserve nach Auszahlung 2.000 $ oberhalb des Startkapitals.",
       "payout_frequency": "Auszahlungsanträge an Handelstagen möglich",
       "payout_source": "https://bulenox.com/help-center/momentum",
-      "consistency_percent": 35
+      "consistency_percent": 35,
+      "profit_split_percent": 90,
+      "payout_min_usd": 1000,
+      "payout_caps_usd": {
+        "payout_1": 1500,
+        "payout_2": 2000,
+        "payout_3": 2500,
+        "payout_4_plus": 3000
+      },
+      "safety_reserve_usd": 2000,
+      "min_qualifying_days_per_payout": 5,
+      "payout_min_balance_usd": 53000,
+      "payout_rule_evidence": "secondary_sources_crosschecked_2026-12-15_official_accordion_not_machine_readable"
     },
     {
       "id": "bulenox-momentum-option1-100000",
@@ -583,7 +815,7 @@
       "contract_limit_minis": 12,
       "daily_loss_limit_usd": null,
       "payout_cap_usd": null,
-      "payout_cap_status": "not_verified",
+      "payout_cap_status": "crosschecked_secondary_official_accordion_unreadable",
       "min_qualification_days": null,
       "news_trading": true,
       "overnight_holding": false,
@@ -594,11 +826,23 @@
       ],
       "master_activation_fee_usd": 0,
       "master_activation_fee_basis": "none",
-      "payout_cap_rule": "Auszahlungsantrag an Handelstagen nach Aktivierung des Momentum Master möglich; genaue Auszahlungsstaffel nicht verifiziert",
-      "payout_conditions": "Momentum-Qualifikation und anschließende kostenlose Master-Aktivierung erforderlich",
+      "payout_cap_rule": "Maximal Auszahlung 1 / 2 / 3 / ab 4: 2.000 $ / 2.500 $ / 3.000 $ / 4.000 $",
+      "payout_conditions": "Momentum Master: 5 qualifizierende Gewinntage pro Auszahlungszyklus, 35 % Konsistenz, Mindestkontostand 104.500 $, Restreserve nach Auszahlung 3.000 $ oberhalb des Startkapitals.",
       "payout_frequency": "Auszahlungsanträge an Handelstagen möglich",
       "payout_source": "https://bulenox.com/help-center/momentum",
-      "consistency_percent": 35
+      "consistency_percent": 35,
+      "profit_split_percent": 90,
+      "payout_min_usd": 1000,
+      "payout_caps_usd": {
+        "payout_1": 2000,
+        "payout_2": 2500,
+        "payout_3": 3000,
+        "payout_4_plus": 4000
+      },
+      "safety_reserve_usd": 3000,
+      "min_qualifying_days_per_payout": 5,
+      "payout_min_balance_usd": 104500,
+      "payout_rule_evidence": "secondary_sources_crosschecked_2026-12-15_official_accordion_not_machine_readable"
     },
     {
       "id": "bulenox-momentum-option1-150000",
@@ -614,7 +858,7 @@
       "contract_limit_minis": 15,
       "daily_loss_limit_usd": null,
       "payout_cap_usd": null,
-      "payout_cap_status": "not_verified",
+      "payout_cap_status": "crosschecked_secondary_official_accordion_unreadable",
       "min_qualification_days": null,
       "news_trading": true,
       "overnight_holding": false,
@@ -625,11 +869,23 @@
       ],
       "master_activation_fee_usd": 0,
       "master_activation_fee_basis": "none",
-      "payout_cap_rule": "Auszahlungsantrag an Handelstagen nach Aktivierung des Momentum Master möglich; genaue Auszahlungsstaffel nicht verifiziert",
-      "payout_conditions": "Momentum-Qualifikation und anschließende kostenlose Master-Aktivierung erforderlich",
+      "payout_cap_rule": "Maximal Auszahlung 1 / 2 / 3 / ab 4: 2.500 $ / 3.000 $ / 4.000 $ / 5.000 $",
+      "payout_conditions": "Momentum Master: 5 qualifizierende Gewinntage pro Auszahlungszyklus, 35 % Konsistenz, Mindestkontostand 156.500 $, Restreserve nach Auszahlung 4.500 $ oberhalb des Startkapitals.",
       "payout_frequency": "Auszahlungsanträge an Handelstagen möglich",
       "payout_source": "https://bulenox.com/help-center/momentum",
-      "consistency_percent": 35
+      "consistency_percent": 35,
+      "profit_split_percent": 90,
+      "payout_min_usd": 1000,
+      "payout_caps_usd": {
+        "payout_1": 2500,
+        "payout_2": 3000,
+        "payout_3": 4000,
+        "payout_4_plus": 5000
+      },
+      "safety_reserve_usd": 4500,
+      "min_qualifying_days_per_payout": 5,
+      "payout_min_balance_usd": 156500,
+      "payout_rule_evidence": "secondary_sources_crosschecked_2026-12-15_official_accordion_not_machine_readable"
     },
     {
       "id": "bulenox-momentum-option2-25000",
@@ -645,7 +901,7 @@
       "contract_limit_minis": 2,
       "daily_loss_limit_usd": 600,
       "payout_cap_usd": null,
-      "payout_cap_status": "not_verified",
+      "payout_cap_status": "crosschecked_secondary_official_accordion_unreadable",
       "min_qualification_days": null,
       "news_trading": true,
       "overnight_holding": false,
@@ -656,11 +912,23 @@
       ],
       "master_activation_fee_usd": 0,
       "master_activation_fee_basis": "none",
-      "payout_cap_rule": "Auszahlungsantrag an Handelstagen nach Aktivierung des Momentum Master möglich; genaue Auszahlungsstaffel nicht verifiziert",
-      "payout_conditions": "Momentum-Qualifikation und anschließende kostenlose Master-Aktivierung erforderlich",
+      "payout_cap_rule": "Maximal Auszahlung 1 / 2 / 3 / ab 4: 1.000 $ / 1.000 $ / 1.000 $ / 1.000 $",
+      "payout_conditions": "Momentum Master: 5 qualifizierende Gewinntage pro Auszahlungszyklus, 35 % Konsistenz, Mindestkontostand 26.500 $, Restreserve nach Auszahlung 1.000 $ oberhalb des Startkapitals.",
       "payout_frequency": "Auszahlungsanträge an Handelstagen möglich",
       "payout_source": "https://bulenox.com/help-center/momentum",
-      "consistency_percent": 35
+      "consistency_percent": 35,
+      "profit_split_percent": 90,
+      "payout_min_usd": 500,
+      "payout_caps_usd": {
+        "payout_1": 1000,
+        "payout_2": 1000,
+        "payout_3": 1000,
+        "payout_4_plus": 1000
+      },
+      "safety_reserve_usd": 1000,
+      "min_qualifying_days_per_payout": 5,
+      "payout_min_balance_usd": 26500,
+      "payout_rule_evidence": "secondary_sources_crosschecked_2026-12-15_official_accordion_not_machine_readable"
     },
     {
       "id": "bulenox-momentum-option2-50000",
@@ -676,7 +944,7 @@
       "contract_limit_minis": 4,
       "daily_loss_limit_usd": 1200,
       "payout_cap_usd": null,
-      "payout_cap_status": "not_verified",
+      "payout_cap_status": "crosschecked_secondary_official_accordion_unreadable",
       "min_qualification_days": null,
       "news_trading": true,
       "overnight_holding": false,
@@ -687,11 +955,23 @@
       ],
       "master_activation_fee_usd": 0,
       "master_activation_fee_basis": "none",
-      "payout_cap_rule": "Auszahlungsantrag an Handelstagen nach Aktivierung des Momentum Master möglich; genaue Auszahlungsstaffel nicht verifiziert",
-      "payout_conditions": "Momentum-Qualifikation und anschließende kostenlose Master-Aktivierung erforderlich",
+      "payout_cap_rule": "Maximal Auszahlung 1 / 2 / 3 / ab 4: 1.500 $ / 2.000 $ / 2.500 $ / 3.000 $",
+      "payout_conditions": "Momentum Master: 5 qualifizierende Gewinntage pro Auszahlungszyklus, 35 % Konsistenz, Mindestkontostand 53.000 $, Restreserve nach Auszahlung 2.000 $ oberhalb des Startkapitals.",
       "payout_frequency": "Auszahlungsanträge an Handelstagen möglich",
       "payout_source": "https://bulenox.com/help-center/momentum",
-      "consistency_percent": 35
+      "consistency_percent": 35,
+      "profit_split_percent": 90,
+      "payout_min_usd": 1000,
+      "payout_caps_usd": {
+        "payout_1": 1500,
+        "payout_2": 2000,
+        "payout_3": 2500,
+        "payout_4_plus": 3000
+      },
+      "safety_reserve_usd": 2000,
+      "min_qualifying_days_per_payout": 5,
+      "payout_min_balance_usd": 53000,
+      "payout_rule_evidence": "secondary_sources_crosschecked_2026-12-15_official_accordion_not_machine_readable"
     },
     {
       "id": "bulenox-momentum-option2-100000",
@@ -707,7 +987,7 @@
       "contract_limit_minis": 8,
       "daily_loss_limit_usd": 2500,
       "payout_cap_usd": null,
-      "payout_cap_status": "not_verified",
+      "payout_cap_status": "crosschecked_secondary_official_accordion_unreadable",
       "min_qualification_days": null,
       "news_trading": true,
       "overnight_holding": false,
@@ -718,11 +998,23 @@
       ],
       "master_activation_fee_usd": 0,
       "master_activation_fee_basis": "none",
-      "payout_cap_rule": "Auszahlungsantrag an Handelstagen nach Aktivierung des Momentum Master möglich; genaue Auszahlungsstaffel nicht verifiziert",
-      "payout_conditions": "Momentum-Qualifikation und anschließende kostenlose Master-Aktivierung erforderlich",
+      "payout_cap_rule": "Maximal Auszahlung 1 / 2 / 3 / ab 4: 2.000 $ / 2.500 $ / 3.000 $ / 4.000 $",
+      "payout_conditions": "Momentum Master: 5 qualifizierende Gewinntage pro Auszahlungszyklus, 35 % Konsistenz, Mindestkontostand 104.500 $, Restreserve nach Auszahlung 3.000 $ oberhalb des Startkapitals.",
       "payout_frequency": "Auszahlungsanträge an Handelstagen möglich",
       "payout_source": "https://bulenox.com/help-center/momentum",
-      "consistency_percent": 35
+      "consistency_percent": 35,
+      "profit_split_percent": 90,
+      "payout_min_usd": 1000,
+      "payout_caps_usd": {
+        "payout_1": 2000,
+        "payout_2": 2500,
+        "payout_3": 3000,
+        "payout_4_plus": 4000
+      },
+      "safety_reserve_usd": 3000,
+      "min_qualifying_days_per_payout": 5,
+      "payout_min_balance_usd": 104500,
+      "payout_rule_evidence": "secondary_sources_crosschecked_2026-12-15_official_accordion_not_machine_readable"
     },
     {
       "id": "bulenox-momentum-option2-150000",
@@ -738,7 +1030,7 @@
       "contract_limit_minis": 12,
       "daily_loss_limit_usd": 3300,
       "payout_cap_usd": null,
-      "payout_cap_status": "not_verified",
+      "payout_cap_status": "crosschecked_secondary_official_accordion_unreadable",
       "min_qualification_days": null,
       "news_trading": true,
       "overnight_holding": false,
@@ -749,11 +1041,23 @@
       ],
       "master_activation_fee_usd": 0,
       "master_activation_fee_basis": "none",
-      "payout_cap_rule": "Auszahlungsantrag an Handelstagen nach Aktivierung des Momentum Master möglich; genaue Auszahlungsstaffel nicht verifiziert",
-      "payout_conditions": "Momentum-Qualifikation und anschließende kostenlose Master-Aktivierung erforderlich",
+      "payout_cap_rule": "Maximal Auszahlung 1 / 2 / 3 / ab 4: 2.500 $ / 3.000 $ / 4.000 $ / 5.000 $",
+      "payout_conditions": "Momentum Master: 5 qualifizierende Gewinntage pro Auszahlungszyklus, 35 % Konsistenz, Mindestkontostand 156.500 $, Restreserve nach Auszahlung 4.500 $ oberhalb des Startkapitals.",
       "payout_frequency": "Auszahlungsanträge an Handelstagen möglich",
       "payout_source": "https://bulenox.com/help-center/momentum",
-      "consistency_percent": 35
+      "consistency_percent": 35,
+      "profit_split_percent": 90,
+      "payout_min_usd": 1000,
+      "payout_caps_usd": {
+        "payout_1": 2500,
+        "payout_2": 3000,
+        "payout_3": 4000,
+        "payout_4_plus": 5000
+      },
+      "safety_reserve_usd": 4500,
+      "min_qualifying_days_per_payout": 5,
+      "payout_min_balance_usd": 156500,
+      "payout_rule_evidence": "secondary_sources_crosschecked_2026-12-15_official_accordion_not_machine_readable"
     }
   ],
   "offers": [
@@ -922,26 +1226,15 @@
   ],
   "payout_verification": {
     "verified_on": "2026-12-15",
-    "status": "partial_official",
+    "status": "crosschecked_secondary_with_official_links",
     "sources": [
-      "https://bulenox.com/",
       "https://bulenox.com/help-center/master",
       "https://bulenox.com/help-center/fast-track",
-      "https://bulenox.com/help-center/momentum"
+      "https://bulenox.com/help-center/momentum",
+      "https://bulenoxdiscountcode.com/guides/bulenox-payout-limits/",
+      "https://copilink.com/prop-firms/bulenox",
+      "https://tradedeskhq.io/changes/bulenox-payout-cap-and-drawdowns-2026-10-28/"
     ],
-    "verified": [
-      "Qualification pass has no minimum trading days",
-      "Qualification must pass review before Master activation",
-      "Fast Track and Momentum permit payout requests on trading days",
-      "Momentum Master activation fee is zero",
-      "Momentum help center names a 35% consistency rule"
-    ],
-    "unverified": [
-      "Exact payout caps per account size and payout number",
-      "Minimum payout amounts",
-      "Specific qualifying profit day thresholds",
-      "Precise profit split for each program"
-    ],
-    "note": "Bulenox help-center accordion sections are not accessible in the public HTML response. Do not infer hidden numeric rules from headings or marketing summaries."
+    "note": "Numeric payout tables corroborated by multiple third-party reproductions of official Bulenox FAQ; official accordion contents not readable in public text extraction. Master payout 4+ has no fixed USD cap but newer rules restrict request to <50% of total Master profit. Confirm with account agreement at payout."
   }
 }
