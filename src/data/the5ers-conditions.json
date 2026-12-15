@@ -209,6 +209,16 @@
     "Seasonal plans and discounted futures prices are observed checkout amounts without verified expiry.",
     "Bootcamp funding fee is payable after passing.",
     "Futures qualifying profit thresholds are not extra fees.",
-    "Only explicitly observed sizes and variants are modeled."
-  ]
+    "Only explicitly observed sizes and variants are modeled.",
+    "Partner discount code 6VGN4MU6 is reported as permanent 10%; do not assume combinability with seasonal checkout discounts."
+  ],
+  "permanent_partner_discount": {
+    "code": "6VGN4MU6",
+    "percent": 10,
+    "affiliate_url": "https://www.the5ers.com/?afmc=uuw",
+    "reported_by": "site_owner",
+    "applies_to": "eligible_programs_at_checkout",
+    "stacking_with_promotions": "not_verified",
+    "expires_at": null
+  }
 }
