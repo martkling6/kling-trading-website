@@ -18,7 +18,11 @@
       "drawdown_usd": 500,
       "platform": "DXFeed",
       "payout_cap": null,
-      "profit_target": 600
+      "profit_target": 600,
+      "min_trading_days": 5,
+      "profit_split_percent": 95,
+      "evaluation_access_days": 30,
+      "payout_cap_rule": "First four approved payouts capped by account size; cap rises 10% per approved payout through fourth; uncapped from fifth"
     },
     {
       "id": "4pt-futures-25000",
@@ -33,7 +37,11 @@
       "drawdown_usd": 1500,
       "platform": "DXFeed",
       "payout_cap": null,
-      "profit_target": 1500
+      "profit_target": 1500,
+      "min_trading_days": 5,
+      "profit_split_percent": 95,
+      "evaluation_access_days": 30,
+      "payout_cap_rule": "First four approved payouts capped by account size; cap rises 10% per approved payout through fourth; uncapped from fifth"
     },
     {
       "id": "4pt-futures-50000",
@@ -48,7 +56,11 @@
       "drawdown_usd": 2500,
       "platform": "DXFeed",
       "payout_cap": null,
-      "profit_target": 3000
+      "profit_target": 3000,
+      "min_trading_days": 5,
+      "profit_split_percent": 95,
+      "evaluation_access_days": 30,
+      "payout_cap_rule": "First four approved payouts capped by account size; cap rises 10% per approved payout through fourth; uncapped from fifth"
     },
     {
       "id": "4pt-futures-100000",
@@ -63,7 +75,11 @@
       "drawdown_usd": 3500,
       "platform": "DXFeed",
       "payout_cap": null,
-      "profit_target": 6000
+      "profit_target": 6000,
+      "min_trading_days": 5,
+      "profit_split_percent": 95,
+      "evaluation_access_days": 30,
+      "payout_cap_rule": "First four approved payouts capped by account size; cap rises 10% per approved payout through fourth; uncapped from fifth"
     },
     {
       "id": "4pt-futures-150000",
@@ -78,7 +94,11 @@
       "drawdown_usd": 5000,
       "platform": "DXFeed",
       "payout_cap": null,
-      "profit_target": 8000
+      "profit_target": 8000,
+      "min_trading_days": 5,
+      "profit_split_percent": 95,
+      "evaluation_access_days": 30,
+      "payout_cap_rule": "First four approved payouts capped by account size; cap rises 10% per approved payout through fourth; uncapped from fifth"
     },
     {
       "id": "4pt-futures-250000",
@@ -93,9 +113,20 @@
       "drawdown_usd": 6000,
       "platform": "DXFeed",
       "payout_cap": null,
-      "profit_target": 10000
+      "profit_target": 10000,
+      "min_trading_days": 5,
+      "profit_split_percent": 95,
+      "evaluation_access_days": 30,
+      "payout_cap_rule": "First four approved payouts capped by account size; cap rises 10% per approved payout through fourth; uncapped from fifth"
     }
   ],
   "offers": [],
-  "affiliate_status": "pending_reactivation"
+  "affiliate_status": "pending_reactivation",
+  "sources": [
+    "https://4proptrader.com/en/futures-funded-account",
+    "https://4proptrader.com/en/faq/futures"
+  ],
+  "notes": [
+    "Official FAQ confirms at least five trading days, 95% reward split, and payout caps on the first four approved payouts. The FAQ contains conflicting older subscription and newer one-time-payment statements; checkout terms govern."
+  ]
 }
