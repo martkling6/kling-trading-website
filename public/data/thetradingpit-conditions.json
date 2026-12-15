@@ -1,0 +1,81 @@
+{
+  "provider": "thetradingpit",
+  "updated_at": "2026-12-15",
+  "currency": "USD",
+  "affiliate_url": "https://affiliate.thetradingpit.com/visit/?bta=12380&brand=thetradingpit",
+  "models": [
+    {
+      "id": "ttp-prime-futures-50000",
+      "provider": "thetradingpit",
+      "family": "prime_futures",
+      "option": null,
+      "size": 50000,
+      "price": 99,
+      "activation": 0,
+      "currency": "USD",
+      "drawdown": "end_of_day",
+      "drawdown_usd": 2000,
+      "profit_target": 3000,
+      "daily_pause_usd": 1000,
+      "contract_limit_minis": 5,
+      "contract_limit_micros": 50,
+      "consistency_percent": 40,
+      "profit_split_percent": 80,
+      "challenge_days": 30,
+      "reset_fee_usd": 79,
+      "payout_cap": null
+    },
+    {
+      "id": "ttp-prime-futures-100000",
+      "provider": "thetradingpit",
+      "family": "prime_futures",
+      "option": null,
+      "size": 100000,
+      "price": 189,
+      "activation": 0,
+      "currency": "USD",
+      "drawdown": "end_of_day",
+      "drawdown_usd": 3000,
+      "profit_target": 6000,
+      "daily_pause_usd": 2000,
+      "contract_limit_minis": 10,
+      "contract_limit_micros": 100,
+      "consistency_percent": 40,
+      "profit_split_percent": 80,
+      "challenge_days": 30,
+      "reset_fee_usd": 149,
+      "payout_cap": null
+    },
+    {
+      "id": "ttp-prime-futures-150000",
+      "provider": "thetradingpit",
+      "family": "prime_futures",
+      "option": null,
+      "size": 150000,
+      "price": 289,
+      "activation": 0,
+      "currency": "USD",
+      "drawdown": "end_of_day",
+      "drawdown_usd": 4500,
+      "profit_target": 9000,
+      "daily_pause_usd": 3000,
+      "contract_limit_minis": 15,
+      "contract_limit_micros": 150,
+      "consistency_percent": 40,
+      "profit_split_percent": 80,
+      "challenge_days": 30,
+      "reset_fee_usd": 229,
+      "payout_cap": null
+    }
+  ],
+  "offers": [],
+  "sources": [
+    "https://client-area.thetradingpit.com/quick-checkout/challenge/futures?country=US&lng=de",
+    "https://www.thetradingpit.com/de/futures"
+  ],
+  "notes": [
+    "Displayed activation fee currently reduced from $129 to $0; do not assume perpetual promotion.",
+    "Prices in USD, checkout may depend on residency.",
+    "Only Prime Futures Challenge; Instant Futures and CFD products excluded until separately modeled."
+  ]
+}
