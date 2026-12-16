@@ -1,0 +1,59 @@
+name: Diagnose Microsoft Clarity on live Wix site (read-only)
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/check-live-clarity.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Fetch published pages and inspect Clarity integration (no modification)
+        shell: bash
+        run: |
+          node --input-type=module <<'JS'
+          const origin = 'https://www.kling-trading.de';
+          const paths = ['/', '/anbietervergleich2027.html', '/4proptrader.html'];
+          let failed = false;
+          for (const path of paths) {
+            const url = origin + path;
+            try {
+              const response = await fetch(url, {
+                redirect: 'follow',
+                signal: AbortSignal.timeout(20000),
+                headers: {
+                  'User-Agent': 'KlingTrading-Clarity-ReadOnly-Diagnostic/1.0',
+                  'Cache-Control': 'no-cache'
+                }
+              });
+              const html = await response.text();
+              const patterns = [
+                /clarity\.ms\/tag\//i,
+                /(?:["']|\.)clarity(?:["']|\()/i,
+                /clarity\.ms/i,
+                /microsoft clarity/i
+              ];
+              const hits = patterns.map(pattern => pattern.test(html));
+              const externalScripts = [...html.matchAll(/<script\b[^>]*\bsrc=["']([^"']+)["']/gi)]
+                .map(item => item[1]).slice(0, 25);
+              const result = {
+                url, responseUrl: response.url, status: response.status,
+                bytes: Buffer.byteLength(html), clarityFoundInRawHtml: hits.some(Boolean),
+                markerMatches: hits, externalScripts
+              };
+              console.log(JSON.stringify(result, null, 2));
+              if (!response.ok || !html.includes('<html')) failed = true;
+            } catch (error) {
+              failed = true;
+              console.error(JSON.stringify({ url, error: String(error) }));
+            }
+          }
+          console.log('Note: absence from server HTML is not proof Clarity never loads dynamically. Browser network check / Clarity dashboard data needed.');
+          if (failed) process.exitCode = 1;
+          JS
