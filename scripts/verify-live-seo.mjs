@@ -1,5 +1,6 @@
 // Read-only live verification of the SEO snippets deployed through Wix.
 // This script never modifies the website or requests indexing.
+// A failed check is diagnostic evidence; it does not trigger a rollback or deployment.
 const baseUrl = 'https://www.kling-trading.de';
 const targets = [
   {
