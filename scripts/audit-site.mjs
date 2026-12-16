@@ -66,6 +66,43 @@ for (const provider of providerFiles) {
 if (warnings.length) console.warn('Datenhinweise (' + warnings.length + '):\\n' + warnings.map(w => ' - ' + w).join('\\n'));
 console.log('Anbieterdaten geprüft: ' + providerFiles.length + ' Anbieter, ' + modelCount + ' Kontomodelle.');
 
+
+// Targeted regression checks for the three GSC-prioritized snippets.
+// Validate generated output, not merely the legacy source templates.
+const seoSnippetTargets = [
+  { path: '4proptrader.html', keyword: '4PropTrader' },
+  { path: 'nextproptrader.html', keyword: 'NextPropTrader' },
+  { path: 'post/der-trailing-drawdown.html', keyword: 'Trailing Drawdown' }
+];
+for (const target of seoSnippetTargets) {
+  const output = join('dist', target.path);
+  if (!existsSync(output)) {
+    errors.push('SEO-Snippet-Ziel fehlt im Build: ' + output);
+    continue;
+  }
+  const html = readFileSync(output, 'utf8');
+  const title = [...html.matchAll(/<title>([^<]+)<\/title>/gi)];
+  const description = [...html.matchAll(/<meta\s+name=["']description["']\s+content=["']([^"']*)["'][^>]*>/gi)];
+  const ogTitle = [...html.matchAll(/<meta\s+property=["']og:title["']\s+content=["']([^"']*)["'][^>]*>/gi)];
+  const ogDescription = [...html.matchAll(/<meta\s+property=["']og:description["']\s+content=["']([^"']*)["'][^>]*>/gi)];
+  const fields = { title, description, ogTitle, ogDescription };
+  for (const [field, matches] of Object.entries(fields)) {
+    if (matches.length !== 1) errors.push('SEO-Snippet benötigt genau ein ' + field + ': ' + target.path + ' (' + matches.length + ')');
+  }
+  if (title.length === 1 && (!title[0][1].toLowerCase().includes(target.keyword.toLowerCase()) || title[0][1].length > 95)) {
+    errors.push('SEO-Titel unpassend: ' + target.path);
+  }
+  if (description.length === 1 && (!description[0][1].toLowerCase().includes(target.keyword.toLowerCase()) || description[0][1].length < 70 || description[0][1].length > 190)) {
+    errors.push('SEO-Beschreibung unpassend oder unvollständig: ' + target.path);
+  }
+  if (description.length === 1 && ogDescription.length === 1 && description[0][1] !== ogDescription[0][1]) {
+    errors.push('SEO- und OG-Beschreibung widersprechen sich: ' + target.path);
+  }
+  if (!/<meta\s+name=["']robots["']\s+content=["']index,follow[^"']*["']/i.test(html)) {
+    errors.push('SEO-Ziel nicht auf index,follow: ' + target.path);
+  }
+}
+
 if (errors.length) {
   console.error('SEO-/Build-Prüfung fehlgeschlagen (' + errors.length + '):\n' + errors.map(e => ' - ' + e).join('\n'));
   process.exitCode = 1;
