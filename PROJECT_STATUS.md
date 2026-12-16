@@ -1,0 +1,41 @@
+# Kling Trading – verbindlicher Projektstatus
+Stand: 2026-12-16. Quelle: Repository auf main, bestehende Projektentscheidungen und GitHub Actions. **Code vorhanden** ist nicht automatisch **live verifiziert**.
+
+## Ziel und Rahmen
+Deutschsprachiges Prop-Trading-Informations- und Affiliateportal https://www.kling-trading.de/. Prioritäten: korrekte Anbieterinformationen, hilfreicher Vergleich, organischer Google-Traffic, transparente Affiliate-Conversions. Bestehende Wix-Seite weiterentwickeln; **keine zweite Wix-Seite anlegen**.
+
+## Bereits umgesetzt / nicht erneut als neue Idee vorschlagen
+- Design und Grundstruktur in den vergangenen Projektarbeiten umfassend überarbeitet.
+- Anbieter- und Kontomodellvergleich **bereits vorhanden**: Filter und Vergleich; laut Repository-Audit 6 Anbieter und 63 Kontomodelle. **Keinen zweiten Prop-Firm-Finder vorschlagen.**
+- Anbieterprofile und strukturierte Konditionsdaten, u. a. Bulenox-Auszahlungsregeln.
+- Wissens-/SEO-Inhalte zu Drawdown-Arten, Auszahlung und Konsistenzregeln sowie weitere bestehende Seiten.
+- Sitemap, Canonical-/OG-Prüfungen, interne Verlinkungen und Search-Console-Indexierung bereits wiederholt bearbeitet. **Keine pauschalen Komplettprüfungen ohne konkreten Anlass.**
+- GitHub Actions Build/Check und SEO-/Provider-Audit vorhanden.
+- Laufende Überwachung von Anbieterbedingungen und Rabattaktionen über separate Automationen eingerichtet (nicht mit Website-Deploy gleichsetzen).
+
+## Technischer Stand (nachgewiesen im Repository)
+- Repository: martkling6/kling-trading-website, Branch main; Astro 5, Wix CLI.
+- `npm run build` führt Astro-Build und `scripts/audit-site.mjs` aus.
+- `public/sitemap.xml` enthält **27 URLs einschließlich Startseite** (Stand 2026-12-16).
+- `wix.config.json` enthält eine CLI-Projekt-Site-ID; die Wix-Connector-Ansicht der veröffentlichten Website meldet eine andere ID. Ursache **ungeklärt**; IDs nicht eigenmächtig ersetzen.
+- GitHub Actions `publish-wix.yml`: Release **bewusst pausiert**, weil API-Key-Login erfolgreich ist, aber `wix release` mit Wix-404 'site not found' scheitert. `diagnose-wix.yml` erfolgreich, bestätigt Login als 'KlingTrading', **nicht** Projektzugriff.
+- Codespaces: interaktives `npx wix whoami` meldete m.kling91@icloud.com; Veröffentlichung laut Nutzer über Codespaces funktionierend. Kein automatischer Live-Deploy freigegeben.
+- Wix-Connector: eine veröffentlichte Website Kling Trading, https://www.kling-trading.de/.
+
+## Offene Arbeit / Prioritäten
+1. **Datenbasierte SEO-Priorisierung:** Google Search Console Leistungsdaten (Suchanfragen, Seiten, Klicks, Impressionen, Positionen) auswerten, bevor neue Seiten geplant werden. Daten noch nicht vorliegend.
+2. **Affiliate-Conversion-Messung:** Prüfen, ob Anbieter-Klicks erfasst werden; nur bei tatsächlicher Lücke einführen. Kein doppelter Vergleich.
+3. **Wix GitHub Actions Release:** Projekt-/Site-Zuordnung und API-Key-Zugriff isoliert diagnostizieren; keine Änderungen an Live-Site oder IDs ohne Nachweis.
+4. **Neue Inhalte:** Nur nach Keyword-/Content-Gap-Nachweis und Dublettenabgleich.
+
+## Statusdefinition
+- **Idee**: nur diskutiert.
+- **Geplant**: dokumentiert, nicht umgesetzt.
+- **Im Code umgesetzt**: im Repository nachgewiesen.
+- **Build geprüft**: CI/Build erfolgreich.
+- **Live veröffentlicht**: Deployment bestätigt.
+- **Live verifiziert**: konkrete URL/Funktion geprüft.
+- **Blockiert**: Ursache und nächster Schritt dokumentiert.
+
+## Verbindliche Fortsetzung
+Vor jeder Empfehlung `PROJECT_STATUS.md`, `AGENTS.md`, offene GitHub Issues und betroffene Quelldateien lesen. Keine abgeschlossenen Funktionen erneut als neu vorschlagen. Nach jeder Arbeit Status/Issue/Changelog aktualisieren. Nicht stillschweigend 'live' behaupten.
