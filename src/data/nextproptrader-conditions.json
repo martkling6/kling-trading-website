@@ -1,6 +1,6 @@
 {
   "provider": "nextproptrader",
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "currency": "EUR",
   "affiliate_url": "https://nextproptrader.com/partner/kling",
   "models": [
@@ -179,6 +179,24 @@
       "affiliate_url": "https://nextproptrader.com/partner/kling",
       "status": "partner_reported_active",
       "checkout_verified": false
+    },
+    {
+      "id": "npt-email-flash-2026-12-16",
+      "code": null,
+      "percent": 50,
+      "scope": "all_accounts_resets_bundles",
+      "families": [
+        "futures_evaluation"
+      ],
+      "permanent": false,
+      "expires_at": "2026-12-16T22:00:00+01:00",
+      "source": "NextPropTrader official promotional emails 2026-12-16: Today only. 50% OFF everything; Cash open in 30 minutes. 50% OFF.",
+      "affiliate_url": "https://nextproptrader.com/partner/kling",
+      "status": "email_confirmed_time_limited",
+      "checkout_verified": false,
+      "timezone_note": "Email states 22:00 but does not specify timezone; Europe/Berlin used conservatively, verify with provider.",
+      "example": "50k account advertised for EUR 85",
+      "no_extension_claimed": true
     }
   ],
   "sources": [
@@ -190,7 +208,8 @@
     "95 EUR funded fee is monthly, not a one-time activation fee; one monthly fee covers up to five active funded accounts per trader.",
     "Permanent partner code TGF10: 10% as reported by partner; use own partner landing page.",
     "Temporary campaigns are announced by email and should be updated separately after verification.",
-    "Official payout FAQ: no fixed payout max or cadence, minimum $50, funded KYC/threshold/Lucky Punch/Daily Lucky Punch and effectively 5 profitable days."
+    "Official payout FAQ: no fixed payout max or cadence, minimum $50, funded KYC/threshold/Lucky Punch/Daily Lucky Punch and effectively 5 profitable days.",
+    "16 Dec 2026 email promotion: 50% on all accounts, resets and bundles; ends at 22:00 per email (timezone not specified). Automatically expires in comparison; do not overwrite baseline prices."
   ],
   "promotion_update_source": "NextPropTrader partner emails; temporary promotions should only replace baseline after verification"
 }
