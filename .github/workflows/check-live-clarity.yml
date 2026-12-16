@@ -57,3 +57,44 @@ jobs:
           console.log('Note: absence from server HTML is not proof Clarity never loads dynamically. Browser network check / Clarity dashboard data needed.');
           if (failed) process.exitCode = 1;
           JS
+      - name: Check browser-loaded Clarity script and requests (ephemeral browser)
+        shell: bash
+        run: |
+          npm install --no-save --ignore-scripts playwright-core
+          node --input-type=module <<'JS'
+          import { chromium } from 'playwright-core';
+          import { execSync } from 'node:child_process';
+          const executablePath = execSync('command -v google-chrome || command -v chromium || command -v chromium-browser', {encoding:'utf8'}).trim().split('\\n')[0];
+          console.log('Chrome available: '+executablePath);
+          const browser = await chromium.launch({executablePath, headless: true, args:['--no-sandbox']});
+          for(const path of ['/', '/anbietervergleich2027.html', '/4proptrader.html']){
+            const page = await browser.newPage({locale:'de-DE'});
+            const clarityRequests=[];
+            page.on('request',req=>{if(/(?:^|\\.)clarity\\.ms|clarity\\.microsoft\\.com/i.test(new URL(req.url()).hostname)){clarityRequests.push(req.url().split('?')[0])}});
+            try {
+              await page.goto('https://www.kling-trading.de'+path,{waitUntil:'domcontentloaded',timeout:25000});
+              await page.waitForTimeout(5000);
+              const before = await page.evaluate(()=>({
+                clarityFunction:typeof window.clarity,
+                clarityScriptSrcs:[...document.scripts].map(x=>x.src).filter(x=>/clarity/i.test(x)),
+                wCount:document.scripts.length
+              }));
+              let clickedConsent = false;
+              for(const label of ['Alle akzeptieren','Alle zulassen','Akzeptieren','Accept all','Accept All']){
+                const button=page.getByRole('button',{name:label,exact:true}).first();
+                if(await button.isVisible().catch(()=>false)){
+                  await button.click().catch(()=>{});
+                  clickedConsent=true; await page.waitForTimeout(5000); break;
+                }
+              }
+              const after = await page.evaluate(()=>({
+                clarityFunction:typeof window.clarity,
+                clarityScriptSrcs:[...document.scripts].map(x=>x.src).filter(x=>/clarity/i.test(x)),
+                wCount:document.scripts.length
+              }));
+              console.log(JSON.stringify({path,before,after,clickedConsent,clarityRequests:[...new Set(clarityRequests)]},null,2));
+            }catch(error){console.error(JSON.stringify({path,error:String(error)}));process.exitCode=1}
+            await page.close();
+          }
+          await browser.close();
+          JS
