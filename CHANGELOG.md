@@ -2,6 +2,11 @@
 
 Dieses Protokoll dokumentiert bestätigte Projektverwaltung und künftig umgesetzte Änderungen. Frühere Änderungen werden **nicht rückwirkend als einzeln verifiziert** ausgegeben; Git-Historie bleibt die technische Quelle.
 
+## 2026-12-16 – Drei datengestützte Blog-Keyword-Chancen recherchiert
+- OpenSEO/DataForSEO-Kennzahlen für Deutschland und aktuelle Google-Top-10-Suchergebnisse gegen die bestehenden 27 Sitemap-Seiten und Ratgeber geprüft.
+- Drei thematisch abgegrenzte Keyword-Cluster priorisiert: Funded Account (1.300/Monat, KD 11), Prop Trading ohne Challenge (50/Monat, KD 0; Instant-Funding-Cluster), Futures Prop Firm (320/Monat, KD 10).
+- Empfehlung: zuerst einen eigenständigen fundierten Funded-Account-Ratgeber schreiben. Details: `docs/SEO_KEYWORDS_BLOG_2026-12-16.md`, Issue #4. Keine Live-Seitenänderung.
+
 ## 2026-12-16 – Microsoft Clarity auf Wix-Headless-Webseite live bestätigt
 - Nutzer hat Microsoft Clarity als Wix-Integration eingerichtet. Live-Diagnose per echtem Chrome auf Startseite, Anbietervergleich und 4PropTrader: Clarity-Skript wird über Wix dynamisch nachgeladen; Netzwerkrequests zu Microsoft-Clarity-Endpunkten beobachtet ([Actions #49886279970](https://github.com/martkling6/kling-trading-website/actions/runs/49886279970)).
 - Clarity erscheint nicht im Server-HTML; **keinen zusätzlichen Clarity-Code in GitHub einbauen**. Nur lesende Diagnose-Workflow-Datei in GitHub ergänzt; Live-Seite nicht verändert.
