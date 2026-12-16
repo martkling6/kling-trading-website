@@ -7,19 +7,20 @@
 
 | Reihenfolge | Status im Code | Thema | Ziel-URL nach Veröffentlichung | Quelldatei |
 |---|---|---|---|---|
-| 1 | GitHub main, zum Live-Release bereit | Funded Account erklärt – Kosten, Regeln & Weg zum Konto | `/funded-account.html` | `src/legacy/funded-account.html` |
+| 1 | **Live veröffentlicht und technisch verifiziert (16.12.2026)** | Funded Account erklärt – Kosten, Regeln & Weg zum Konto | `/funded-account.html` | `src/legacy/funded-account.html` |
 | 2 | isolierter Entwurf, **nicht im Build** | Prop Trading ohne Challenge – Instant Funding | `/prop-trading-ohne-challenge.html` | `content/blog-drafts/prop-trading-ohne-challenge.html` |
 | 3 | isolierter Entwurf, **nicht im Build** | Futures Prop Firms – Funding, Regeln und Kosten | `/futures-prop-firm.html` | `content/blog-drafts/futures-prop-firm.html` |
 
 Alle Beiträge sind eigenständig verfasst, nicht aus anderen Webseiten übernommen. Inhalt: ungefähr 1.350–1.600 Wörter je Beitrag, zwei **eigene inline-SVG-Diagramme** pro Artikel (responsive und barrierearm mit `title`/`desc`), übersichtliche Kapitel, sinnvoll platzierte interne Links auf bestehende Ratgeber/Anbieterprofile, offizielle externe Quellen, FAQ und konkrete Risikohinweise. Keine erfundenen Preis-/Payout-Versprechen. Je Beitrag eigene Title- und Meta-Description-Strategie, kanonische URL und Article JSON-LD.
 
-## Artikel 1 – sofortiger Release-Schritt
+## Artikel 1 – live veröffentlicht und geprüft (16.12.2026)
 
 - Nur `src/legacy/funded-account.html` erzeugt eine zusätzliche Astro-Route.
 - `src/legacy/blog.html`, `src/legacy/wissen.html` und `src/legacy/anbietervergleich2027.html` verlinken den Artikel kontextbezogen.
 - `public/sitemap.xml` enthält genau diese neue Artikel-URL, nicht die Entwürfe.
 - `npm run check` und `npm run build` prüfen alle bestehenden Seiten, das neue HTML und die beiden isolierten Entwürfe.
 - Veröffentlichungsbefehl in der **bereits authentifizierten Codespaces-Umgebung**: `git pull origin main && npm run build && npx wix release`. Der bestehende GitHub-Actions-Auto-Deploy bleibt pausiert; keine Wix-Site-ID, API-Key- oder Konfigurationseinstellungen geändert.
+- **Erledigt 16.12.2026:** Nutzer hat interaktiven Codespaces-Wix-Release bestätigt. Live-Prüfung [Actions #49917706535](https://github.com/martkling6/kling-trading-website/actions/runs/49917706535) mit 18/18 erfolgreichen Checks: Artikel 200, Metadaten, strukturierte Daten, SVGs, CSS, interne Links, Wix `pages-sitemap.xml`, die zwei geplanten Artikel weiter 404. Google URL-Prüfung: „URL ist Google nicht bekannt“, gesonderte Indexierungsanforderung erforderlich.
 - **Nur nach erfolgreich bestätigtem Release** die Live-URL `https://www.kling-trading.de/funded-account.html` (HTTP 200, Meta-Tags, lesbarer Artikel, SVGs) und die Blog-/Wissen-Verlinkungen im Browser prüfen. Danach ggf. Indexierung über Search Console beantragen. Nicht „live“ melden, wenn nur CI erfolgreich war.
 
 ## Geplante Veröffentlichungsabstände (unverbindlicher Vorschlag)
