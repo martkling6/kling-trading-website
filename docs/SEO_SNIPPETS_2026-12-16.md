@@ -1,5 +1,5 @@
 # Snippet-Optimierung – 4PropTrader, NextPropTrader und Trailing Drawdown
-Datum: 2026-12-16 · Status: **Im GitHub-Code umgesetzt, Live-Publikation ausstehend**.
+Datum: 2026-12-16 · Status: **Im GitHub-Code umgesetzt; Build/TypeScript/SEO-Snippet-Audit erfolgreich; bereit für manuelle Wix-Veröffentlichung**. Live-Publikation ausstehend.
 Datenbasis: `docs/SEO_GSC_2026-12-16.md` (Google Search Console; 13.09.–10.12.2026; 11.–13.12.2026 ausgeschlossen).
 
 ## Was geändert wurde
