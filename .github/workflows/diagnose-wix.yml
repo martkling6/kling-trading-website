@@ -1,0 +1,39 @@
+name: Diagnose Wix CLI access (no deployment)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  diagnose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out Wix project
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Install Wix CLI
+        run: npm install --global @wix/cli
+      - name: Confirm Wix API key is present
+        env:
+          WIX_API_KEY: ${{ secrets.WIX_API_KEY }}
+        run: |
+          test -n "$WIX_API_KEY" || { echo "::error::WIX_API_KEY missing"; exit 1; }
+      - name: Authenticate using GitHub secret
+        env:
+          WIX_API_KEY: ${{ secrets.WIX_API_KEY }}
+        run: wix login --api-key "$WIX_API_KEY"
+      - name: Identify authenticated Wix account
+        run: wix whoami
+      - name: Inspect project identifiers (no changes)
+        run: |
+          node -e "const c=require('./wix.config.json'); console.log('projectType:',c.projectType); console.log('siteId:',c.siteId); console.log('appId:',c.appId); console.log('outputDirectory:',c.site?.outputDirectory)"
+      - name: Report diagnostic scope
+        run: |
+          echo 'Diagnostic complete. No preview or release command was executed.'
+          echo 'Authentication success alone does not confirm access to the configured site.'
