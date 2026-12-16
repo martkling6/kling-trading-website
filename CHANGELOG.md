@@ -2,6 +2,11 @@
 
 Dieses Protokoll dokumentiert bestätigte Projektverwaltung und künftig umgesetzte Änderungen. Frühere Änderungen werden **nicht rückwirkend als einzeln verifiziert** ausgegeben; Git-Historie bleibt die technische Quelle.
 
+## 2026-12-16 – Issue #1 abgeschlossen (GSC-Leistungsanalyse)
+- Google Search Console über OpenSEO erfolgreich verbunden und echte Suchdaten für 2026-09-13 bis 2026-12-13 sowie die letzten 28 Tage ausgelesen.
+- Datenbasierte SEO-Priorisierung unter `docs/SEO_GSC_2026-12-16.md` abgelegt; keine Live-Seiten geändert.
+- Issue #1 als abgeschlossen dokumentiert; nächster Arbeitsschritt ist gezielte 4Proptrader-Snippet-Optimierung.
+
 ## 2026-12-16 – Issue #1 gestartet (Google Search Console)
 - Projektstatus und Arbeitsanweisungen gelesen; keine erneute allgemeine SEO-Prüfung gestartet.
 - Im Repository liegen bislang keine Search-Console-Leistungsdaten für Klicks, Impressionen, CTR und Suchpositionen vor.
