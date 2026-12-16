@@ -103,6 +103,26 @@ for (const target of seoSnippetTargets) {
   }
 }
 
+// Focused internal links added after the Search Console landing-page review.
+// Guard against broken article-to-guide navigation without auditing the entire site again.
+const editorialLinkChecks = [
+  ['was-ist-proptrading.html', '/funded-account.html'],
+  ['post/der-trailing-drawdown.html', '/prop-trading-drawdown-arten.html'],
+  ['post/der-trailing-drawdown.html', '/anbietervergleich2027.html'],
+  ['post/topstepx-plattform.html', '/funded-account.html'],
+  ['post/topstepx-plattform.html', '/anbietervergleich2027.html'],
+  ['nextproptrader.html', '/funded-account.html'],
+  ['4proptrader.html', '/prop-trading-drawdown-arten.html']
+];
+for (const [source, target] of editorialLinkChecks) {
+  const builtSource = join('dist', source);
+  const builtTarget = join('dist', target.slice(1));
+  if (!existsSync(builtSource)) { errors.push('Interner Link: Quellseite fehlt: ' + source); continue; }
+  if (!existsSync(builtTarget)) errors.push('Interner Link: Zielseite fehlt: ' + target);
+  const html = readFileSync(builtSource, 'utf8');
+  if (!html.includes('href="' + target + '"')) errors.push('Interner Link fehlt: ' + source + ' → ' + target);
+}
+
 if (errors.length) {
   console.error('SEO-/Build-Prüfung fehlgeschlagen (' + errors.length + '):\n' + errors.map(e => ' - ' + e).join('\n'));
   process.exitCode = 1;
