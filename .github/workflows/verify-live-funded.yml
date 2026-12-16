@@ -34,7 +34,7 @@ jobs:
           function decode(s) {
             return s.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&lt;/g,'<').replace(/&gt;/g,'>');
           }
-          const targets = ['/funded-account.html','/blog.html','/wissen.html','/anbietervergleich2027.html','/sitemap.xml','/blog-features.css',
+          const targets = ['/funded-account.html','/blog.html','/wissen.html','/anbietervergleich2027.html','/sitemap.xml','/pages-sitemap.xml','/blog-features.css',
             '/prop-trading-ohne-challenge.html','/futures-prop-firm.html'];
           const res = {};
           for (const path of targets) {
@@ -46,7 +46,8 @@ jobs:
               console.error(JSON.stringify({path,error:String(e)}));
             }
           }
-          console.log('SITEMAP BODY:', res['/sitemap.xml'].body.slice(0,2000));
+          console.log('SITEMAP BODY:', res['/sitemap.xml'].body.slice(0,1000));
+          console.log('PAGES-SITEMAP: funded-account mention',res['/pages-sitemap.xml'].body.includes('funded-account'),'status',res['/pages-sitemap.xml'].status,'preview',res['/pages-sitemap.xml'].body.slice(0,1200));
           const compareHtml = res['/anbietervergleich2027.html'].body;
           const i=compareHtml.indexOf('funded-account');
           console.log('ANBIETERVERGLEICH: funded-account substring index',i);
@@ -69,7 +70,8 @@ jobs:
           check('Blog listing live',res['/blog.html'].status===200 && res['/blog.html'].body.includes('href="/funded-account.html"'));
           check('Wissen link live',res['/wissen.html'].status===200 && res['/wissen.html'].body.includes('href="/funded-account.html"'));
           check('Anbietervergleich link live',res['/anbietervergleich2027.html'].status===200 && res['/anbietervergleich2027.html'].body.includes('href="/funded-account.html"'));
-          check('Sitemap lists Funded',res['/sitemap.xml'].status===200 && res['/sitemap.xml'].body.includes('<loc>https://www.kling-trading.de/funded-account.html</loc>'));
+          check('Wix sitemap index references pages sitemap',res['/sitemap.xml'].status===200 && res['/sitemap.xml'].body.includes('https://www.kling-trading.de/pages-sitemap.xml'));
+          check('Wix pages-sitemap lists Funded',res['/pages-sitemap.xml'].status===200 && res['/pages-sitemap.xml'].body.includes('https://www.kling-trading.de/funded-account.html'));
           check('Editorial stylesheet live',res['/blog-features.css'].status===200 && res['/blog-features.css'].body.includes('.ed-hero'));
           for (const path of ['/prop-trading-ohne-challenge.html','/futures-prop-firm.html']) {
             const x=res[path];
