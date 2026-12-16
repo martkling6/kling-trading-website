@@ -1,0 +1,23 @@
+name: Verify live Wix SEO snippets (read-only)
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/verify-live-seo.yml'
+      - 'scripts/verify-live-seo.mjs'
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Fetch and verify live SEO metadata (no deployment)
+        run: node scripts/verify-live-seo.mjs
