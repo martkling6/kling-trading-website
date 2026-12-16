@@ -2,6 +2,11 @@
 
 Dieses Protokoll dokumentiert bestätigte Projektverwaltung und künftig umgesetzte Änderungen. Frühere Änderungen werden **nicht rückwirkend als einzeln verifiziert** ausgegeben; Git-Historie bleibt die technische Quelle.
 
+## 2026-12-16 – Erste externe Redaktion für freiwillige Erwähnung kontaktiert
+- Für Trading-Treff exklusiven, nicht öffentlichen Fachbeitragsentwurf zu tatsächlichem Futures-Drawdown-Spielraum und CME-ES/MES/NQ/MNQ-Kontraktwerten erstellt (`docs/outreach/trading-treff-gastbeitrag-drawdown-entwurf-2026-12-16.md`); Beispiele hypothetisch, Quellen genannt, KI-Unterstützung und erforderliche menschliche Endprüfung gekennzeichnet.
+- Redaktionsempfänger über offizielle Kontaktseite verifiziert. iCloud-E-Mail mit sachlicher Themenanfrage an `info@trading-treff.de` **gesendet**; Betreff „Fachbeitragsvorschlag: 50K-Futures-Challenge – Drawdown und tatsächliches Risiko“, Status `submitted`, Gesendet-Kopie bestätigt.
+- Kein Artikel an Dritte übertragen, keine Zusage, kein bezahlter/verabredeter Backlink. Rückmeldung offen. Dokumentiert in Issue #6. Keine Wix-Live-Änderung.
+
 ## 2026-12-16 – Interne SEO-Kontextlinks verbessert und Backlink-Chancen geprüft
 - 7 neue, redaktionell eingebettete interne Kontextlinks über 5 existierende Seiten: Prop-Trading-Grundlagen, Trailing-Drawdown-Ratgeber, TopstepX-Ratgeber, NextPropTrader und 4PropTrader. Ziele: neuer Funded-Account-Ratgeber, aktueller Drawdown-Erklärartikel und bestehender Anbietervergleich.
 - Früheren TopstepX-Hinweis auf inzwischen historische Plattform-/Rabattangaben präzisiert. Keine Änderung von SEO-Titel, Meta-Beschreibung, URL/Canonical, Anbieterpreisen, Affiliate-Links oder der zwei unveröffentlichten Artikel.
