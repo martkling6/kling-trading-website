@@ -12,7 +12,10 @@ jobs:
         with:
           node-version: '22'
       - run: npm install
-      - run: npm run build
+      - name: Check Astro and TypeScript
+        run: npm run check
+      - name: Build and audit sitemap, SEO metadata and provider data
+        run: npm run build
       - uses: actions/upload-artifact@v4
         with:
           name: kling-trading-dist
