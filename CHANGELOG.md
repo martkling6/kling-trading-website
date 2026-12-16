@@ -2,6 +2,11 @@
 
 Dieses Protokoll dokumentiert bestätigte Projektverwaltung und künftig umgesetzte Änderungen. Frühere Änderungen werden **nicht rückwirkend als einzeln verifiziert** ausgegeben; Git-Historie bleibt die technische Quelle.
 
+## 2026-12-16 – Issue #2 Affiliate-Klickmessung gezielt begonnen
+- Im Code des bestehenden Anbietervergleichs sechs Anbieter und dynamische Affiliate-Links überprüft; kein eigener Klick-Event-Tracker erkennbar.
+- OpenSEO Google Analytics ist nicht verbunden. Als mögliche vorhandene Quelle Wix Analytics „Button-Klicks“ identifiziert; Funktion für die konkrete Headless-Seite noch nicht bestätigt.
+- GitHub Issue #2 mit Ergebnis und Datenschutz-/Dublettenprüfung aktualisiert; keine Website- oder Trackingänderungen durchgeführt.
+
 ## 2026-12-16 – Wix-Live-SEO erfolgreich verifiziert
 - Nach vom Nutzer bestätigtem Codespaces-Release die drei Seiten `/4proptrader.html`, `/nextproptrader.html` und `/post/der-trailing-drawdown.html` direkt über GitHub Actions abgerufen.
 - Alle drei Seiten antworten mit HTTP 200; SEO-Titel, Meta-Beschreibung, Open-Graph-Titel und -Beschreibung stimmen mit dem freigegebenen Code überein ([Live-Prüfung #49881407486](https://github.com/martkling6/kling-trading-website/actions/runs/49881407486)).
