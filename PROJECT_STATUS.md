@@ -30,6 +30,8 @@ Deutschsprachiges Prop-Trading-Informations- und Affiliateportal https://www.kli
 
 5. **Kontextuelle interne SEO-Verlinkung & Earned Backlinks (Issue #6, 16.12.2026):** Auf Basis der vorhandenen GSC-Daten 7 sinnvolle neue Kontextlinks in 5 bestehenden Seiten **nur im GitHub-Code** ergänzt, mit Fokus auf Funded-Account-Ratgeber, Drawdown-Modelle und bestehenden Anbietervergleich. Alte TopstepX-Rabattnennung eindeutig als historische Information gekennzeichnet. Build/SEO-/Link-Audit erfolgreich ([Actions #49921668856](https://github.com/martkling6/kling-trading-website/actions/runs/49921668856)). **Noch nicht über Wix neu veröffentlicht**. OpenSEO fand im eigenen Backlink-Index derzeit keine Referrer (unvollständige Datenabdeckung möglich). Drei seriöse, thematisch passende mögliche redaktionelle Kontaktstellen recherchiert; keine Outreach-Nachrichten versandt und keine Links versprochen. Bericht: `docs/SEO_INTERNE_LINKS_BACKLINKS_2026-12-16.md`.
 
+6. **Externe Erwähnungen / Trading-Treff-Outreach (Issue #6, 16.12.2026):** Erste gezielte Kontaktaufnahme an offizielle Redaktion `info@trading-treff.de` **tatsächlich über iCloud versandt** (Status `submitted`, Kopie in Gesendet); nur sachlichen Gastbeitrag zu Futures-Kontraktgrößen und Drawdown angeboten, **kein Linkkauf / kein versprochener Backlink**. Eigenständiger, mit KI-Unterstützung erstellter Fachentwurf unter `docs/outreach/trading-treff-gastbeitrag-drawdown-entwurf-2026-12-16.md`; bedarf redaktioneller und fachlicher Freigabe. **Antwort ausstehend**; keine neue Live-Webseite-Veröffentlichung.
+
 ## Statusdefinition
 - **Idee**: nur diskutiert.
 - **Geplant**: dokumentiert, nicht umgesetzt.
