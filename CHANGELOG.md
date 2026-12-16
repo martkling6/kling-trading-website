@@ -2,6 +2,13 @@
 
 Dieses Protokoll dokumentiert bestätigte Projektverwaltung und künftig umgesetzte Änderungen. Frühere Änderungen werden **nicht rückwirkend als einzeln verifiziert** ausgegeben; Git-Historie bleibt die technische Quelle.
 
+## 2026-12-16 – Drei Blogartikel fertig, erster technisch veröffentlichungsbereit
+- Vollständige Ratgeber zu **Funded Account**, **Prop Trading ohne Challenge / Instant Funding** und **Futures Prop Firm** mit jeweils zwei originalen inline-SVG-Diagrammen, mobilem dunklem Kling-Trading-Design, erklärenden Beispielen, Quellen, FAQ und internen Verlinkungen erstellt.
+- **Nur** `src/legacy/funded-account.html` als neue route-fähige Quelle auf `main`; Blog, Wissen, Vergleich und XML-Sitemap verlinken ausschließlich diesen Artikel. Neues CSS `public/blog-features.css`.
+- Zwei weitere vollständige Artikel ausschließlich unter `content/blog-drafts/`, von Astro-Build und Sitemap ausgeschlossen. Veröffentlichung nur später nach eigener Freigabe und Quellenaktualisierung.
+- Bestehenden Build um Editorial-Check erweitert: strukturierte Daten, SEO und Grafiken des ersten Artikels sowie Separation der Entwürfe. CI `npm run check` und `npm run build` **erfolgreich** ([Actions #49914488089](https://github.com/martkling6/kling-trading-website/actions/runs/49914488089)). Lokale Chromium-Previews bei 1440/390 px: keine JS-Fehler und kein horizontales Seiten-Overflow.
+- Gestaffelter Rollout samt Freigabecheckliste in `docs/BLOG_SERIE_FUNDED_2026-12-16.md`, GitHub Issue #4. **Noch kein Wix-Live-Release**; bereits autorisierter erster Artikel muss über den funktionierenden Codespaces-Weg veröffentlicht werden.
+
 ## 2026-12-16 – Drei datengestützte Blog-Keyword-Chancen recherchiert
 - OpenSEO/DataForSEO-Kennzahlen für Deutschland und aktuelle Google-Top-10-Suchergebnisse gegen die bestehenden 27 Sitemap-Seiten und Ratgeber geprüft.
 - Drei thematisch abgegrenzte Keyword-Cluster priorisiert: Funded Account (1.300/Monat, KD 11), Prop Trading ohne Challenge (50/Monat, KD 0; Instant-Funding-Cluster), Futures Prop Firm (320/Monat, KD 10).
