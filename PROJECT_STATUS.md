@@ -23,7 +23,7 @@ Deutschsprachiges Prop-Trading-Informations- und Affiliateportal https://www.kli
 - Wix-Connector: eine veröffentlichte Website Kling Trading, https://www.kling-trading.de/.
 
 ## Offene Arbeit / Prioritäten
-1. **GSC-Leistungsanalyse abgeschlossen (2026-12-16):** Echte Suchdaten bis 2026-12-13 ausgewertet; Report: `docs/SEO_GSC_2026-12-16.md`. Nächste SEO-Maßnahme: 4Proptrader-Snippet/CTR gezielt verbessern, dann Wirkung verfolgen. Keine neue Seite ohne begründete Suchintention.
+1. **GSC-Leistungsanalyse abgeschlossen (2026-12-16):** Echte Suchdaten mit bereinigtem Enddatum 2026-12-10 ausgewertet (11.–13.12. auf Nutzerwunsch ausgeschlossen); Report: `docs/SEO_GSC_2026-12-16.md`. Nächste SEO-Maßnahme: 4Proptrader-Snippet/CTR gezielt verbessern, dann Wirkung verfolgen. Keine neue Seite ohne begründete Suchintention.
 2. **Affiliate-Conversion-Messung:** Prüfen, ob Anbieter-Klicks erfasst werden; nur bei tatsächlicher Lücke einführen. Kein doppelter Vergleich.
 3. **Wix GitHub Actions Release:** Projekt-/Site-Zuordnung und API-Key-Zugriff isoliert diagnostizieren; keine Änderungen an Live-Site oder IDs ohne Nachweis.
 4. **Neue Inhalte:** Nur nach Keyword-/Content-Gap-Nachweis und Dublettenabgleich.
