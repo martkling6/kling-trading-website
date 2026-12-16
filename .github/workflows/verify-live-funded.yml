@@ -1,0 +1,78 @@
+name: Verify live Funded Account release (read-only)
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/verify-live-funded.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check published article, SEO, links, CSS and isolated drafts
+        shell: bash
+        run: |
+          node --input-type=module <<'JS'
+          const base = 'https://www.kling-trading.de';
+          const checks = [];
+          async function get(path) {
+            const response = await fetch(base + path, {
+              redirect: 'follow',
+              signal: AbortSignal.timeout(25000),
+              headers: { 'User-Agent': 'KlingTrading-Live-Editorial-ReadOnly/1.0', 'Cache-Control': 'no-cache' }
+            });
+            return { status: response.status, ok: response.ok, url: response.url, body: await response.text() };
+          }
+          function check(name, passed, details = '') {
+            checks.push({name, passed: Boolean(passed), details});
+          }
+          function decode(s) {
+            return s.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&lt;/g,'<').replace(/&gt;/g,'>');
+          }
+          const targets = ['/funded-account.html','/blog.html','/wissen.html','/anbietervergleich2027.html','/sitemap.xml','/blog-features.css',
+            '/prop-trading-ohne-challenge.html','/futures-prop-firm.html'];
+          const res = {};
+          for (const path of targets) {
+            try {
+              res[path] = await get(path);
+              console.log(JSON.stringify({path,status:res[path].status,bytes:Buffer.byteLength(res[path].body),finalUrl:res[path].url}));
+            } catch (e) {
+              res[path] = {status:0,ok:false,body:'',error:String(e)};
+              console.error(JSON.stringify({path,error:String(e)}));
+            }
+          }
+          const article = res['/funded-account.html'];
+          check('Article live HTTP 200',article.status===200,'status '+article.status);
+          const head = article.body.split(/<\/head>/i)[0];
+          const title = decode(head.match(/<title[^>]*>([^<]*)<\/title>/i)?.[1]?.trim()||'');
+          const expectedTitle='Funded Account erklärt: Kosten, Regeln & Weg zum Konto | Kling Trading';
+          check('Article SEO title',title===expectedTitle,title);
+          check('Article indexable',/<meta\s+name=["']robots["']\s+content=["']index,follow,max-image-preview:large["']/i.test(head));
+          check('Canonical',/<link\b[^>]*rel=["']canonical["'][^>]*href=["']https:\/\/www\.kling-trading\.de\/funded-account\.html["']/i.test(head));
+          check('Unique Article H1', (article.body.match(/<h1\b/gi)||[]).length===1);
+          check('Article contains 2 SVGs', (article.body.match(/<svg\b/gi)||[]).length>=2);
+          check('Article JSON-LD',/<script\s+type=["']application\/ld\+json["']/i.test(head));
+          check('Article has contextual comparison link',article.body.includes('href="/anbietervergleich2027.html"'));
+          check('Article includes payout + drawdown links', article.body.includes('href="/prop-trading-auszahlung.html"')&&article.body.includes('href="/prop-trading-drawdown-arten.html"'));
+          check('Article has footer', article.body.includes('/impressum.html')&&article.body.includes('/datenschutz.html'));
+          check('Blog listing live',res['/blog.html'].status===200 && res['/blog.html'].body.includes('href="/funded-account.html"'));
+          check('Wissen link live',res['/wissen.html'].status===200 && res['/wissen.html'].body.includes('href="/funded-account.html"'));
+          check('Anbietervergleich link live',res['/anbietervergleich2027.html'].status===200 && res['/anbietervergleich2027.html'].body.includes('href="/funded-account.html"'));
+          check('Sitemap lists Funded',res['/sitemap.xml'].status===200 && res['/sitemap.xml'].body.includes('<loc>https://www.kling-trading.de/funded-account.html</loc>'));
+          check('Editorial stylesheet live',res['/blog-features.css'].status===200 && res['/blog-features.css'].body.includes('.ed-hero'));
+          for (const path of ['/prop-trading-ohne-challenge.html','/futures-prop-firm.html']) {
+            const x=res[path];
+            const draftName = path.includes('ohne-challenge')?'Prop Trading ohne Challenge: So funktioniert Instant Funding':'Futures Prop Firms: Funding, Regeln und Kosten verstehen';
+            check('Draft remains unpublished: '+path,!x.body.includes(draftName),'status '+x.status);
+          }
+          console.log('FINAL RESULTS:');
+          for (const c of checks) console.log((c.passed?'PASS':'FAIL')+' '+c.name+(c.details?' – '+c.details:''));
+          const failed = checks.filter(c=>!c.passed);
+          console.log(JSON.stringify({summary:{passed:checks.length-failed.length,total:checks.length,failed:failed.length},failures:failed},null,2));
+          if(failed.length) process.exitCode = 1;
+          JS
