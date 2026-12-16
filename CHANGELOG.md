@@ -7,6 +7,7 @@ Dieses Protokoll dokumentiert bestätigte Projektverwaltung und künftig umgeset
 - Bewusst keine ungeprüfte Jahresangabe 2027 in SEO-Titeln.
 - Den vorhandenen Build-Audit um gezielte Meta-/Robots-Regressionstests für die drei gerenderten Seiten erweitert.
 - GSC-Baseline, genaue Titel und Folgeprüfung unter `docs/SEO_SNIPPETS_2026-12-16.md`; GitHub Issue #5 dokumentiert Veröffentlichung und Nachmessung.
+- GitHub Actions `npm run check` und `npm run build` inkl. neuer Snippet-Regressionstests erfolgreich ([Lauf #49876346330](https://github.com/martkling6/kling-trading-website/actions/runs/49876346330)); zur manuellen Wix-Veröffentlichung bereit.
 - **Nur GitHub-Code geändert; Wix-Live-Veröffentlichung nicht ausgelöst.**
 
 ## 2026-12-16 – Search-Console-Analyse bereinigt
