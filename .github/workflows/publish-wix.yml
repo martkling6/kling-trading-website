@@ -44,9 +44,11 @@ jobs:
             echo "::error::WIX_API_KEY is missing from GitHub Actions secrets"
             exit 1
           fi
+      - name: Install Wix CLI
+        run: npm install --global @wix/cli
       - name: Authenticate Wix CLI
         env:
           WIX_API_KEY: ${{ secrets.WIX_API_KEY }}
-        run: npx wix login --api-key "$WIX_API_KEY"
+        run: wix login --api-key "$WIX_API_KEY"
       - name: Publish to Wix
-        run: npx wix release
+        run: wix release
