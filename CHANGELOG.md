@@ -2,6 +2,11 @@
 
 Dieses Protokoll dokumentiert bestätigte Projektverwaltung und künftig umgesetzte Änderungen. Frühere Änderungen werden **nicht rückwirkend als einzeln verifiziert** ausgegeben; Git-Historie bleibt die technische Quelle.
 
+## 2026-12-16 – Wix-Klicktracking aktiviert; Analysemöglichkeiten geprüft
+- Nutzer hat Wix Analytics Button-Klick-Tracking aktiviert; Datenwirksamkeit speziell für dynamisch erzeugte Affiliate-Links noch nicht verifiziert.
+- Geeignete Ergänzungsmöglichkeiten: PostHog Cloud EU für benannte Affiliate-Klick-Events und Besucherpfade mit Heatmaps/Session Replay; Microsoft Clarity für ergänzende visuelle Verhaltensanalysen.
+- Kein externes Tracking-Skript eingebaut. Einwilligungsabhängiges Laden und Datenschutz-Prüfung vor Implementierung vorgesehen.
+
 ## 2026-12-16 – Issue #2 Affiliate-Klickmessung gezielt begonnen
 - Im Code des bestehenden Anbietervergleichs sechs Anbieter und dynamische Affiliate-Links überprüft; kein eigener Klick-Event-Tracker erkennbar.
 - OpenSEO Google Analytics ist nicht verbunden. Als mögliche vorhandene Quelle Wix Analytics „Button-Klicks“ identifiziert; Funktion für die konkrete Headless-Seite noch nicht bestätigt.
