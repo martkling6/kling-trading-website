@@ -23,6 +23,7 @@ const file = 'dist/' + published;
 if (!existsSync(file)) errors.push('Published article missing from dist: ' + published);
 else {
   const html = readFileSync(file, 'utf8');
+  const head = html.split('</head>')[0]; // SVG diagrams also contain accessible <title> elements.
   requireOnce(html, /<h1\b[^>]*>/gi, 'Funded article H1');
   requireOnce(html, /<title\b[^>]*>/gi, 'Funded article title');
   requireOnce(html, /<meta\s+name=["']description["']/gi, 'Funded article meta description');
