@@ -2,6 +2,10 @@
 
 Dieses Protokoll dokumentiert bestätigte Projektverwaltung und künftig umgesetzte Änderungen. Frühere Änderungen werden **nicht rückwirkend als einzeln verifiziert** ausgegeben; Git-Historie bleibt die technische Quelle.
 
+## 2026-12-16 – Neue Google-Crawl-Information zum Blogartikel
+- Google Search Console hat den frisch veröffentlichten Funded-Account-Artikel auf Mobilgerät erfolgreich abgerufen (16.12.2026, 22:20:27 UTC). Befund: „Gecrawlt – zurzeit nicht indexiert“; Crawling und Indexierung erlaubt, Google-Canonical identisch mit deklariertem Canonical. Kurz nach Veröffentlichung kein belastbarer Anlass für erneute technische SEO-Änderungen.
+- GitHub Issue #4 und PROJECT_STATUS.md auf aktuellen GSC-Befund aktualisiert. Der nächste Schritt ist die Indexierungsbeobachtung und planmäßige Veröffentlichung der beiden zurückgehaltenen Artikel; **keine Live-Änderung**.
+
 ## 2026-12-16 – Funded-Account-Artikel live verifiziert
 - Nach vom Nutzer bestätigtem Codespaces-Release neuen Beitrag `https://www.kling-trading.de/funded-account.html` **extern über GitHub Actions** geprüft: HTTP 200, Title/Robots/Canonical, eine H1, zwei SVG-Diagramme, Article-JSON-LD, Kontextlinks, CSS, Blog-/Wissen-/Anbietervergleich-Verlinkungen, Wix-Sitemap und Nichtveröffentlichung der beiden Entwürfe. **18/18 Prüfungen bestanden** ([Actions #49917706535](https://github.com/martkling6/kling-trading-website/actions/runs/49917706535)).
 - Die öffentliche `/sitemap.xml` ist ein Wix-Sitemap-Index; `/pages-sitemap.xml` listet den neuen Artikel korrekt. Erste Prüfung erforderte die Auflösung des Sitemap-Index, keine Website-Änderung nötig.
