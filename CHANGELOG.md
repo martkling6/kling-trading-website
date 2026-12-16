@@ -2,6 +2,13 @@
 
 Dieses Protokoll dokumentiert bestätigte Projektverwaltung und künftig umgesetzte Änderungen. Frühere Änderungen werden **nicht rückwirkend als einzeln verifiziert** ausgegeben; Git-Historie bleibt die technische Quelle.
 
+## 2026-12-16 – Interne SEO-Kontextlinks verbessert und Backlink-Chancen geprüft
+- 7 neue, redaktionell eingebettete interne Kontextlinks über 5 existierende Seiten: Prop-Trading-Grundlagen, Trailing-Drawdown-Ratgeber, TopstepX-Ratgeber, NextPropTrader und 4PropTrader. Ziele: neuer Funded-Account-Ratgeber, aktueller Drawdown-Erklärartikel und bestehender Anbietervergleich.
+- Früheren TopstepX-Hinweis auf inzwischen historische Plattform-/Rabattangaben präzisiert. Keine Änderung von SEO-Titel, Meta-Beschreibung, URL/Canonical, Anbieterpreisen, Affiliate-Links oder der zwei unveröffentlichten Artikel.
+- `scripts/audit-site.mjs` prüft die sieben neuen Linkpfade auf Vorhandensein im gebauten HTML und jeweils existierendes Ziel. GitHub CI einschließlich Astro-Check und Build **erfolgreich** ([Run #49921668856](https://github.com/martkling6/kling-trading-website/actions/runs/49921668856)).
+- OpenSEO-Backlink-Stichprobe für eigene Domain ohne erfasste Links/Referrer; Summary teils ohne Zahlen. Drei sachlich passende redaktionelle/Community-Kontaktpunkte recherchiert, keine Kontaktaufnahme oder gekauften Links; Details: `docs/SEO_INTERNE_LINKS_BACKLINKS_2026-12-16.md` und Issue #6.
+- **Nur GitHub-Code aktualisiert, keine neue Wix-Live-Veröffentlichung.**
+
 ## 2026-12-16 – Neue Google-Crawl-Information zum Blogartikel
 - Google Search Console hat den frisch veröffentlichten Funded-Account-Artikel auf Mobilgerät erfolgreich abgerufen (16.12.2026, 22:20:27 UTC). Befund: „Gecrawlt – zurzeit nicht indexiert“; Crawling und Indexierung erlaubt, Google-Canonical identisch mit deklariertem Canonical. Kurz nach Veröffentlichung kein belastbarer Anlass für erneute technische SEO-Änderungen.
 - GitHub Issue #4 und PROJECT_STATUS.md auf aktuellen GSC-Befund aktualisiert. Der nächste Schritt ist die Indexierungsbeobachtung und planmäßige Veröffentlichung der beiden zurückgehaltenen Artikel; **keine Live-Änderung**.
