@@ -2,6 +2,13 @@
 
 Dieses Protokoll dokumentiert bestätigte Projektverwaltung und künftig umgesetzte Änderungen. Frühere Änderungen werden **nicht rückwirkend als einzeln verifiziert** ausgegeben; Git-Historie bleibt die technische Quelle.
 
+## 2026-12-16 – Zielgerichtete CTR-Snippet-Optimierung vorbereitet
+- Nur SEO-Titel, Meta-Beschreibung und OG-Titel/-Beschreibung auf den bestehenden 4PropTrader-, NextPropTrader- und Trailing-Drawdown-Seiten angepasst. Keine Änderungen an H1, Fließtext, Preisen, Affiliate-Links oder Wix-Konfiguration.
+- Bewusst keine ungeprüfte Jahresangabe 2027 in SEO-Titeln.
+- Den vorhandenen Build-Audit um gezielte Meta-/Robots-Regressionstests für die drei gerenderten Seiten erweitert.
+- GSC-Baseline, genaue Titel und Folgeprüfung unter `docs/SEO_SNIPPETS_2026-12-16.md`; GitHub Issue #5 dokumentiert Veröffentlichung und Nachmessung.
+- **Nur GitHub-Code geändert; Wix-Live-Veröffentlichung nicht ausgelöst.**
+
 ## 2026-12-16 – Search-Console-Analyse bereinigt
 - Auf Nutzerwunsch 11.–13.12.2026 aus dem zuvor ausgewerteten Zeitraum entfernt, Daten direkt aus der verbundenen Search Console neu abgefragt.
 - Bericht `docs/SEO_GSC_2026-12-16.md` mit neuen Klicks, Impressionen, CTR und Positionen aktualisiert; Priorisierung weiterhin 4Proptrader, NextPropTrader und Trailing Drawdown.
