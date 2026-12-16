@@ -16,6 +16,10 @@ jobs:
         run: npm run check
       - name: Build and audit sitemap, SEO metadata and provider data
         run: npm run build
+      - name: Verify published SEO snippets when explicitly requested (read-only)
+        if: contains(github.event.head_commit.message, '[verify-live]')
+        continue-on-error: true
+        run: node scripts/verify-live-seo.mjs
       - uses: actions/upload-artifact@v4
         with:
           name: kling-trading-dist
