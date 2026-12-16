@@ -46,6 +46,12 @@ jobs:
               console.error(JSON.stringify({path,error:String(e)}));
             }
           }
+          console.log('SITEMAP BODY:', res['/sitemap.xml'].body.slice(0,2000));
+          const compareHtml = res['/anbietervergleich2027.html'].body;
+          const i=compareHtml.indexOf('funded-account');
+          console.log('ANBIETERVERGLEICH: funded-account substring index',i);
+          console.log('ANBIETERVERGLEICH: matching hrefs', [...compareHtml.matchAll(/.{0,90}funded.{0,130}/gi)].slice(0,6).map(x=>x[0]));
+          console.log('ANBIETERVERGLEICH: context near original content', compareHtml.slice(compareHtml.indexOf('Futures Prop Trading oder Forex')-650,compareHtml.indexOf('Futures Prop Trading oder Forex')+90));
           const article = res['/funded-account.html'];
           check('Article live HTTP 200',article.status===200,'status '+article.status);
           const head = article.body.split(/<\/head>/i)[0];
