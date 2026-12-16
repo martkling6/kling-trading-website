@@ -2,6 +2,12 @@
 
 Dieses Protokoll dokumentiert bestätigte Projektverwaltung und künftig umgesetzte Änderungen. Frühere Änderungen werden **nicht rückwirkend als einzeln verifiziert** ausgegeben; Git-Historie bleibt die technische Quelle.
 
+## 2026-12-16 – Wix-Live-SEO erfolgreich verifiziert
+- Nach vom Nutzer bestätigtem Codespaces-Release die drei Seiten `/4proptrader.html`, `/nextproptrader.html` und `/post/der-trailing-drawdown.html` direkt über GitHub Actions abgerufen.
+- Alle drei Seiten antworten mit HTTP 200; SEO-Titel, Meta-Beschreibung, Open-Graph-Titel und -Beschreibung stimmen mit dem freigegebenen Code überein ([Live-Prüfung #49881407486](https://github.com/martkling6/kling-trading-website/actions/runs/49881407486)).
+- Lese-only-SEO-Prüfskript `scripts/verify-live-seo.mjs` und separate Workflowdatei angelegt; im etablierten CI-Build zusätzlich explizit per Commit-Kennzeichen `[verify-live]` ausführbar.
+- Search Console muss die Änderungen erst neu crawlen; Wirksamkeitsmessung nach vollständigem 28-Tage-Zeitraum um den 19.01.2027 in Issue #5 vorgemerkt. Neue ChatGPT-Automation wegen Limits (fünf aktive Aufgaben) nicht möglich.
+
 ## 2026-12-16 – Zielgerichtete CTR-Snippet-Optimierung vorbereitet
 - Nur SEO-Titel, Meta-Beschreibung und OG-Titel/-Beschreibung auf den bestehenden 4PropTrader-, NextPropTrader- und Trailing-Drawdown-Seiten angepasst. Keine Änderungen an H1, Fließtext, Preisen, Affiliate-Links oder Wix-Konfiguration.
 - Bewusst keine ungeprüfte Jahresangabe 2027 in SEO-Titeln.
