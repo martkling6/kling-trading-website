@@ -2,6 +2,12 @@
 
 Dieses Protokoll dokumentiert bestätigte Projektverwaltung und künftig umgesetzte Änderungen. Frühere Änderungen werden **nicht rückwirkend als einzeln verifiziert** ausgegeben; Git-Historie bleibt die technische Quelle.
 
+## 2026-12-16 – Funded-Account-Artikel live verifiziert
+- Nach vom Nutzer bestätigtem Codespaces-Release neuen Beitrag `https://www.kling-trading.de/funded-account.html` **extern über GitHub Actions** geprüft: HTTP 200, Title/Robots/Canonical, eine H1, zwei SVG-Diagramme, Article-JSON-LD, Kontextlinks, CSS, Blog-/Wissen-/Anbietervergleich-Verlinkungen, Wix-Sitemap und Nichtveröffentlichung der beiden Entwürfe. **18/18 Prüfungen bestanden** ([Actions #49917706535](https://github.com/martkling6/kling-trading-website/actions/runs/49917706535)).
+- Die öffentliche `/sitemap.xml` ist ein Wix-Sitemap-Index; `/pages-sitemap.xml` listet den neuen Artikel korrekt. Erste Prüfung erforderte die Auflösung des Sitemap-Index, keine Website-Änderung nötig.
+- Google Search Console meldet zur URL noch „URL ist Google nicht bekannt“ – Veröffentlichung bedeutet nicht automatische Google-Indexierung. Indexierung über GSC separat anfordern, dann verfolgen.
+- Die übrigen Entwürfe zu Instant Funding und Futures Prop Firms liefern erwartungsgemäß 404 und bleiben unveröffentlicht. Keine erneute Wix-Veröffentlichung ausgelöst.
+
 ## 2026-12-16 – Drei Blogartikel fertig, erster technisch veröffentlichungsbereit
 - Vollständige Ratgeber zu **Funded Account**, **Prop Trading ohne Challenge / Instant Funding** und **Futures Prop Firm** mit jeweils zwei originalen inline-SVG-Diagrammen, mobilem dunklem Kling-Trading-Design, erklärenden Beispielen, Quellen, FAQ und internen Verlinkungen erstellt.
 - **Nur** `src/legacy/funded-account.html` als neue route-fähige Quelle auf `main`; Blog, Wissen, Vergleich und XML-Sitemap verlinken ausschließlich diesen Artikel. Neues CSS `public/blog-features.css`.
