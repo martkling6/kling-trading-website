@@ -50,5 +50,10 @@ jobs:
         env:
           WIX_API_KEY: ${{ secrets.WIX_API_KEY }}
         run: wix login --api-key "$WIX_API_KEY"
-      - name: Publish to Wix
-        run: wix release
+      # Temporarily disabled: API-key login succeeds, but Wix cannot resolve the
+      # existing site ID during release (404). Do not alter wix.config.json.
+      - name: Deployment paused pending Wix project access verification
+        run: |
+          echo 'Build and Wix CLI authentication succeeded.'
+          echo 'Live deployment is paused: Wix returned site not found for the existing project.'
+          echo 'Continue publishing from the previously working Codespaces session.'
