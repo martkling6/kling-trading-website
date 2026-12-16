@@ -2,6 +2,11 @@
 
 Dieses Protokoll dokumentiert bestätigte Projektverwaltung und künftig umgesetzte Änderungen. Frühere Änderungen werden **nicht rückwirkend als einzeln verifiziert** ausgegeben; Git-Historie bleibt die technische Quelle.
 
+## 2026-12-16 – Microsoft Clarity auf Wix-Headless-Webseite live bestätigt
+- Nutzer hat Microsoft Clarity als Wix-Integration eingerichtet. Live-Diagnose per echtem Chrome auf Startseite, Anbietervergleich und 4PropTrader: Clarity-Skript wird über Wix dynamisch nachgeladen; Netzwerkrequests zu Microsoft-Clarity-Endpunkten beobachtet ([Actions #49886279970](https://github.com/martkling6/kling-trading-website/actions/runs/49886279970)).
+- Clarity erscheint nicht im Server-HTML; **keinen zusätzlichen Clarity-Code in GitHub einbauen**. Nur lesende Diagnose-Workflow-Datei in GitHub ergänzt; Live-Seite nicht verändert.
+- Prüfung offen: Clarity-Dashboard zeigt Sessions, Wix Button-Klick-Bericht zeigt Affiliate-Klicks nach Anbieter, Datenschutz/Clarity-Consent-Signal ist korrekt konfiguriert. Netzwerkrequest allein belegt weder Speicherung noch rechtskonforme Einwilligung.
+
 ## 2026-12-16 – Wix-Klicktracking aktiviert; Analysemöglichkeiten geprüft
 - Nutzer hat Wix Analytics Button-Klick-Tracking aktiviert; Datenwirksamkeit speziell für dynamisch erzeugte Affiliate-Links noch nicht verifiziert.
 - Geeignete Ergänzungsmöglichkeiten: PostHog Cloud EU für benannte Affiliate-Klick-Events und Besucherpfade mit Heatmaps/Session Replay; Microsoft Clarity für ergänzende visuelle Verhaltensanalysen.
