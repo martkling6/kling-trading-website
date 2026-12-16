@@ -25,7 +25,7 @@ else {
   const html = readFileSync(file, 'utf8');
   const head = html.split('</head>')[0]; // SVG diagrams also contain accessible <title> elements.
   requireOnce(html, /<h1\b[^>]*>/gi, 'Funded article H1');
-  requireOnce(html, /<title\b[^>]*>/gi, 'Funded article title');
+  requireOnce(head, /<title\b[^>]*>/gi, 'Funded article title');
   requireOnce(html, /<meta\s+name=["']description["']/gi, 'Funded article meta description');
   requireOnce(html, /<script\s+type=["']application\/ld\+json["']/gi, 'Funded article Article JSON-LD');
   if (!html.includes('<meta name="robots" content="index,follow')) errors.push('Funded article not indexable');
