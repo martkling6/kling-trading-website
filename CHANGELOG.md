@@ -2,6 +2,13 @@
 
 Dieses Protokoll dokumentiert bestätigte Projektverwaltung und künftig umgesetzte Änderungen. Frühere Änderungen werden **nicht rückwirkend als einzeln verifiziert** ausgegeben; Git-Historie bleibt die technische Quelle.
 
+## 2026-12-17 – Freigegebene persönliche Über-mich-Seite im GitHub-Code umgesetzt
+- Vom Nutzer abgenommene Vorschau als eigenständige responsive HTML-Seite `src/legacy/ueber-mich.html` und `public/about.css` umgesetzt: natürliche Betreiber-Vorstellung, redaktionelle Grundsätze, Affiliate-Transparenz, CTA zum bestehenden Anbietervergleich, grafisches MK-Motiv statt eines nicht vorhandenen Porträtfotos.
+- Eindeutige SEO-Metadaten/Canonical und AboutPage-/Person-JSON-LD angelegt. In Sitemap aufgenommen (28 URLs). Navigation und Footer aller bekannten veröffentlichten Seiten (einschließlich der kanonischen 0DTE-Variante) um „Über mich“ ergänzt; responsive Standardnavigation bis Tabletbreite verbessert.
+- Versehentlich in `public/style.css` stehenden Nicht-CSS-Text entfernt; keine Anbieterpreise, Affiliate-Ziele oder SEO-Snippets verändert. Beide zurückgehaltenen Artikel bleiben unveröffentlicht.
+- `scripts/audit-site.mjs` prüft neue Seite, strukturierte Daten und About-Verlinkung auf Sitemap-Seiten. **GitHub Actions Astro/TS, Build und Audits erfolgreich** ([Run #50014208272](https://github.com/martkling6/kling-trading-website/actions/runs/50014208272)). Nachweis in Issue #7.
+- **Nur GitHub-Code, kein Wix-Live-Release.** Veröffentlichung nach dem bewährten Nutzer-Codespaces-Befehl, anschließend Live-Prüfung.
+
 ## 2026-12-16 – Erste externe Redaktion für freiwillige Erwähnung kontaktiert
 - Für Trading-Treff exklusiven, nicht öffentlichen Fachbeitragsentwurf zu tatsächlichem Futures-Drawdown-Spielraum und CME-ES/MES/NQ/MNQ-Kontraktwerten erstellt (`docs/outreach/trading-treff-gastbeitrag-drawdown-entwurf-2026-12-16.md`); Beispiele hypothetisch, Quellen genannt, KI-Unterstützung und erforderliche menschliche Endprüfung gekennzeichnet.
 - Redaktionsempfänger über offizielle Kontaktseite verifiziert. iCloud-E-Mail mit sachlicher Themenanfrage an `info@trading-treff.de` **gesendet**; Betreff „Fachbeitragsvorschlag: 50K-Futures-Challenge – Drawdown und tatsächliches Risiko“, Status `submitted`, Gesendet-Kopie bestätigt.
