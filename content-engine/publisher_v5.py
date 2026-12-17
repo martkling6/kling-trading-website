@@ -48,6 +48,9 @@ def pack(folder,kind,hour=10):
     local=datetime.fromisoformat(d["date"]+f"T{hour:02d}:00:00").replace(tzinfo=ZoneInfo("Europe/Berlin"))
     tracking=d["landingpage"]+"?"+urlencode({"utm_source":"instagram","utm_medium":"organic_social","utm_campaign":d["id"],"utm_content":kind.lower()})
     payload={"id":d["id"]+"-"+kind.lower(),"topic":d["topic_id"],"format":kind,"caption":d["caption"],"scheduled_at":local.isoformat(),"timezone":"Europe/Berlin","media":media,"source_revision":d["evidence"]["revision"],"sources":d["sources"],"tracking_url":tracking}
+    comment=d.get("first_comment","").strip()
+    if len(comment)>500 or comment==d["caption"].strip():raise ValueError("Invalid first comment")
+    if comment and kind in ("POST","REEL"):payload["first_comment"]=comment
     return {**payload,"fingerprint":digest(payload)}
 
 def verify(p,folder=None):
@@ -107,7 +110,7 @@ def metricool_draft(p,folder,ledger,urls,existing):
         parsed=urlparse(u["url"])
         if parsed.scheme!="https" or not parsed.hostname or parsed.username or parsed.password:raise ValueError("HTTPS media URL required")
     dt=datetime.fromisoformat(p["scheduled_at"])
-    return {"date":p["scheduled_at"],"info":{"draft":True,"autoPublish":False,"providers":[{"network":"instagram"}],"publicationDate":{"dateTime":dt.strftime("%Y-%m-%dT%H:%M:%S"),"timezone":p["timezone"]},"text":p["caption"],"media":[u["url"] for u in urls],"instagramData":{"type":p["format"],"isAiGenerated":True}}}
+    return {"date":p["scheduled_at"],"info":{"draft":True,"autoPublish":False,"providers":[{"network":"instagram"}],"publicationDate":{"dateTime":dt.strftime("%Y-%m-%dT%H:%M:%S"),"timezone":p["timezone"]},"text":p["caption"],"firstCommentText":p.get("first_comment","") if p["format"] in ("POST","REEL") else "","media":[u["url"] for u in urls],"instagramData":{"type":p["format"],"isAiGenerated":True}}}
 
 def run(root,out):
     out.mkdir(parents=True,exist_ok=False)
