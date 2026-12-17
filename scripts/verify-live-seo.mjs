@@ -117,6 +117,43 @@ for (const [path, checks] of nptLive) {
   }
 }
 
+// Read-only live verification of the user-deployed 4PropTrader expansion.
+// Check the published HTML, not just the GitHub source. No click events are sent.
+const fourLive = [
+  ['/4proptrader.html', [
+    ['Neuer Regel- und Erfahrungsabschnitt', 'id="erfahrungen-und-regeln"'],
+    ['Eigene Grafik', 'id="fourCheckTitle"'],
+    ['Mobile Grafik', 'class="four-mobile"'],
+    ['40-Prozent-Regel', '40-%'],
+    ['Bestehender Auszahlungsratgeber', 'href="/prop-trading-auszahlung.html"'],
+    ['Bestehender Konsistenzrechner', 'href="/prop-trading-konsistenzregel.html"'],
+    ['Bestehender Drawdown-Ratgeber', 'href="/prop-trading-drawdown-arten.html"'],
+    ['Affiliate-Ziel vorhanden', 'href="https://4proptrader.com/?referrer=martin-6394"'],
+    ['Affiliate-Link gekennzeichnet', 'rel="sponsored nofollow noopener noreferrer"']
+  ]],
+  ['/prop-trading-drawdown-arten.html', [
+    ['Rücklink zur 4PropTrader-Vertiefung', 'href="/4proptrader.html#erfahrungen-und-regeln"']
+  ]]
+];
+for (const [path, checks] of fourLive) {
+  const url = baseUrl + path;
+  try {
+    const response = await fetch(url, {
+      redirect: 'follow',
+      signal: AbortSignal.timeout(20000),
+      headers: { 'User-Agent': 'KlingTrading-Live-SEO-Verification/1.0' }
+    });
+    const body = await response.text();
+    const results = Object.fromEntries(checks.map(([label, needle]) => [label, body.includes(needle)]));
+    const passed = response.ok && Object.values(results).every(Boolean);
+    console.log(JSON.stringify({ url, status: response.status, result: passed ? 'PASS' : 'FAIL', checks: results }, null, 2));
+    if (!passed) failed = true;
+  } catch (error) {
+    failed = true;
+    console.error(JSON.stringify({ url, result:'ERROR', error:String(error) }));
+  }
+}
+
 if (failed) {
   console.error('Live SEO verification failed: at least one Wix response differs from the tested code.');
   process.exitCode = 1;
