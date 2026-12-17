@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-17",
   "provider": "4proptrader",
   "currency": "EUR",
   "affiliate_url": "https://4proptrader.com/?referrer=martin-6394",
@@ -186,14 +186,35 @@
       "payout_conditions": "Erste 4 genehmigte Auszahlungen kontoabhängig begrenzt; ab 5. ohne feste Obergrenze. Zunächst 100 % auf kumuliert 8.000 $ Auszahlungen, danach 95 %."
     }
   ],
-  "offers": [],
-  "affiliate_status": "pending_reactivation",
+  "offers": [
+    {
+      "id": "4pt-stride75-2026-12-17",
+      "code": "STRIDE75",
+      "percent": 75,
+      "scope": "all_evaluations",
+      "families": [
+        "futures_evaluation"
+      ],
+      "permanent": false,
+      "requires_code": true,
+      "starts_at": "2026-12-17T00:00:00+01:00",
+      "expires_at": "2026-12-21T00:00:00+01:00",
+      "date_range_label": "17.–20.12.2026",
+      "timezone_note": "Anbieter nennt nur Kalendertage, keine Uhrzeit oder Zeitzone. Europe/Berlin als vorläufige Anzeigegrenze.",
+      "source": "Offizielle 4PropTrader E-Mail vom 16.12.2026 22:17 MEZ, Betreff: Do You Want to Get Funded?",
+      "status": "official_email_confirmed",
+      "checkout_verified": false,
+      "affiliate_url": "https://4proptrader.com/?referrer=martin-6394"
+    }
+  ],
+  "affiliate_status": "reactivated_support_confirmed_2026-12-17",
   "sources": [
     "https://4proptrader.com/en/futures-funded-account",
     "https://4proptrader.com/en/faq/futures"
   ],
   "notes": [
     "Official FAQ confirms at least five trading days, 95% reward split, and payout caps on the first four approved payouts. The FAQ contains conflicting older subscription and newer one-time-payment statements; checkout terms govern.",
-    "Official EN Futures FAQ and Terms state $900 minimum while DE FAQ states $1000; explicitly disclose conflict; progressive 10% cap increase base not unambiguously specified."
+    "Official EN Futures FAQ and Terms state $900 minimum while DE FAQ states $1000; explicitly disclose conflict; progressive 10% cap increase base not unambiguously specified.",
+    "STRIDE75: 75% off all evaluations, 17–20 December 2026 per official email; no discount assumed on performance or activation fees; actual checkout price not verified. Affiliate reactivation confirmed by support on 17 Dec; referral attribution not separately verified."
   ]
 }
