@@ -1,4 +1,4 @@
-name: Content Engine V4 preview
+name: Content Engine V5 dry-run
 on:
   push:
     branches: [content-engine-v1]
@@ -39,6 +39,16 @@ jobs:
         with:
           name: kling-trading-visual-v4
           path: content-engine/output-v4/
+          if-no-files-found: error
+      - run: python -m unittest discover -s content-engine -p 'test_v5.py' -v
+      - name: Prepare V5 review queue without remote writes
+        run: python content-engine/publisher_v5.py --media content-engine/output-v4 --out content-engine/output-v5
+      - name: Check publication lock and queue
+        run: python -c "import json; q=json.load(open('content-engine/output-v5/review-queue.json')); assert len(q['proposals'])==5 and q['publication_enabled'] is False"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: kling-trading-publisher-v5
+          path: content-engine/output-v5/
           if-no-files-found: error
       - name: Require five drafts
         run: python -c "import json; assert len(json.load(open('content-engine/output-v3/weekly-plan.json'))['drafts']) == 5"
