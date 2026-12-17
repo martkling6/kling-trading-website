@@ -2,6 +2,13 @@
 
 Dieses Protokoll dokumentiert bestätigte Projektverwaltung und künftig umgesetzte Änderungen. Frühere Änderungen werden **nicht rückwirkend als einzeln verifiziert** ausgegeben; Git-Historie bleibt die technische Quelle.
 
+## 2026-12-17 – Futures-Prop-Firm-Entwurf für priorisierte Veröffentlichung redaktionell aufgewertet
+- Den bereits fertigen, isolierten Artikel `content/blog-drafts/futures-prop-firm.html` als nächstes geplantes SEO-Thema vor Instant Funding priorisiert und für die später freizugebende Veröffentlichung zwischen 23. und 30.12.2026 nachbearbeitet.
+- Natürliche Ich-/Du-Ansprache, detaillierter, quellenbasierter Praxisvergleich **NextPropTrader Equity-/Intraday-Trailing und Funded-Consistency 30/20 %** vs. **4PropTrader EOD-Trailing und Performance-Consistency 40 % mit mindestens vier profitablen Tagen** samt direkter interner Verlinkung zu den bestehenden Anbieteranalysen.
+- Quellen zu Futures-Kontraktgrößen und Anbieterbedingungen erneut gegen CME und offizielle FAQs geprüft, Quellenverzeichnis erweitert; zwei originale responsive SVG-Grafiken, SEO-Metadaten und Article-Schema bewahrt; Navigation und Footer zum neuen Menüpunkt „Über mich“ angeglichen.
+- Strengere Veröffentlichungssicherung in `scripts/audit-editorial.mjs`: zwei SVGs, genau eine H1, gültige Quellen/Links und **weiterhin noindex/isolation von Build, Sitemap und Blog**. **Astro-/TypeScript-/Build-/Editorial-Audit erfolgreich** ([Actions #50057189160](https://github.com/martkling6/kling-trading-website/actions/runs/50057189160)).
+- Veröffentlichung unverändert **nicht erfolgt**, ebenso bleibt Instant Funding im Entwurfsordner. Zeitplan und Detailprotokoll in `docs/BLOG_SERIE_FUNDED_2026-12-16.md` und Issue #4.
+
 ## 2026-12-17 – Bestehende Wissensseiten als sinnvolle Einstiege zu NPT und 4PropTrader vernetzt
 - Drei konkrete, redaktionell eingebettete Kontextlinks/Regelbeispiele in vorhandenen Seiten ergänzt: Drawdown-Arten → NextPropTrader-Seriositätsabschnitt mit offizieller FAQ (Echtzeit-Equity-Trailing), Konsistenzrechner → NPT-/4PropTrader-Profile (30-%-/20-%- vs. 40-%-Regel), Wissen & Tools → beide Anbieter als Beispiele unterschiedlicher Handelsbedingungen. Bereits existierendes 4P-EOD-Beispiel beibehalten, keine zweite Vergleichsfunktion und keine neue Landingpage.
 - Alle Fakten in offiziellen Anbieterquellen erneut abgeglichen; keine neuen Anbieterpreise, SEO-Titel, Beschreibungen, Canonicals oder Affiliate-URLs geändert. **Astro/TypeScript und vollständiger Build-Audit erfolgreich** ([Actions #50047198993](https://github.com/martkling6/kling-trading-website/actions/runs/50047198993)). Inhalt und geplante gestaffelte Artikelpublikation in Issue #6 dokumentiert.
