@@ -56,7 +56,8 @@
         "headline": "Prüfe vor dem Kauf die Verlustgrenze.",
         "body": "Den vollständigen Vergleich der drei Modelle findest du über unser Profil."
       }
-    ]
+    ],
+    "first_comment": "Ein wichtiger Unterschied: Bei manchen Intraday-Trailing-Modellen können auch unrealisierte Gewinne die Verlustschwelle verändern. Prüfe genau, ob das bei deinem Modell gilt."
   },
   {
     "id": "konsistenz",
@@ -98,7 +99,8 @@
         "headline": "Teste die Regel im Rechner.",
         "body": "Unser kostenloser Rechner zeigt den Anteil. Weitere Payout-Regeln bleiben maßgeblich."
       }
-    ]
+    ],
+    "first_comment": "Achte auch darauf, ab welchem Zeitpunkt der Anbieter den Gesamtgewinn für die Konsistenzregel berechnet. Das kann je nach Kontomodell variieren."
   },
   {
     "id": "auszahlung",
@@ -141,7 +143,8 @@
         "headline": "Vergleiche Payout-Regeln.",
         "body": "Prüfe das konkrete Kontomodell. Ein Antrag ist keine Auszahlungsgarantie."
       }
-    ]
+    ],
+    "first_comment": "Payout-Check vor dem Antrag: Mindesttage, Puffer, Gewinnbeteiligung und mögliche Auszahlungslimits. Welcher dieser Punkte bereitet dir die meisten Fragen?"
   },
   {
     "id": "anbieterwahl",
@@ -184,7 +187,8 @@
         "headline": "Informiert entscheiden.",
         "body": "Nutze unseren Ratgeber und den Anbietervergleich."
       }
-    ]
+    ],
+    "first_comment": "Welche Vorgabe ist für deinen Handelsstil am wichtigsten: Handelszeiten, Verlustgrenze oder Folgekosten?"
   },
   {
     "id": "grundlagen",
@@ -227,6 +231,7 @@
         "headline": "Lerne die Grundlagen.",
         "body": "Was Prop Trading bedeutet und worauf du achten solltest, erklären wir auf unserer Webseite."
       }
-    ]
+    ],
+    "first_comment": "Welche Frage zum Einstieg in Prop Trading ist für dich noch offen?"
   }
 ]
