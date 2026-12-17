@@ -23,6 +23,20 @@ Alle Beiträge sind eigenständig verfasst, nicht aus anderen Webseiten übernom
 - **Erledigt 16.12.2026:** Nutzer hat interaktiven Codespaces-Wix-Release bestätigt. Live-Prüfung [Actions #49917706535](https://github.com/martkling6/kling-trading-website/actions/runs/49917706535) mit 18/18 erfolgreichen Checks: Artikel 200, Metadaten, strukturierte Daten, SVGs, CSS, interne Links, Wix `pages-sitemap.xml`, die zwei geplanten Artikel weiter 404. Google URL-Prüfung: „URL ist Google nicht bekannt“, gesonderte Indexierungsanforderung erforderlich.
 - **Nur nach erfolgreich bestätigtem Release** die Live-URL `https://www.kling-trading.de/funded-account.html` (HTTP 200, Meta-Tags, lesbarer Artikel, SVGs) und die Blog-/Wissen-Verlinkungen im Browser prüfen. Danach ggf. Indexierung über Search Console beantragen. Nicht „live“ melden, wenn nur CI erfolgreich war.
 
+## Priorisierung aktualisiert am 17.12.2026 – Futures zuerst
+
+Nach Analyse der eigenen Google-Einstiegsseiten und erster Affiliate-Provisionen wurde mit dem Nutzer besprochen, **Futures Prop Firm vor Instant Funding** zu veröffentlichen. Das erste Ziel ist passgenauer Traffic zu den vorhandenen Futures-Anbieterprofilen NextPropTrader und 4PropTrader.
+
+- [x] Futures-Entwurf `content/blog-drafts/futures-prop-firm.html` am **17.12.2026** redaktionell überarbeitet: natürlicher persönlicher Ich-/Du-Ton; neue, quellenbasierte Gegenüberstellung von **Equity-Intraday-Trailing (NextPropTrader)** und **EOD-Trailing (4PropTrader)** sowie der jeweiligen Funded-Konsistenzregeln. Relevante Kontextlinks führen zu den bestehenden Anbieterprofilen, nicht direkt auf unbestätigt aktive 4PropTrader-Affiliate-URLs.
+- [x] CME-Kontraktwerte für ES/MES/NQ/MNQ und offizielle aktuelle Anbieterregelquellen überprüft, Quellenliste ergänzt; zwei bereits vorhandene eigene SVGs und responsive Gestaltung bewahrt.
+- [x] Navigation und Footer zum inzwischen veröffentlichten Menüpunkt `Über mich` synchronisiert. SEO-Titel, Description, Canonical und Article-Schema noch nicht als veröffentlicht umdatiert.
+- [x] Spezifische `audit-editorial.mjs`-Prüfung ergänzt: Originalquellen, genaue NPT-/4P-Profile, zwei Grafiken, eine H1 und **weiterhin strikt isoliert** von Sitemap, Blog, Wissen und gebauter Site.
+- [ ] **Erst nach gesonderter Nutzerfreigabe im vorgesehenen Fenster 23.–30.12.2026** den Futures-Artikel als einzelnen öffentlichen Beitrag übernehmen, Veröffentlichungsdatum und Schema setzen, passenden Blog-/Wissen-/Vergleichslinks ergänzen, Build und Wix-Live-Release getrennt bestätigen.
+- [ ] **Instant Funding bleibt als vollständiger isolierter Entwurf** bestehen, mit 7–14 Tagen Abstand nach Futures veröffentlichen, wenn gesondert freigegeben.
+- [ ] Vor dem tatsächlichen Release veränderliche Anbieterregeln und Checkout erneut überprüfen.
+
+Die nachfolgende Chronologie ist die **ursprüngliche** Planung vom 16.12.2026; die oben dokumentierte neue Reihenfolge hat Vorrang.
+
 ## Geplante Veröffentlichungsabstände (unverbindlicher Vorschlag)
 
 - Artikel 1: sobald erster Release erfolgt.
