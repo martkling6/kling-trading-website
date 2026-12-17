@@ -1,0 +1,23 @@
+name: Content Engine V1 preview
+on:
+  push:
+    branches: [content-engine-v1]
+    paths: ['content-engine/**', '.github/workflows/content-engine-v1.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r content-engine/requirements.txt
+      - run: python content-engine/render.py content-engine/examples/kt001.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: kling-trading-preview
+          path: content-engine/output/
+          if-no-files-found: error
