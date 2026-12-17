@@ -28,7 +28,8 @@
         "body": "Direkter Zugang bedeutet weder automatisch Echtgeld noch garantierte Auszahlung."
       }
     ],
-    "first_comment": "Welche Bedingungen würdest du bei einem direkten Zugang zuerst prüfen?"
+    "first_comment": "Welche Bedingungen würdest du bei einem direkten Zugang zuerst prüfen?",
+    "production_week": "2026-12-28"
   },
   {
     "id": "daily-loss",
@@ -59,7 +60,8 @@
         "body": "Auch ein statisches Drawdown-Modell kann ein separates Tageslimit haben."
       }
     ],
-    "first_comment": "Achte besonders darauf, wann ein Handelstag laut Anbieter beginnt und endet."
+    "first_comment": "Achte besonders darauf, wann ein Handelstag laut Anbieter beginnt und endet.",
+    "production_week": "2026-12-28"
   },
   {
     "id": "payout-split",
@@ -97,7 +99,8 @@
         "body": "Limits, Puffer und Gebühren können das Ergebnis beeinflussen."
       }
     ],
-    "first_comment": "Der Profit Split allein sagt nichts darüber aus, welcher Betrag überhaupt beantragt werden darf."
+    "first_comment": "Der Profit Split allein sagt nichts darüber aus, welcher Betrag überhaupt beantragt werden darf.",
+    "production_week": "2026-12-28"
   },
   {
     "id": "payout-timing",
@@ -128,7 +131,8 @@
         "body": "Bearbeitungszeit und Zahlungsweg können die Dauer beeinflussen."
       }
     ],
-    "first_comment": "Welche Unterscheidung ist dir beim Payout wichtig: Antragsfenster oder tatsächliche Bearbeitungsdauer?"
+    "first_comment": "Welche Unterscheidung ist dir beim Payout wichtig: Antragsfenster oder tatsächliche Bearbeitungsdauer?",
+    "production_week": "2026-12-28"
   },
   {
     "id": "source-check",
@@ -159,6 +163,327 @@
         "body": "Nutze den Vergleich als Orientierung, nicht als Garantie."
       }
     ],
-    "first_comment": "Welche offiziellen Unterlagen sind für dich bei der Prüfung einer Prop-Firm am wichtigsten?"
+    "first_comment": "Welche offiziellen Unterlagen sind für dich bei der Prüfung einer Prop-Firm am wichtigsten?",
+    "production_week": "2026-12-28"
+  },
+  {
+    "id": "payout-fees",
+    "slug": "prop-trading-auszahlung",
+    "category": "wissen",
+    "format": "carousel",
+    "section": "Welche Gebühren können bei Payouts anfallen?",
+    "anchors": [
+      "Währungsumrechnung",
+      "Zahlungsdienstleister"
+    ],
+    "hook": "Gebührenfreie Auszahlung ≠ kostenlos.",
+    "slides": [
+      {
+        "headline": "Gebührenfreie Auszahlung ≠ kostenlos.",
+        "body": "Auch wenn der Anbieter keine Auszahlungsgebühr berechnet, können Kosten entstehen."
+      },
+      {
+        "headline": "Zahlungsweg prüfen",
+        "body": "Bank oder Zahlungsdienstleister können Gebühren erheben."
+      },
+      {
+        "headline": "Währungsumrechnung",
+        "body": "Ein Wechsel in eine andere Währung kann den Auszahlungsbetrag beeinflussen."
+      },
+      {
+        "headline": "Gesamtkosten vergleichen",
+        "body": "Prüfe Mindestbeträge, Zahlungswege und konkrete Gebühren."
+      }
+    ],
+    "first_comment": "Prüfe auch die Gebühren deines Zahlungsdienstleisters, nicht nur die des Prop-Trading-Anbieters.",
+    "production_week": "2027-01-04"
+  },
+  {
+    "id": "eod-myth",
+    "slug": "prop-trading-drawdown-arten",
+    "category": "wissen",
+    "format": "reel",
+    "section": "End-of-Day-Drawdown (EOD)",
+    "anchors": [
+      "nicht automatisch",
+      "intraday"
+    ],
+    "hook": "EOD heißt nicht: tagsüber ohne Limit.",
+    "slides": [
+      {
+        "headline": "EOD heißt nicht: tagsüber ohne Limit.",
+        "body": "EOD beschreibt typischerweise, wann die Verlustschwelle angepasst wird."
+      },
+      {
+        "headline": "Anpassung am Tagesende",
+        "body": "Ein Tagesendwert kann zur neuen Berechnung dienen."
+      },
+      {
+        "headline": "Kontrolle während des Tages",
+        "body": "Die bestehende Grenze kann trotzdem intraday überwacht werden."
+      },
+      {
+        "headline": "Vertrag entscheidet",
+        "body": "Prüfe die konkrete Berechnung und Überwachung."
+      }
+    ],
+    "first_comment": "Achte darauf, ob der Anbieter die bestehende EOD-Grenze während der Session überwacht.",
+    "production_week": "2027-01-04"
+  },
+  {
+    "id": "news-overnight",
+    "slug": "funded-account",
+    "category": "fehler",
+    "format": "carousel",
+    "section": "Erlaubte Märkte, Zeiten und Strategien",
+    "anchors": [
+      "wichtiger US-Konjunkturdaten",
+      "über Nacht"
+    ],
+    "hook": "Darfst du während News handeln?",
+    "slides": [
+      {
+        "headline": "Darfst du während News handeln?",
+        "body": "Das hängt von deinem konkreten Programm ab."
+      },
+      {
+        "headline": "Nachrichtenhandel",
+        "body": "Prüfe, ob während wichtiger Veröffentlichungen besondere Regeln gelten."
+      },
+      {
+        "headline": "Overnight",
+        "body": "Informiere dich, ob Positionen über Nacht gehalten werden dürfen."
+      },
+      {
+        "headline": "Keine pauschale Erlaubnis",
+        "body": "Die Regeln können nach Markt und Programm verschieden sein."
+      }
+    ],
+    "first_comment": "Auch Copy-Trading und automatisierte Strategien können eigenen Regeln unterliegen.",
+    "production_week": "2027-01-04"
+  },
+  {
+    "id": "payout-cap-none",
+    "slug": "prop-trading-auszahlung",
+    "category": "wissen",
+    "format": "reel",
+    "section": "Gibt es Prop-Firmen ohne Auszahlungslimit?",
+    "anchors": [
+      "keine allgemeine feste Dollar-Obergrenze",
+      "Puffer"
+    ],
+    "hook": "Kein festes Cap ≠ unbegrenzt.",
+    "slides": [
+      {
+        "headline": "Kein festes Cap ≠ unbegrenzt.",
+        "body": "Einige Modelle nennen keine allgemeine feste Dollar-Obergrenze."
+      },
+      {
+        "headline": "Was trotzdem zählt",
+        "body": "Gewinnanteil, Puffer und Konsistenz können den Antrag begrenzen."
+      },
+      {
+        "headline": "Weitere Prüfungen",
+        "body": "Der Zahlungsweg und die Vertragsbedingungen können relevant sein."
+      },
+      {
+        "headline": "Keine Garantie",
+        "body": "Prüfe, was im konkreten Modell beantragbar ist."
+      }
+    ],
+    "first_comment": "Ein fehlendes festes Dollar-Limit ist nicht dasselbe wie ein unbegrenzter Auszahlungsanspruch.",
+    "production_week": "2027-01-04"
+  },
+  {
+    "id": "affiliate-transparency",
+    "slug": "ueber-mich",
+    "category": "vergleich",
+    "format": "carousel",
+    "section": "Ein Wort zu Affiliate-Links",
+    "anchors": [
+      "Provision erhalten",
+      "unabhängig davon"
+    ],
+    "hook": "Was bedeutet ein Partnerlink?",
+    "slides": [
+      {
+        "headline": "Was bedeutet ein Partnerlink?",
+        "body": "Bei einem Abschluss über gekennzeichnete Links kann Kling Trading eine Provision erhalten."
+      },
+      {
+        "headline": "Transparenz",
+        "body": "Partnerlinks werden gekennzeichnet."
+      },
+      {
+        "headline": "Regeln statt Werbeversprechen",
+        "body": "Kosten, Chancen und Risiken sollen nachvollziehbar bleiben."
+      },
+      {
+        "headline": "Entscheide selbst",
+        "body": "Die Informationen sind Orientierung, keine persönliche Anlageberatung."
+      }
+    ],
+    "first_comment": "Wichtig ist mir, dass du Konditionen und Risiken unabhängig von einem Partnerlink prüfen kannst.",
+    "production_week": "2027-01-04"
+  },
+  {
+    "id": "balance-equity",
+    "slug": "prop-trading-drawdown-arten",
+    "category": "wissen",
+    "format": "carousel",
+    "section": "Die fünf Fragen vor dem Kauf einer Challenge",
+    "anchors": [
+      "Balance oder Equity",
+      "offener Positionen"
+    ],
+    "hook": "Balance und Equity: ein wichtiger Unterschied.",
+    "slides": [
+      {
+        "headline": "Balance und Equity: ein wichtiger Unterschied.",
+        "body": "Die relevante Verlustgrenze kann an verschiedene Kontowerte gekoppelt sein."
+      },
+      {
+        "headline": "Balance",
+        "body": "Der Kontostand ohne laufende offene Gewinn- oder Verlustschwankungen."
+      },
+      {
+        "headline": "Equity",
+        "body": "Der Kontowert einschließlich offener Positionen."
+      },
+      {
+        "headline": "Regel prüfen",
+        "body": "Welcher Wert zählt, ergibt sich aus dem jeweiligen Vertrag."
+      }
+    ],
+    "first_comment": "Gerade offene Positionen können bei der Equity-Berechnung eine Rolle spielen.",
+    "production_week": "2027-01-11"
+  },
+  {
+    "id": "payout-buffer",
+    "slug": "prop-trading-auszahlung",
+    "category": "wissen",
+    "format": "reel",
+    "section": "Puffer und Auszahlungslimit",
+    "anchors": [
+      "Sicherheitsbetrag",
+      "auf dem Konto verbleiben"
+    ],
+    "hook": "Warum ein Payout-Puffer zählt.",
+    "slides": [
+      {
+        "headline": "Warum ein Payout-Puffer zählt.",
+        "body": "Ein Programm kann verlangen, dass ein Sicherheitsbetrag auf dem Konto verbleibt."
+      },
+      {
+        "headline": "Nicht alles beantragbar",
+        "body": "Der relevante Gewinn ist nicht automatisch vollständig verfügbar."
+      },
+      {
+        "headline": "Weitere Regeln",
+        "body": "Mindesttage, Caps und Gewinnbeteiligung können zusätzlich zählen."
+      },
+      {
+        "headline": "Vor dem Antrag prüfen",
+        "body": "Maßgeblich ist das konkrete Kontomodell."
+      }
+    ],
+    "first_comment": "Ein Puffer und eine maximale Auszahlung pro Antrag sind unterschiedliche Bedingungen.",
+    "production_week": "2027-01-11"
+  },
+  {
+    "id": "reset-cost",
+    "slug": "funded-account",
+    "category": "wissen",
+    "format": "carousel",
+    "section": "Was kostet ein Funded Account wirklich?",
+    "anchors": [
+      "Reset / Neubeginn",
+      "neuer Versuch"
+    ],
+    "hook": "Was kostet ein neuer Versuch?",
+    "slides": [
+      {
+        "headline": "Was kostet ein neuer Versuch?",
+        "body": "Ein Reset kann zusätzliche Kosten verursachen."
+      },
+      {
+        "headline": "Neustart prüfen",
+        "body": "Welche Gebühren gelten für einen neuen Versuch?"
+      },
+      {
+        "headline": "Rabatt prüfen",
+        "body": "Ein Rabatt auf den Einstieg muss nicht für Resets gelten."
+      },
+      {
+        "headline": "Kosten im Blick",
+        "body": "Häufige Challenge-Neukäufe ersetzen keinen Handelsplan."
+      }
+    ],
+    "first_comment": "Plane mögliche Zusatzkosten ein, bevor du ein Programm buchst.",
+    "production_week": "2027-01-11"
+  },
+  {
+    "id": "static-limit",
+    "slug": "prop-trading-drawdown-arten",
+    "category": "wissen",
+    "format": "reel",
+    "section": "Statischer Drawdown",
+    "anchors": [
+      "48.000 $",
+      "53.000 $"
+    ],
+    "hook": "Was bleibt bei statischem Drawdown fest?",
+    "slides": [
+      {
+        "headline": "Was bleibt bei statischem Drawdown fest?",
+        "body": "Fiktives Beispiel: 50.000 $ Kontowert und 2.000 $ maximaler Verlust."
+      },
+      {
+        "headline": "48.000 $",
+        "body": "Die feste Verlustgrenze im Beispiel."
+      },
+      {
+        "headline": "53.000 $ Kontowert",
+        "body": "Auch bei höherem Kontowert bleibt die Beispielgrenze unverändert."
+      },
+      {
+        "headline": "Weitere Regeln möglich",
+        "body": "Ein separates Tagesverlustlimit kann trotzdem gelten."
+      }
+    ],
+    "first_comment": "Statisch beschreibt die Berechnung der Grenze, nicht die Qualität oder Sicherheit des gesamten Programms.",
+    "production_week": "2027-01-11"
+  },
+  {
+    "id": "comparison-no-ranking",
+    "slug": "anbietervergleich2027",
+    "category": "vergleich",
+    "format": "carousel",
+    "section": "Welche Prop-Trading-Firma ist die beste?",
+    "anchors": [
+      "kriterienbasiert",
+      "Top-10-Rangliste"
+    ],
+    "hook": "Warum es keine beste Prop-Firm für alle gibt.",
+    "slides": [
+      {
+        "headline": "Warum es keine beste Prop-Firm für alle gibt.",
+        "body": "Die Auswahl hängt vom Markt und Handelsstil ab."
+      },
+      {
+        "headline": "Futures",
+        "body": "Kontrakte, Plattform und Datenfeed können wichtig sein."
+      },
+      {
+        "headline": "Forex / CFD",
+        "body": "Instrumente und Handelsbedingungen können anders gewichtet werden."
+      },
+      {
+        "headline": "Vergleiche Kriterien",
+        "body": "Keine pauschale Rangliste ersetzt die Prüfung des konkreten Programms."
+      }
+    ],
+    "first_comment": "Welches Vergleichskriterium fehlt dir bei vielen Anbieterübersichten?",
+    "production_week": "2027-01-11"
   }
 ]
