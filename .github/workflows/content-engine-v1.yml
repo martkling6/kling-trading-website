@@ -1,4 +1,4 @@
-name: Content Engine V2 preview
+name: Content Engine V3 preview
 on:
   push:
     branches: [content-engine-v1]
@@ -22,6 +22,22 @@ jobs:
           unzip -j /tmp/inter.zip 'InterVariable.ttf' -d content-engine/fonts
       - run: python -m unittest discover -s content-engine -p 'test_v2.py' -v
       - run: python content-engine/preview_v2.py
+      - name: Checkout current production sources read-only
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          path: production-source
+          persist-credentials: false
+      - run: python -m unittest discover -s content-engine -p 'test_v3.py' -v
+      - name: Generate weekly drafts
+        run: python content-engine/editorial_v3.py --source production-source --week 2026-12-21 --revision "$(git -C production-source rev-parse HEAD)"
+      - name: Require five drafts
+        run: python -c "import json; assert len(json.load(open('content-engine/output-v3/weekly-plan.json'))['drafts']) == 5"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: kling-trading-editorial-v3
+          path: content-engine/output-v3/
+          if-no-files-found: error
       - uses: actions/upload-artifact@v4
         with:
           name: kling-trading-design-v2
