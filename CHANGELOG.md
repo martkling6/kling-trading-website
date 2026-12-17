@@ -2,6 +2,12 @@
 
 Dieses Protokoll dokumentiert bestätigte Projektverwaltung und künftig umgesetzte Änderungen. Frühere Änderungen werden **nicht rückwirkend als einzeln verifiziert** ausgegeben; Git-Historie bleibt die technische Quelle.
 
+## 2026-12-17 – Wettbewerber derproptrader.de mit SEO-/Inhalts-Fokus analysiert
+- Öffentliche Domainseiten zu Positionierung, Betreiber/Trust, Trading-Journal, Kontenvergleich, Anbieterprofilen, News, Experteninhalten und Affiliate-Transparenz untersucht; belegbare Stärken von nicht verifizierten Schlussfolgerungen getrennt.
+- OpenSEO/DataForSEO fand **125 erfasste organische Keyword-Rankings** für die Domain im deutschen Markt; Beispiel „apex trader funding“: Position 9 im Datenstand 20.11.2026. **Keine verifizierten Besucher-, Umsatz- oder Backlinkzahlen** und keine direkte Gleichsetzung mit eigener GSC-Performance.
+- Differenzierungsfelder für Kling Trading: öffentlich nachvollziehbare **Bewertungsmethodik**, datierte Quellen-/Regelverifikation je Modell, gezielter Longtail-SEO-Content und eigenständige zitierfähige Daten statt persönlicher Trading-Story-Kopie.
+- Vollständige Analyse: `docs/KONKURRENZANALYSE_DERPROPTRADER_2026-12-17.md`. **Recherchedokument auf GitHub, keine Änderungen an Live-Webseite, Preisen, Modellfilter oder Veröffentlichungszeitplan.**
+
 ## 2026-12-17 – Freigegebene persönliche Über-mich-Seite im GitHub-Code umgesetzt
 - Vom Nutzer abgenommene Vorschau als eigenständige responsive HTML-Seite `src/legacy/ueber-mich.html` und `public/about.css` umgesetzt: natürliche Betreiber-Vorstellung, redaktionelle Grundsätze, Affiliate-Transparenz, CTA zum bestehenden Anbietervergleich, grafisches MK-Motiv statt eines nicht vorhandenen Porträtfotos.
 - Eindeutige SEO-Metadaten/Canonical und AboutPage-/Person-JSON-LD angelegt. In Sitemap aufgenommen (28 URLs). Navigation und Footer aller bekannten veröffentlichten Seiten (einschließlich der kanonischen 0DTE-Variante) um „Über mich“ ergänzt; responsive Standardnavigation bis Tabletbreite verbessert.
