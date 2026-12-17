@@ -2,6 +2,12 @@
 
 Dieses Protokoll dokumentiert bestätigte Projektverwaltung und künftig umgesetzte Änderungen. Frühere Änderungen werden **nicht rückwirkend als einzeln verifiziert** ausgegeben; Git-Historie bleibt die technische Quelle.
 
+## 2026-12-17 – NextPropTrader/4PropTrader als SEO- und Affiliate-Schwerpunkte untersucht
+- Verbundene Google Search Console, 14.09.–14.12.2026 (final): NextPropTrader 44 Klicks / 1.315 Impressionen / 3,35 % CTR; 4PropTrader 6 / 2.467 / 0,24 % CTR. Zusätzliche 28-Tage- und Keyword-Analysen, insbesondere „nextproptrader seriös“ (22 Klicks / 89 Impressionen in 28 Tagen) und „4proptrader“ (0 / 226 in 28 Tagen), durchgeführt.
+- Google SERPs, offizielle Affiliateregeln und reputationsrelevante unabhängige Bewertungen betrachtet; Verifizierungslücken gekennzeichnet. Echte Nutzerprovisionen als Monetarisierungsnachweis, **nicht** aus GSC-Klicks extrapoliert.
+- 4PropTrader-Reaktivierungsanfrage vom 15.12.2026 im verbundenen Postfach verifiziert; keine Aktivierungsbestätigung gefunden. Quelle der ursprünglichen E-Mail war service@, der offizielle Support ist support@; kein erneuter Versand ausgelöst.
+- Priorisierung und Recherche unter `docs/SEO_POTENZIAL_NEXTPROPTRADER_4PROPTRADER_2026-12-17.md` dokumentiert und Issue #5 aktualisiert. **Keine Webseitenänderung oder Wix-Veröffentlichung**, vor allem keine vorzeitigen Snippet-Änderungen.
+
 ## 2026-12-17 – Wettbewerber derproptrader.de mit SEO-/Inhalts-Fokus analysiert
 - Öffentliche Domainseiten zu Positionierung, Betreiber/Trust, Trading-Journal, Kontenvergleich, Anbieterprofilen, News, Experteninhalten und Affiliate-Transparenz untersucht; belegbare Stärken von nicht verifizierten Schlussfolgerungen getrennt.
 - OpenSEO/DataForSEO fand **125 erfasste organische Keyword-Rankings** für die Domain im deutschen Markt; Beispiel „apex trader funding“: Position 9 im Datenstand 20.11.2026. **Keine verifizierten Besucher-, Umsatz- oder Backlinkzahlen** und keine direkte Gleichsetzung mit eigener GSC-Performance.
