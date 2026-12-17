@@ -1,4 +1,4 @@
-name: Content Engine V5.1 dry-run
+name: Content Engine V6 launch dry-run
 on:
   push:
     branches: [content-engine-v1]
@@ -56,6 +56,14 @@ jobs:
         with:
           name: kling-trading-bridge-v51
           path: content-engine/output-v51/
+          if-no-files-found: error
+      - run: python -m unittest discover -s content-engine -p 'test_v6.py' -v
+      - name: Generate trust-first launch drafts
+        run: python content-engine/launch_v7.py --source production-source --out content-engine/output-launch
+      - uses: actions/upload-artifact@v4
+        with:
+          name: kling-trading-launch-drafts
+          path: content-engine/output-launch/
           if-no-files-found: error
       - name: Require five drafts
         run: python -c "import json; assert len(json.load(open('content-engine/output-v3/weekly-plan.json'))['drafts']) == 5"
