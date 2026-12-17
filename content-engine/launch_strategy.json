@@ -1,0 +1,53 @@
+{
+  "status": "editorial_plan_only",
+  "publication_enabled": false,
+  "positioning": "Trading verstehen. Besser entscheiden.",
+  "pillars": {
+    "reach": 35,
+    "knowledge": 25,
+    "trust": 20,
+    "comparison": 15,
+    "promotion": 5
+  },
+  "media_mix": {
+    "carousel": 35,
+    "infographic_reel": 25,
+    "narrated_explainer": 20,
+    "screen_tutorial": 10,
+    "brand_video": 10
+  },
+  "launch": [
+    {
+      "topic": "Warum es Kling Trading gibt",
+      "format": "carousel",
+      "pin_candidate": true
+    },
+    {
+      "topic": "So vergleichen wir Prop-Firmen",
+      "format": "carousel",
+      "pin_candidate": true
+    },
+    {
+      "topic": "Was du hier kostenlos findest",
+      "format": "screen_tutorial",
+      "pin_candidate": true
+    },
+    {
+      "topic": "50.000 Dollar Konto: Wie viel Risiko?",
+      "format": "infographic_reel"
+    },
+    {
+      "topic": "Konsistenzregel verstehen",
+      "format": "narrated_explainer"
+    }
+  ],
+  "guardrails": [
+    "No fabricated personal experience or endorsements",
+    "Disclose affiliate relationships",
+    "No profit promises",
+    "Use actual website footage for tutorials",
+    "Label synthetic presenters",
+    "Verify claims and media rights before explicit approval"
+  ],
+  "external_video_provider": "not_connected"
+}
