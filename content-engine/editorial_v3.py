@@ -40,7 +40,9 @@ def plan(catalog,source_dir,history,monday,revision):
     for i,(t,digest) in enumerate(selected[:5]):
         day=monday+timedelta(days=i);url="https://www.kling-trading.de/"+t["slug"]+".html"
         caption=t["slides"][0]["headline"]+"\n\n"+ " ".join(s["body"] for s in t["slides"][:-1])+"\n\nMehr dazu auf kling-trading.de – Link im Profil. Trading birgt Verlustrisiken.\n\n#proptrading #tradingwissen #futurestrading"
-        drafts.append({"id":f"kt-{day:%Y%m%d}-{t['id']}","topic_id":t["id"],"category":t["category"],"status":"draft","date":str(day),"suggested_time":"19:00","timezone":"Europe/Berlin","hook":t["hook"],"caption":caption,"slides":t["slides"],"landingpage":url,"sources":[url],"score":score(t),"score_components":t["scores"],"evidence":{"section":t["section"],"anchors":t["anchors"],"source_hash":digest,"revision":revision,"verification":"anchor match only; human fact review required"},"publication":"blocked_pending_review"})
+        first_comment=t.get("first_comment","").strip()
+        if len(first_comment)>500 or first_comment==caption.strip():raise ValueError("Invalid first comment")
+        drafts.append({"first_comment":first_comment,"id":f"kt-{day:%Y%m%d}-{t['id']}","topic_id":t["id"],"category":t["category"],"status":"draft","date":str(day),"suggested_time":"19:00","timezone":"Europe/Berlin","hook":t["hook"],"caption":caption,"slides":t["slides"],"landingpage":url,"sources":[url],"score":score(t),"score_components":t["scores"],"evidence":{"section":t["section"],"anchors":t["anchors"],"source_hash":digest,"revision":revision,"verification":"anchor match only; human fact review required"},"publication":"blocked_pending_review"})
     return {"week":str(monday),"source_revision":revision,"drafts":drafts,"inventory":inventory,"rejected":rejected}
 def main():
     a=argparse.ArgumentParser();a.add_argument("--source",type=Path,required=True);a.add_argument("--week",type=date.fromisoformat,required=True);a.add_argument("--revision",required=True);a.add_argument("--history",type=Path,default=ROOT/"editorial_history.json");a.add_argument("--out",type=Path,default=ROOT/"output-v3");args=a.parse_args()
