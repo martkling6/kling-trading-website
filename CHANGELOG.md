@@ -2,6 +2,11 @@
 
 Dieses Protokoll dokumentiert bestätigte Projektverwaltung und künftig umgesetzte Änderungen. Frühere Änderungen werden **nicht rückwirkend als einzeln verifiziert** ausgegeben; Git-Historie bleibt die technische Quelle.
 
+## 2026-12-17 – Bestehende Wissensseiten als sinnvolle Einstiege zu NPT und 4PropTrader vernetzt
+- Drei konkrete, redaktionell eingebettete Kontextlinks/Regelbeispiele in vorhandenen Seiten ergänzt: Drawdown-Arten → NextPropTrader-Seriositätsabschnitt mit offizieller FAQ (Echtzeit-Equity-Trailing), Konsistenzrechner → NPT-/4PropTrader-Profile (30-%-/20-%- vs. 40-%-Regel), Wissen & Tools → beide Anbieter als Beispiele unterschiedlicher Handelsbedingungen. Bereits existierendes 4P-EOD-Beispiel beibehalten, keine zweite Vergleichsfunktion und keine neue Landingpage.
+- Alle Fakten in offiziellen Anbieterquellen erneut abgeglichen; keine neuen Anbieterpreise, SEO-Titel, Beschreibungen, Canonicals oder Affiliate-URLs geändert. **Astro/TypeScript und vollständiger Build-Audit erfolgreich** ([Actions #50047198993](https://github.com/martkling6/kling-trading-website/actions/runs/50047198993)). Inhalt und geplante gestaffelte Artikelpublikation in Issue #6 dokumentiert.
+- **Nur GitHub-Code geändert, nicht live**. Beide vorbereiteten Artikel bleiben unabhängig und unveröffentlicht; für Artikel 2 besteht weiterhin die gesonderte Freigabepflicht. 15.12. wird nicht zur Traffic-Analyse gezählt.
+
 ## 2026-12-17 – Traffic-Ausreißer aus der SEO-Erfolgsmessung ausgeschlossen
 - Nutzer hat erklärt, dass die intensive Website-Arbeit und viele eigene Seitenaufrufe den Ausschlag vom **15.12.2026** verursachten. Deshalb ist dieser Tag für Analysen von realem Interesse, organischem Wachstum und Conversion **vollständig auszuschließen**.
 - Im 28-Tage-API-Rohwert 156 Sitzungen, davon 131 am 15.12.; rechnerisch verbleiben **25 Sitzungen an 27 Tagen**, in denen weiterhin Eigenaufrufe enthalten sein können. Keine Aussage über 25 echte externe Besucher; die Gesamtzahl eindeutiger Besucher lässt sich nicht zuverlässig durch tagesweise Subtraktion bereinigen.
