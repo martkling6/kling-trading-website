@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "provider": "HeyGen",
+  "voice": "Albrecht - Calm & Trustworthy",
+  "voice_id": "20cd33ab51e546009b390d207842580f",
+  "language": "de",
+  "expressiveness_boost": 0.8,
+  "text_normalization": "on",
+  "selection": "approved",
+  "asset_handling": "private library; approved narration supplied as local input, no credentials or signed links in repository",
+  "license_gate": "internal_preview_only_until_commercial_rights_verified",
+  "publication_enabled": false,
+  "automatic_synthesis": false
+}
