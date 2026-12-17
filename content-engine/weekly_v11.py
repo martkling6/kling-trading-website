@@ -64,7 +64,7 @@ def reel(folder,p,slides):
     frames[0].save(folder/"reel-cover.png")
 def run(args):
     history=json.loads((ROOT/"production_history.json").read_text())
-    catalog=json.loads((ROOT/"weekly_catalog_v11.json").read_text())
+    catalog=json.loads((getattr(args,"catalog",None) or ROOT/"weekly_catalog_v11.json").read_text())
     today=args.today or datetime.now(TZ).date()
     plan=build(catalog,history,args.source,args.revision,today,args.week)
     p=palette((args.source/"public/style.css").read_text())
