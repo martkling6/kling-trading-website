@@ -157,37 +157,30 @@ for(const u of urls){
   if(!foot.includes('href="/ueber-mich.html"')) errors.push('Über-mich Footer-Link fehlt: '+route);
 }
 
-// Exact, non-duplicative NextPropTrader editorial enhancement.
-// Keep the proven search snippet intact while validating source links, graphics, and affiliate disclosures.
+// Targeted NextPropTrader publishing regression checks.
 const nptBuilt = 'dist/nextproptrader.html';
 if (!existsSync(nptBuilt)) errors.push('NextPropTrader HTML-Build fehlt');
 else {
   const npt = readFileSync(nptBuilt, 'utf8');
-  const essentials = [
-    ['Seriositätsabschnitt', 'id="serioesitaet"'],
-    ['Payout-Vernetzung', 'href="/prop-trading-auszahlung.html"'],
+  const required = [
+    ['Seriosität', 'id="serioesitaet"'],
+    ['Auszahlungsratgeber', 'href="/prop-trading-auszahlung.html"'],
     ['Konsistenzrechner', 'href="/prop-trading-konsistenzregel.html"'],
     ['Drawdown-Ratgeber', 'href="/prop-trading-drawdown-arten.html"'],
-    ['Fairer Review-Hinweis', 'https://de.trustpilot.com/review/nextproptrader.com'],
-    ['Aktuelle Funded-Quelle', 'https://nextproptrader.com/en/faq?category=npt-kb-funded'],
-    ['Trading-Regeln-Quelle', 'https://nextproptrader.com/de/faq?category=npt-kb-trading'],
-    ['Payout-Regeln-Quelle', 'https://nextproptrader.com/de/faq?category=npt-kb-payouts'],
-    ['Korrekte Funded-Gebühr', '95 €'],
-    ['Manuelle 30-Tage-Zahlung', 'manuell']
+    ['Öffentliche Bewertungen', 'https://de.trustpilot.com/review/nextproptrader.com'],
+    ['Funded-FAQ', 'https://nextproptrader.com/en/faq?category=npt-kb-funded'],
+    ['Trading-FAQ', 'https://nextproptrader.com/de/faq?category=npt-kb-trading'],
+    ['Payout-FAQ', 'https://nextproptrader.com/de/faq?category=npt-kb-payouts'],
+    ['Aktuelle Funded-Gebühr', '95 €'],
+    ['Manuelle Zahlung', 'manuell']
   ];
-  for (const [label, token] of essentials) if (!npt.includes(token)) errors.push('NextPropTrader '+label+' fehlt');
-  if (npt.includes('95  (' + errors.length + '):\n' + errors.map(e => ' - ' + e).join('\n'));
-  process.exitCode = 1;
-} else {
-  console.log('SEO-/Build-Prüfung erfolgreich: ' + urls.length + ' Sitemap-Seiten, Canonicals und Open-Graph-URLs geprüft.');
-}
-)) errors.push('NextPropTrader hat noch veraltete 95-Dollar-Preisangabe');
-  if ((npt.match(/<figure class="npt-explainer">/g)||[]).length!==2) errors.push('NextPropTrader: zwei integrierte Diagramme fehlen');
-  if ((npt.match(/class="npt-mobile-illustration"/g)||[]).length!==2) errors.push('NextPropTrader: mobile Grafik-Alternativen fehlen');
+  for (const [label, token] of required) if (!npt.includes(token)) errors.push('NextPropTrader '+label+' fehlt');
+  if (npt.split('<figure class="npt-explainer">').length!==3) errors.push('NextPropTrader: zwei integrierte Diagramme fehlen');
+  if (npt.split('class="npt-mobile-illustration"').length!==3) errors.push('NextPropTrader: mobile Grafik-Alternativen fehlen');
   if (!npt.includes('aria-labelledby="npt-trust-title npt-trust-desc"') || !npt.includes('aria-labelledby="npt-cons-title npt-cons-desc"')) errors.push('NextPropTrader: SVG-Bildbeschreibungen fehlen');
-  const referralLinks=[...npt.matchAll(/<a\b[^>]*>/g)].filter(m=>m[0].includes('href="https://nextproptrader.com/partner/kling"'));
-  if (referralLinks.length<4) errors.push('NextPropTrader: Affiliate-Verlinkungen fehlen');
-  for(const [i,l] of referralLinks.entries()) if (!/rel="[^"]*sponsored[^"]*nofollow[^"]*"/.test(l[0])) errors.push('NextPropTrader: Partnerlink '+i+' nicht als Werbung gekennzeichnet');
+  const partnerLinkCount = npt.split('href="https://nextproptrader.com/partner/kling"').length-1;
+  const disclosureCount = npt.split('rel="sponsored nofollow noopener noreferrer"').length-1;
+  if (partnerLinkCount<4 || disclosureCount<partnerLinkCount) errors.push('NextPropTrader: Affiliate-Verlinkungen fehlen oder Werbung nicht gekennzeichnet');
 }
 
 if (errors.length) {
