@@ -123,6 +123,40 @@ for (const [source, target] of editorialLinkChecks) {
   if (!html.includes('href="' + target + '"')) errors.push('Interner Link fehlt: ' + source + ' → ' + target);
 }
 
+// About-page publishing check: verify one indexable personal page and consistent discovery links.
+const aboutFile = 'dist/ueber-mich.html';
+if (!existsSync(aboutFile)) {
+  errors.push('Über-mich-Seite im Build fehlt');
+} else {
+  const about = readFileSync(aboutFile, 'utf8');
+  const head = about.split('</head>')[0];
+  const canon = '<link rel="canonical" href="https://www.kling-trading.de/ueber-mich.html">';
+  if (!head.includes(canon)) errors.push('Über-mich Canonical fehlt');
+  if (!head.includes('<meta name="robots" content="index,follow,max-image-preview:large">')) errors.push('Über-mich nicht für Indexierung freigegeben');
+  if ((about.match(/<h1\b/gi)||[]).length!==1) errors.push('Über-mich benötigt genau eine H1');
+  if (!about.includes('Martin Kling') || !about.includes('Affiliate-Links') || !about.includes('Redaktionelle Arbeitsweise')) errors.push('Über-mich Pflichtinhalte fehlen');
+  if (!about.includes('href="/anbietervergleich2027.html"')) errors.push('Über-mich Anbietervergleich-Link fehlt');
+  if (!head.includes('type="application/ld+json"')) errors.push('Über-mich strukturierte Daten fehlen');
+  const data = [...head.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)];
+  if (data.length !== 1) errors.push('Über-mich benötigt genau ein JSON-LD');
+  else {
+    try {const d=JSON.parse(data[0][1]); if(d['@type']!=='AboutPage'||d.mainEntity?.['@type']!=='Person'||d.mainEntity?.name!=='Martin Kling')errors.push('Über-mich JSON-LD AboutPage/Person unvollständig');}
+    catch(e){errors.push('Ungültige Über-mich JSON-LD Daten: '+e.message)}
+  }
+}
+if(!existsSync('dist/about.css')) errors.push('Über-mich Design-CSS im Build fehlt');
+if(!sitemap.includes('<loc>https://www.kling-trading.de/ueber-mich.html</loc>')) errors.push('Über-mich Sitemap-Eintrag fehlt');
+for(const u of urls){
+  const route=decodeURIComponent(new URL(u).pathname);
+  const a=route==='/' ? 'dist/index.html' : join('dist',route.slice(1));
+  if(!existsSync(a)) continue; // Already covered by the canonical/site audit above
+  const html=readFileSync(a,'utf8');
+  const head=html.match(/<header\b[\s\S]*?<\/header>/i)?.[0]||'';
+  const foot=html.match(/<footer\b[\s\S]*?<\/footer>/i)?.[0]||'';
+  if(!head.includes('href="/ueber-mich.html"')) errors.push('Über-mich Navigation fehlt: '+route);
+  if(!foot.includes('href="/ueber-mich.html"')) errors.push('Über-mich Footer-Link fehlt: '+route);
+}
+
 if (errors.length) {
   console.error('SEO-/Build-Prüfung fehlgeschlagen (' + errors.length + '):\n' + errors.map(e => ' - ' + e).join('\n'));
   process.exitCode = 1;
