@@ -58,6 +58,22 @@ for (const draft of planned) {
     if (!html.includes('<meta name="robots" content="noindex')) errors.push('Draft robots flag missing: '+draft.path);
     if ((html.match(/<svg\b/g)||[]).length < 2) errors.push('Draft original SVG diagrams missing: '+draft.path);
     if(!html.includes('href="/funded-account.html"')) errors.push('Draft missing relationship to published guide: '+draft.path);
+    if (draft.url === 'futures-prop-firm.html') {
+      const expected = [
+        ['Gegenüberstellung der Futures-Anbieter','id="praxisvergleich"'],
+        ['NextPropTrader-Kontextlink','href="/nextproptrader.html#serioesitaet"'],
+        ['4PropTrader-Kontextlink','href="/4proptrader.html#erfahrungen-und-regeln"'],
+        ['CME-Quelle','https://www.cmegroup.com/articles/faqs/micro-e-mini-equity-index-futures-frequently-asked-questions.html'],
+        ['NextPropTrader Originalquelle','https://nextproptrader.com/de/faq?category=npt-kb-evaluation'],
+        ['4PropTrader Originalquelle','https://4proptrader.com/de/futures/evaluation-rules-parameters'],
+        ['Zum Anbieter-Vergleich','href="/anbietervergleich2027.html"'],
+        ['Zugang zur Über-mich-Seite','href="/ueber-mich.html"']
+      ];
+      for (const [label, token] of expected) if(!html.includes(token)) errors.push('Futures-Entwurf: '+label+' fehlt');
+      if ((html.match(/<h1\\b/gi)||[]).length!==1) errors.push('Futures-Entwurf: genau eine H1 erwartet');
+      if ((html.match(/<svg\\b/gi)||[]).length!==2) errors.push('Futures-Entwurf: genau zwei originale Grafiken erwartet');
+      if (!html.includes('Redaktioneller Entwurf') || !html.includes('Veröffentlichung folgt')) errors.push('Futures-Entwurf: Entwurfsstatus wurde vor Freigabe entfernt');
+    }
   }
   if(sitemap.includes('/'+draft.url+'</loc>')) errors.push('Unpublished draft in sitemap: '+draft.url);
   if(existsSync('dist/'+draft.url)) errors.push('Unpublished draft accidentally included in dist: '+draft.url);
