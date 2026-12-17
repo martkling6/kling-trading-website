@@ -1,0 +1,232 @@
+[
+  {
+    "id": "drawdown",
+    "slug": "prop-trading-drawdown-arten",
+    "category": "vergleich",
+    "scores": {
+      "reach": 95,
+      "relevance": 90,
+      "affiliate": 80
+    },
+    "hook": "Dein Konto steigt. Deine Verlustgrenze auch?",
+    "section": "Die drei Drawdown-Modelle im Überblick",
+    "anchors": [
+      "Intraday Trailing",
+      "End of Day (EOD)",
+      "Statisch"
+    ],
+    "slides": [
+      {
+        "headline": "50.000 $ Konto – nur 2.000 $ Verlustlimit?",
+        "body": "Ein hypothetisches Konto mit 50.000 $ Startwert und 2.000 $ Drawdown hat zunächst eine Verlustschwelle von 48.000 $. ",
+        "visual": {
+          "type": "ratio",
+          "part": 2000,
+          "total": 50000,
+          "label": "Hypothetisches Verlustlimit",
+          "unit": "USD"
+        }
+      },
+      {
+        "headline": "Drei Modelle. Drei Berechnungen.",
+        "body": "Die genaue Berechnung hängt vom Kontomodell ab.",
+        "visual": {
+          "type": "comparison",
+          "left": "Intraday",
+          "right": "EOD",
+          "rows": [
+            [
+              "Anpassung",
+              "Laufend",
+              "Tagesende"
+            ],
+            [
+              "Offene Gewinne",
+              "Teils relevant",
+              "Regelabhängig"
+            ]
+          ]
+        }
+      },
+      {
+        "headline": "Statisch bleibt statisch.",
+        "body": "Bei einer festen Grenze von 48.000 $ bleibt diese im Beispiel auch bei einem höheren Kontowert bestehen."
+      },
+      {
+        "headline": "Prüfe vor dem Kauf die Verlustgrenze.",
+        "body": "Den vollständigen Vergleich der drei Modelle findest du über unser Profil."
+      }
+    ]
+  },
+  {
+    "id": "konsistenz",
+    "slug": "prop-trading-konsistenzregel",
+    "category": "wissen",
+    "scores": {
+      "reach": 94,
+      "relevance": 95,
+      "affiliate": 85
+    },
+    "hook": "48 % Konsistenz – warum 2.500 $ Gewinn nicht reichen müssen",
+    "section": "Wie berechnet man die Konsistenzregel?",
+    "anchors": [
+      "1.200 $",
+      "48 %",
+      "3.000 $"
+    ],
+    "slides": [
+      {
+        "headline": "2.500 $ Gewinn. Trotzdem kein Payout?",
+        "body": "Bei einer hypothetischen 40-%-Regel ist ein bester Tag von 1.200 $ zu groß.",
+        "visual": {
+          "type": "ratio",
+          "part": 1200,
+          "total": 2500,
+          "label": "Anteil des besten Tages",
+          "unit": "USD"
+        }
+      },
+      {
+        "headline": "Die Rechnung: 48 %.",
+        "body": "1.200 ÷ 2.500 × 100 = 48 %. Das liegt über der angenommenen 40-%-Grenze."
+      },
+      {
+        "headline": "Was wäre rechnerisch nötig?",
+        "body": "Bei unverändertem besten Tag wären 3.000 $ Gesamtgewinn erforderlich. Das sind 500 $ mehr. Keine Aufforderung, weiterzuhandeln."
+      },
+      {
+        "headline": "Teste die Regel im Rechner.",
+        "body": "Unser kostenloser Rechner zeigt den Anteil. Weitere Payout-Regeln bleiben maßgeblich."
+      }
+    ]
+  },
+  {
+    "id": "auszahlung",
+    "slug": "prop-trading-auszahlung",
+    "category": "wissen",
+    "scores": {
+      "reach": 91,
+      "relevance": 94,
+      "affiliate": 90
+    },
+    "hook": "Challenge bestanden? Das garantiert noch keine Auszahlung.",
+    "section": "Welche Voraussetzungen gelten vor der ersten Auszahlung?",
+    "anchors": [
+      "Payout-Cap",
+      "Konsistenz",
+      "Handelstage"
+    ],
+    "slides": [
+      {
+        "headline": "Challenge bestanden. Geld auf dem Konto?",
+        "body": "Eine bestandene Challenge garantiert noch keine Auszahlung."
+      },
+      {
+        "headline": "Drei häufige Voraussetzungen.",
+        "body": "Je nach Modell gelten weitere Bedingungen.",
+        "visual": {
+          "type": "steps",
+          "items": [
+            "Qualifizierende Handelstage",
+            "Konsistenzregel",
+            "Puffer oder Payout-Cap"
+          ]
+        }
+      },
+      {
+        "headline": "4.000 $ Gewinn – 1.500 $ beantragbar?",
+        "body": "Hypothetisch: 50 % von 4.000 $ sind 2.000 $. Eine zusätzliche Cap von 1.500 $ begrenzt den Antrag weiter."
+      },
+      {
+        "headline": "Vergleiche Payout-Regeln.",
+        "body": "Prüfe das konkrete Kontomodell. Ein Antrag ist keine Auszahlungsgarantie."
+      }
+    ]
+  },
+  {
+    "id": "anbieterwahl",
+    "slug": "die-richtige-proptrading-firma",
+    "category": "fehler",
+    "scores": {
+      "reach": 86,
+      "relevance": 89,
+      "affiliate": 95
+    },
+    "hook": "Ein großer Rabatt ist kein gutes Auswahlkriterium.",
+    "section": "Proptrading Firmen Kosten",
+    "anchors": [
+      "Handelszeiten",
+      "Trailing Drawdown",
+      "Challange Gebühren"
+    ],
+    "slides": [
+      {
+        "headline": "Ein großer Rabatt macht noch keine gute Prop-Firm.",
+        "body": "Vergleiche die Bedingungen statt nur den Einstiegspreis."
+      },
+      {
+        "headline": "Drei Punkte vor dem Kauf.",
+        "body": "Die Regeln müssen zu deinem Trading passen.",
+        "visual": {
+          "type": "steps",
+          "items": [
+            "Verlustgrenze",
+            "Erlaubte Handelszeiten",
+            "Gebühren und Plattform"
+          ]
+        }
+      },
+      {
+        "headline": "Kosten gehen über die Challenge hinaus.",
+        "body": "Prüfe mögliche Plattformkosten und die Gebührenstruktur des konkreten Modells."
+      },
+      {
+        "headline": "Informiert entscheiden.",
+        "body": "Nutze unseren Ratgeber und den Anbietervergleich."
+      }
+    ]
+  },
+  {
+    "id": "grundlagen",
+    "slug": "was-ist-proptrading",
+    "category": "wissen",
+    "scores": {
+      "reach": 82,
+      "relevance": 92,
+      "affiliate": 75
+    },
+    "hook": "Was bekommst du bei einer Prop-Trading-Challenge wirklich?",
+    "section": "Fremdkapital Trading",
+    "anchors": [
+      "Tradingkonto",
+      "Daily Loss Limit",
+      "Trailing Drawdown"
+    ],
+    "slides": [
+      {
+        "headline": "Prop Trading: Konto statt Kredit.",
+        "body": "Der Zugang zu einem Tradingkonto ist nicht gleichbedeutend mit einem Kredit zur freien Verfügung."
+      },
+      {
+        "headline": "Die Regeln entscheiden.",
+        "body": "Je nach Programm gelten unterschiedliche Handels- und Verlustregeln.",
+        "visual": {
+          "type": "steps",
+          "items": [
+            "Daily Loss Limit",
+            "Trailing Drawdown",
+            "News-Trading-Regeln"
+          ]
+        }
+      },
+      {
+        "headline": "Gebühren und Risiken bleiben.",
+        "body": "Prüfe die Vertragsbedingungen und Kosten. Trading und Challenge-Gebühren bergen Verlustrisiken."
+      },
+      {
+        "headline": "Lerne die Grundlagen.",
+        "body": "Was Prop Trading bedeutet und worauf du achten solltest, erklären wir auf unserer Webseite."
+      }
+    ]
+  }
+]
