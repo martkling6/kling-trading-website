@@ -65,6 +65,17 @@ jobs:
           name: kling-trading-launch-drafts
           path: content-engine/output-launch/
           if-no-files-found: error
+      - name: Install browser for vertical tutorial
+        run: |
+          pip install playwright==1.51.0
+          python -m playwright install --with-deps chromium
+      - name: Render vertical stories and verify website tutorial
+        run: python content-engine/multimedia_v8.py --source production-source --plan content-engine/output-v3/weekly-plan.json --out content-engine/output-v8
+      - uses: actions/upload-artifact@v4
+        with:
+          name: kling-trading-multimedia-v8
+          path: content-engine/output-v8/
+          if-no-files-found: error
       - name: Require five drafts
         run: python -c "import json; assert len(json.load(open('content-engine/output-v3/weekly-plan.json'))['drafts']) == 5"
       - uses: actions/upload-artifact@v4
