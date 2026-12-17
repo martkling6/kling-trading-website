@@ -1,0 +1,32 @@
+{
+  "id": "kt001-kontogroesse-risiko",
+  "category": "wissen",
+  "status": "draft",
+  "landingpage": "https://www.kling-trading.de/was-ist-proptrading.html",
+  "sources": [
+    "https://www.kling-trading.de/was-ist-proptrading.html"
+  ],
+  "caption": "50.000 $ Kontogröße sind nicht 50.000 $ frei verfügbares Risikokapital. Entscheidend sind die konkreten Verlustgrenzen und Regeln des Anbieters. Das Beispiel ist rein hypothetisch. Mehr Grundlagen findest du über den Link im Profil. Trading birgt Verlustrisiken.",
+  "slides": [
+    {
+      "headline": "50.000 $ Konto. Wie viel darfst du wirklich verlieren?",
+      "body": "Die beworbene Kontogröße ist nicht dein frei verfügbares Risikokapital."
+    },
+    {
+      "headline": "Die Verlustgrenze zählt.",
+      "body": "Ein Drawdown-Limit bestimmt, wann ein Regelverstoß vorliegen kann. Die genaue Berechnung hängt vom Anbieter ab."
+    },
+    {
+      "headline": "Ein Rechenbeispiel.",
+      "body": "Bei hypothetischen 50.000 $ Kontogröße und 2.500 $ statischem Verlustlimit beträgt die Grenze 5 % der Kontogröße."
+    },
+    {
+      "headline": "Statisch oder nachlaufend?",
+      "body": "Ein statisches Limit bleibt auf einem definierten Niveau. Ein Trailing Drawdown kann sich mit der Kontowertentwicklung verschieben."
+    },
+    {
+      "headline": "Prüfe die Regeln zuerst.",
+      "body": "Vergleiche Verlustgrenzen, Gebühren und Auszahlungsbedingungen. Grundlagen findest du auf kling-trading.de."
+    }
+  ]
+}
