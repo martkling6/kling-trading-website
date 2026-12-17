@@ -70,8 +70,8 @@ for (const draft of planned) {
         ['Zugang zur Über-mich-Seite','href="/ueber-mich.html"']
       ];
       for (const [label, token] of expected) if(!html.includes(token)) errors.push('Futures-Entwurf: '+label+' fehlt');
-      if ((html.match(/<h1\\b/gi)||[]).length!==1) errors.push('Futures-Entwurf: genau eine H1 erwartet');
-      if ((html.match(/<svg\\b/gi)||[]).length!==2) errors.push('Futures-Entwurf: genau zwei originale Grafiken erwartet');
+      if ((html.match(/<h1\b/gi)||[]).length!==1) errors.push('Futures-Entwurf: genau eine H1 erwartet');
+      if ((html.match(/<svg\b/gi)||[]).length!==2) errors.push('Futures-Entwurf: genau zwei originale Grafiken erwartet');
       if (!html.includes('Redaktioneller Entwurf') || !html.includes('Veröffentlichung folgt')) errors.push('Futures-Entwurf: Entwurfsstatus wurde vor Freigabe entfernt');
     }
   }
