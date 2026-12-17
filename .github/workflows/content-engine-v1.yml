@@ -1,4 +1,4 @@
-name: Content Engine V5 dry-run
+name: Content Engine V5.1 dry-run
 on:
   push:
     branches: [content-engine-v1]
@@ -49,6 +49,13 @@ jobs:
         with:
           name: kling-trading-publisher-v5
           path: content-engine/output-v5/
+          if-no-files-found: error
+      - name: Verify media and ledger artifact pair
+        run: python content-engine/bridge_v51.py --media content-engine/output-v4 --queue content-engine/output-v5 --out content-engine/output-v51
+      - uses: actions/upload-artifact@v4
+        with:
+          name: kling-trading-bridge-v51
+          path: content-engine/output-v51/
           if-no-files-found: error
       - name: Require five drafts
         run: python -c "import json; assert len(json.load(open('content-engine/output-v3/weekly-plan.json'))['drafts']) == 5"
