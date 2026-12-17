@@ -2,6 +2,12 @@
 
 Dieses Protokoll dokumentiert bestätigte Projektverwaltung und künftig umgesetzte Änderungen. Frühere Änderungen werden **nicht rückwirkend als einzeln verifiziert** ausgegeben; Git-Historie bleibt die technische Quelle.
 
+## 2026-12-17 – 4PropTrader-Liveprüfung und Wix-Analytics-Messbasis erhoben
+- Nach User-Release bestehende 4PropTrader-Seite und verknüpften Drawdown-Ratgeber auf echten Wix-Live-URLs **read-only geprüft**: HTTP 200, Index- und Open-Graph-Metadaten, Abschnitt „Erfahrungen und Regeln“, SVG/Mobilansicht, 40-%-Regel, bestehende Ratgeberlinks, Backlink sowie gekennzeichneter ursprünglicher Affiliate-Link bestätigt. [Actions #50040726323](https://github.com/martkling6/kling-trading-website/actions/runs/50040726323).
+- Offizielle Wix Analytics Data API für 19.11.–16.12.2026 abgefragt: 156 Sitzungen / 151 ausgewiesene eindeutige Besucher. Davon am 15.12. 131 Sitzungen; nur 25 Sitzungen an allen übrigen 27 Tagen. Peak ohne Ursachenklärung **nicht als echten oder kaufbereiten Organic-Traffic ausgeben**.
+- API unterstützt nur Gesamt-Analytics-Messarten (Sessions, Unique Visitors, Kontaktklicks, Sales/Orders/Forms), **keine outbound Affiliate-Klicks**. Wix Analytics „Button-Klicks“ ist seit 16.12. aktiviert; reale Linkzeilen im Wix-Verhaltensbericht und Consent weiter offen. Keine zusätzlichen Tracker, keine JavaScript-Änderung, kein erneuter Wix-Release.
+- Bericht: `docs/LIVE_4PROPTRADER_WIX_KLICKBASIS_2026-12-17.md`; Issues #2 und #5 aktualisiert. 4PropTrader-Affiliate-Reaktivierung weiterhin **nicht nachgewiesen**.
+
 ## 2026-12-17 – NextPropTrader live bestätigt und 4PropTrader auf qualifizierte SEO-Klicks optimiert
 - Nach User-Release Read-only-Verifikation der veröffentlichten NextPropTrader-Seite und des Kontextlinks aus dem Funded-Account-Ratgeber: HTTP 200 und alle gewünschten Inhalte/Grafiken/Links einschließlich Affiliate-Attributen und 95-€-Angabe bestätigt. [GitHub Actions #50035496364](https://github.com/martkling6/kling-trading-website/actions/runs/50035496364).
 - Bestehendes 4PropTrader-Anbieterprofil um übersichtlichen, differenzierten Abschnitt zu „Erfahrungen und Regeln“ ergänzt: klare Trennung von belegbaren offiziellen Regeln und nicht behaupteten persönlichen Payout-Erlebnissen, Risiken, 40-%-Konsistenzbeispiel, mobile eigene SVG-Infografik zur Evaluation/Performance/Payout und drei zusätzliche FAQ-Fragen.
