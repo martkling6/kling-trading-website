@@ -1,0 +1,94 @@
+name: Kling Trading weekly content (drafts only)
+on:
+  schedule:
+    - cron: '0 8 * * 5'
+      timezone: 'Europe/Berlin'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/kling-trading-weekly-content.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: kling-trading-weekly-drafts
+  cancel-in-progress: false
+
+jobs:
+  produce:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - name: Checkout production source read-only
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          path: production-source
+          persist-credentials: false
+      - name: Checkout content engine read-only
+        uses: actions/checkout@v4
+        with:
+          ref: content-engine-v1
+          path: engine
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install existing rendering dependencies
+        run: |
+          pip install -r engine/content-engine/requirements.txt
+          pip install playwright==1.51.0
+          command -v ffmpeg >/dev/null || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+          curl --fail --location --retry 3 https://github.com/rsms/inter/releases/download/v4.1/Inter-4.1.zip -o /tmp/inter.zip
+          mkdir -p engine/content-engine/fonts
+          unzip -j /tmp/inter.zip 'InterVariable.ttf' -d engine/content-engine/fonts
+      - name: Test date boundaries, summer time, duplicate and reservation guards
+        run: python -m unittest discover -s engine/content-engine -p 'test_schedule_v12.py' -v
+      - name: Run full weekly production or preview
+        env:
+          TRIGGER: ${{ github.event_name }}
+        run: |
+          mode=test
+          if [ "$TRIGGER" = schedule ]; then mode=scheduled; fi
+          python engine/content-engine/weekly_schedule_v12.py \
+            --source production-source \
+            --revision "$(git -C production-source rev-parse HEAD)" \
+            --out weekly-review --mode "$mode"
+      - name: Verify draft-only outputs, file hashes and size
+        run: |
+          python - <<'PY'
+          import json,hashlib
+          from pathlib import Path
+          root=Path("weekly-review")
+          if (root/"status.json").exists():
+              s=json.loads((root/"status.json").read_text())
+              assert s["status"]=="already_reserved" and s["publication_enabled"] is False
+              assert not list(root.rglob("*.mp4"))
+              print("Already scheduled; no new content produced.")
+          else:
+              p=json.loads((root/"weekly-plan.json").read_text())
+              v=json.loads((root/"verification.json").read_text())
+              assert p["publication_enabled"] is False and v["publication_enabled"] is False
+              assert len(p["drafts"])==5 and len({d["topic_id"] for d in p["drafts"]})==5
+              assert all(d["status"]=="draft" and d["publication"]=="blocked_pending_review" for d in p["drafts"])
+              for f in v["files"]:
+                  assert hashlib.sha256((root/f["path"]).read_bytes()).hexdigest()==f["sha256"]
+              assert len(list(root.glob("stories/*.png")))==5
+              assert len(list(root.glob("media/*/reel.mp4")))==2
+              assert all(d.get("first_comment") for d in p["drafts"])
+              print("5 feed drafts, 5 stories, 2 reels, every file hash verified. No social publishing.")
+          assert sum(f.stat().st_size for f in root.rglob("*") if f.is_file())<=15*1024*1024, "Review bundle exceeds storage budget"
+          PY
+      - name: Save review package (7-day retention)
+        uses: actions/upload-artifact@v4
+        with:
+          name: kling-trading-weekly-review
+          path: weekly-review/
+          retention-days: 7
+          if-no-files-found: error
+      - name: Review handoff
+        run: |
+          echo '### Kling Trading: draft-only weekly run' >> "$GITHUB_STEP_SUMMARY"
+          echo 'Download the review artifact. No Metricool/Instagram API, Wix deployment or paid voice generation is configured.' >> "$GITHUB_STEP_SUMMARY"
