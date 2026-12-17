@@ -88,3 +88,11 @@ jobs:
           name: kling-trading-design-v2
           path: content-engine/output-v2/
           if-no-files-found: error
+
+      - name: Produce next unreserved week V11 (drafts only)
+        run: python content-engine/weekly_v11.py --source production-source --revision "$(git -C production-source rev-parse HEAD)" --out content-engine/output-v11
+      - uses: actions/upload-artifact@v4
+        with:
+          name: kling-trading-weekly-v11
+          path: content-engine/output-v11/
+          if-no-files-found: error
