@@ -81,6 +81,42 @@ for (const item of targets) {
     console.error(JSON.stringify({ url, result: 'ERROR', error: String(error) }));
   }
 }
+// Read-only check of user-deployed NextPropTrader editorial content after the Wix release.
+const nptLive = [
+  ['/nextproptrader.html', [
+    ['Seriositätsanalyse', 'id="serioesitaet"'],
+    ['Original-Trust-Grafik', 'id="npt-trust-title"'],
+    ['Original-Consistency-Grafik', 'id="npt-cons-title"'],
+    ['Grafiken auf Mobilgeräten', 'class="npt-mobile-illustration"'],
+    ['Auszahlungsratgeber verknüpft', 'href="/prop-trading-auszahlung.html"'],
+    ['Konsistenzrechner verknüpft', 'href="/prop-trading-konsistenzregel.html"'],
+    ['Aktuelle Funded-Gebühr', '95 €'],
+    ['Affiliate-Link', 'href="https://nextproptrader.com/partner/kling"'],
+    ['Affiliate-Attribut', 'rel="sponsored nofollow noopener noreferrer"']
+  ]],
+  ['/funded-account.html', [
+    ['Kontextlink zur NextPropTrader-Bewertung', 'href="/nextproptrader.html#serioesitaet"']
+  ]]
+];
+for (const [path, checks] of nptLive) {
+  try {
+    const url = baseUrl + path;
+    const response = await fetch(url, {
+      redirect: 'follow',
+      signal: AbortSignal.timeout(20000),
+      headers: { 'User-Agent': 'KlingTrading-Live-SEO-Verification/1.0' }
+    });
+    const body = await response.text();
+    const results = Object.fromEntries(checks.map(([label, needle]) => [label, body.includes(needle)]));
+    const passed = response.ok && Object.values(results).every(Boolean);
+    console.log(JSON.stringify({ url, status: response.status, result: passed ? 'PASS' : 'FAIL', checks: results }, null, 2));
+    if (!passed) failed = true;
+  } catch (error) {
+    failed = true;
+    console.error(JSON.stringify({url:baseUrl+path, result:'ERROR', error:String(error)}));
+  }
+}
+
 if (failed) {
   console.error('Live SEO verification failed: at least one Wix response differs from the tested code.');
   process.exitCode = 1;
