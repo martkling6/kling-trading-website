@@ -32,6 +32,8 @@ Deutschsprachiges Prop-Trading-Informations- und Affiliateportal https://www.kli
 
 6. **Externe Erwähnungen / Trading-Treff-Outreach (Issue #6, 16.12.2026):** Erste gezielte Kontaktaufnahme an offizielle Redaktion `info@trading-treff.de` **tatsächlich über iCloud versandt** (Status `submitted`, Kopie in Gesendet); nur sachlichen Gastbeitrag zu Futures-Kontraktgrößen und Drawdown angeboten, **kein Linkkauf / kein versprochener Backlink**. Eigenständiger, mit KI-Unterstützung erstellter Fachentwurf unter `docs/outreach/trading-treff-gastbeitrag-drawdown-entwurf-2026-12-16.md`; bedarf redaktioneller und fachlicher Freigabe. **Antwort ausstehend**; keine neue Live-Webseite-Veröffentlichung.
 
+7. **„Über mich“-Seite (Issue #7, 17.12.2026):** Nutzer hat die persönliche dunkle Vorschau ausdrücklich zur Veröffentlichung freigegeben. Quellseite `src/legacy/ueber-mich.html` plus `public/about.css` auf GitHub main fertig; Betreiberperson und redaktionelles Vorgehen sowie Affiliate-Transparenz erklärt. In Sitemap (nun 28 URLs), Navigation und Footer aller bekannten veröffentlichten Quellseiten verlinkt; gezielte About-/SEO-/Navigationsprüfung im Build ergänzt. **Astro-Check, Build und Audits erfolgreich** ([Actions #50014208272](https://github.com/martkling6/kling-trading-website/actions/runs/50014208272)). **Noch nicht über Wix live veröffentlicht**, da automatischer Release blockiert und Nutzer bisherigen Codespaces-Workflow bevorzugt. Manueller Befehl: `git pull origin main && npm run build && npx wix release`; nach Bestätigung echte URL `https://www.kling-trading.de/ueber-mich.html` prüfen. Unveröffentlichte Blogartikel weiterhin unangetastet.
+
 ## Statusdefinition
 - **Idee**: nur diskutiert.
 - **Geplant**: dokumentiert, nicht umgesetzt.
