@@ -10,7 +10,7 @@ class QA(unittest.TestCase):
         self.tmp=tempfile.TemporaryDirectory();self.root=Path(self.tmp.name)
         self.folder=self.root/"kt-test";self.folder.mkdir()
         for i in (1,2):Image.new("RGB",(1080,1350)).save(self.folder/f"slide-{i:02d}.png")
-        d={"id":"kt-test","status":"draft","publication":"blocked_pending_review","sources":["https://www.kling-trading.de/"],"evidence":{"revision":"test"},"caption":"Test only","category":"wissen","topic_id":"test","media":["slide-01.png","slide-02.png"],"landingpage":"https://www.kling-trading.de/","date":"2099-12-21"}
+        d={"id":"kt-test","status":"draft","publication":"blocked_pending_review","sources":["https://www.kling-trading.de/"],"evidence":{"revision":"test"},"caption":"Test only","first_comment":"Welche Frage ist noch offen?","category":"wissen","topic_id":"test","media":["slide-01.png","slide-02.png"],"landingpage":"https://www.kling-trading.de/","date":"2099-12-21"}
         (self.folder/"manifest.json").write_text(json.dumps(d))
         self.p=pack(self.folder,"POST");self.ledger=Ledger(self.root/"ledger.sqlite");self.ledger.add(self.p)
         self.urls=[{"sha256":m["sha256"],"url":"https://example.invalid/"+m["name"]} for m in self.p["media"]]
@@ -25,6 +25,9 @@ class QA(unittest.TestCase):
         self.approve();r=metricool_draft(self.p,self.folder,self.ledger,self.urls,[])
         self.assertTrue(r["info"]["draft"]);self.assertFalse(r["info"]["autoPublish"])
         self.assertEqual(len(r["info"]["media"]),2)
+        self.assertEqual(r["info"]["firstCommentText"],"Welche Frage ist noch offen?")
+        altered=copy.deepcopy(self.p);altered["first_comment"]="Changed comment"
+        with self.assertRaises(ValueError):verify(altered)
         self.ledger.record_remote_draft(self.p,"test-id","test-uuid")
         with self.assertRaises(ValueError):metricool_draft(self.p,self.folder,self.ledger,self.urls,[])
     def test_mutation(self):
