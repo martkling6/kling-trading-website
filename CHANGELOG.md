@@ -2,6 +2,11 @@
 
 Dieses Protokoll dokumentiert bestätigte Projektverwaltung und künftig umgesetzte Änderungen. Frühere Änderungen werden **nicht rückwirkend als einzeln verifiziert** ausgegeben; Git-Historie bleibt die technische Quelle.
 
+## 2026-12-17 – Traffic-Ausreißer aus der SEO-Erfolgsmessung ausgeschlossen
+- Nutzer hat erklärt, dass die intensive Website-Arbeit und viele eigene Seitenaufrufe den Ausschlag vom **15.12.2026** verursachten. Deshalb ist dieser Tag für Analysen von realem Interesse, organischem Wachstum und Conversion **vollständig auszuschließen**.
+- Im 28-Tage-API-Rohwert 156 Sitzungen, davon 131 am 15.12.; rechnerisch verbleiben **25 Sitzungen an 27 Tagen**, in denen weiterhin Eigenaufrufe enthalten sein können. Keine Aussage über 25 echte externe Besucher; die Gesamtzahl eindeutiger Besucher lässt sich nicht zuverlässig durch tagesweise Subtraktion bereinigen.
+- Quellenkorrektur im Live-/Klickbasisbericht und Issue #2 dokumentiert. Keine Live-Webseitenänderung und kein zusätzliches Tracking.
+
 ## 2026-12-17 – 4PropTrader-Liveprüfung und Wix-Analytics-Messbasis erhoben
 - Nach User-Release bestehende 4PropTrader-Seite und verknüpften Drawdown-Ratgeber auf echten Wix-Live-URLs **read-only geprüft**: HTTP 200, Index- und Open-Graph-Metadaten, Abschnitt „Erfahrungen und Regeln“, SVG/Mobilansicht, 40-%-Regel, bestehende Ratgeberlinks, Backlink sowie gekennzeichneter ursprünglicher Affiliate-Link bestätigt. [Actions #50040726323](https://github.com/martkling6/kling-trading-website/actions/runs/50040726323).
 - Offizielle Wix Analytics Data API für 19.11.–16.12.2026 abgefragt: 156 Sitzungen / 151 ausgewiesene eindeutige Besucher. Davon am 15.12. 131 Sitzungen; nur 25 Sitzungen an allen übrigen 27 Tagen. Peak ohne Ursachenklärung **nicht als echten oder kaufbereiten Organic-Traffic ausgeben**.
