@@ -1,4 +1,4 @@
-name: Content Engine V1 preview
+name: Content Engine V2 preview
 on:
   push:
     branches: [content-engine-v1]
@@ -15,9 +15,15 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install -r content-engine/requirements.txt
-      - run: python content-engine/render.py content-engine/examples/kt001.json
+      - name: Install original Inter 4.1
+        run: |
+          curl --fail --location --retry 3 https://github.com/rsms/inter/releases/download/v4.1/Inter-4.1.zip -o /tmp/inter.zip
+          mkdir -p content-engine/fonts
+          unzip -j /tmp/inter.zip 'InterVariable.ttf' -d content-engine/fonts
+      - run: python -m unittest discover -s content-engine -p 'test_v2.py' -v
+      - run: python content-engine/preview_v2.py
       - uses: actions/upload-artifact@v4
         with:
-          name: kling-trading-preview
-          path: content-engine/output/
+          name: kling-trading-design-v2
+          path: content-engine/output-v2/
           if-no-files-found: error
