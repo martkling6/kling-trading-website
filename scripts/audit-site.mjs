@@ -185,7 +185,7 @@ else {
   if ((npt.match(/<figure class="npt-explainer">/g)||[]).length!==2) errors.push('NextPropTrader: zwei integrierte Diagramme fehlen');
   if ((npt.match(/class="npt-mobile-illustration"/g)||[]).length!==2) errors.push('NextPropTrader: mobile Grafik-Alternativen fehlen');
   if (!npt.includes('aria-labelledby="npt-trust-title npt-trust-desc"') || !npt.includes('aria-labelledby="npt-cons-title npt-cons-desc"')) errors.push('NextPropTrader: SVG-Bildbeschreibungen fehlen');
-  const referralLinks=[...npt.matchAll(/<a\\b[^>]*href="https:\\/\\/nextproptrader\\.com\\/partner\\/kling"[^>]*>/g)];
+  const referralLinks=[...npt.matchAll(/<a\b[^>]*>/g)].filter(m=>m[0].includes('href="https://nextproptrader.com/partner/kling"'));
   if (referralLinks.length<4) errors.push('NextPropTrader: Affiliate-Verlinkungen fehlen');
   for(const [i,l] of referralLinks.entries()) if (!/rel="[^"]*sponsored[^"]*nofollow[^"]*"/.test(l[0])) errors.push('NextPropTrader: Partnerlink '+i+' nicht als Werbung gekennzeichnet');
 }
