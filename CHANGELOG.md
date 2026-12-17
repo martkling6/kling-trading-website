@@ -2,6 +2,13 @@
 
 Dieses Protokoll dokumentiert bestätigte Projektverwaltung und künftig umgesetzte Änderungen. Frühere Änderungen werden **nicht rückwirkend als einzeln verifiziert** ausgegeben; Git-Historie bleibt die technische Quelle.
 
+## 2026-12-17 – NextPropTrader live bestätigt und 4PropTrader auf qualifizierte SEO-Klicks optimiert
+- Nach User-Release Read-only-Verifikation der veröffentlichten NextPropTrader-Seite und des Kontextlinks aus dem Funded-Account-Ratgeber: HTTP 200 und alle gewünschten Inhalte/Grafiken/Links einschließlich Affiliate-Attributen und 95-€-Angabe bestätigt. [GitHub Actions #50035496364](https://github.com/martkling6/kling-trading-website/actions/runs/50035496364).
+- Bestehendes 4PropTrader-Anbieterprofil um übersichtlichen, differenzierten Abschnitt zu „Erfahrungen und Regeln“ ergänzt: klare Trennung von belegbaren offiziellen Regeln und nicht behaupteten persönlichen Payout-Erlebnissen, Risiken, 40-%-Konsistenzbeispiel, mobile eigene SVG-Infografik zur Evaluation/Performance/Payout und drei zusätzliche FAQ-Fragen.
+- EOD-Drawdown-Ratgeber verlinkt auf die vertiefte Anbieteranalyse; 4PropTrader-Seite verlinkt jetzt Auszahlungsratgeber, Drawdown-Modelle und Konsistenzrechner. Älteres ungültiges Payout-Tabellen-Markup korrigiert.
+- **Keine erneute SEO-Snippet-Änderung**, keine neue Landingpage und **kein zusätzlicher Affiliate-Link**, solange Reaktivierung/Attribution für das 4P-Konto unbestätigt ist. Alte gekennzeichnete Links bleiben vorhanden.
+- Neue CI-Regressionstests; **Astro/TS und Build-Audit erfolgreich** ([Actions #50035961380](https://github.com/martkling6/kling-trading-website/actions/runs/50035961380)). Details: `docs/SEO_4PROPTRADER_CONTENT_2026-12-17.md`, Issue #5. **4P-Neuerung nur im GitHub-Code**, manueller Wix-Release noch ausstehend; beide isolierten Blogartikel unverändert unveröffentlicht.
+
 ## 2026-12-17 – NextPropTrader-Seriositätsanalyse redaktionell und visuell vertieft
 - Bestehendes Profil (keine neue SEO-konkurrenzierende URL) um fundierte „Ist NextPropTrader seriös?“-Einordnung aus offiziellen Quellen, bisheriger persönlicher Supporterfahrung und vorsichtig bewerteten externen Rezensionen ergänzt. Präzise Hinweise zu Hedging, Tradingzeiten, Equity-Trailing, Funded-Phase und Payout-Kriterien.
 - Zwei originale, zur Website passende SVG-Infografiken samt Mobil-Alternativen und barrierearmen Bildbeschreibungen: Quellenmatrix statt pauschaler Anbieterbenotung und 30-%-/20-%-Consistency-Beispiel bei 10.000 $ Gesamtgewinn.
