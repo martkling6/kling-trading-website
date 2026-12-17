@@ -2,6 +2,14 @@
 
 Dieses Protokoll dokumentiert bestätigte Projektverwaltung und künftig umgesetzte Änderungen. Frühere Änderungen werden **nicht rückwirkend als einzeln verifiziert** ausgegeben; Git-Historie bleibt die technische Quelle.
 
+## 2026-12-17 – NextPropTrader-Seriositätsanalyse redaktionell und visuell vertieft
+- Bestehendes Profil (keine neue SEO-konkurrenzierende URL) um fundierte „Ist NextPropTrader seriös?“-Einordnung aus offiziellen Quellen, bisheriger persönlicher Supporterfahrung und vorsichtig bewerteten externen Rezensionen ergänzt. Präzise Hinweise zu Hedging, Tradingzeiten, Equity-Trailing, Funded-Phase und Payout-Kriterien.
+- Zwei originale, zur Website passende SVG-Infografiken samt Mobil-Alternativen und barrierearmen Bildbeschreibungen: Quellenmatrix statt pauschaler Anbieterbenotung und 30-%-/20-%-Consistency-Beispiel bei 10.000 $ Gesamtgewinn.
+- Fehlerhafte 95-$-Funded-Gebühr im Alttext nach offiziellem Abgleich korrigiert auf **95 € für 30 Tage, manuell zu zahlen**, für maximal fünf aktive Funded-Konten zusammen; keine automatische Abonnementabbuchung. H1/Fazit/FAQ/Quellenstand entsprechend aktualisiert. Alte Evaluation-Preise nicht ohne neue Verifikation umdatiert.
+- Bestehende Payout- und Konsistenz-Ratgeber sowie Drawdown-Erklärungen intern verlinkt, zusätzlich sachlicher Kontextlink aus dem Funded-Account-Ratgeber zum neuen Abschnitt. Alle bisherigen Affiliate-URLs erhalten; ein neuer, transparenter Partner-CTA nach der ausgewogenen Einordnung.
+- Die seit 16.12. veröffentlichten SEO-Title-, Meta-Description- und OG-Felder absichtlich unverändert gelassen. Zielgerichtete CI-Prüfungen auf Links, Quellen, 2 Grafiken, 2 Mobilversionen und Affiliate-Disclosure erweitert. **Astro/TS und Build erfolgreich** ([Actions #50027778967](https://github.com/martkling6/kling-trading-website/actions/runs/50027778967)). Dokumentation: `docs/SEO_NEXTPROPTRADER_SERIOSITAET_2026-12-17.md`, Issue #5.
+- **Nur GitHub-Code aktualisiert, keine Wix-Live-Veröffentlichung.** Zwei gestaffelte Blogentwürfe weiterhin isoliert und unveröffentlicht.
+
 ## 2026-12-17 – NextPropTrader/4PropTrader als SEO- und Affiliate-Schwerpunkte untersucht
 - Verbundene Google Search Console, 14.09.–14.12.2026 (final): NextPropTrader 44 Klicks / 1.315 Impressionen / 3,35 % CTR; 4PropTrader 6 / 2.467 / 0,24 % CTR. Zusätzliche 28-Tage- und Keyword-Analysen, insbesondere „nextproptrader seriös“ (22 Klicks / 89 Impressionen in 28 Tagen) und „4proptrader“ (0 / 226 in 28 Tagen), durchgeführt.
 - Google SERPs, offizielle Affiliateregeln und reputationsrelevante unabhängige Bewertungen betrachtet; Verifizierungslücken gekennzeichnet. Echte Nutzerprovisionen als Monetarisierungsnachweis, **nicht** aus GSC-Klicks extrapoliert.
