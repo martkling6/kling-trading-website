@@ -183,6 +183,32 @@ else {
   if (partnerLinkCount<4 || disclosureCount<partnerLinkCount) errors.push('NextPropTrader: Affiliate-Verlinkungen fehlen oder Werbung nicht gekennzeichnet');
 }
 
+
+// Targeted 4PropTrader editorial regression without changing the existing SEO snippet.
+const fourBuilt = 'dist/4proptrader.html';
+if (!existsSync(fourBuilt)) errors.push('4PropTrader HTML-Build fehlt');
+else {
+  const four = readFileSync(fourBuilt,'utf8');
+  const required = [
+    ['Erfahrungen und Regeln', 'id="erfahrungen-und-regeln"'],
+    ['Quellendokumentierter Risiko-Abschnitt', '4PropTrader Erfahrungen: Welche Regeln sind wirklich wichtig?'],
+    ['Futures-FAQ', 'https://4proptrader.com/en/faq/futures'],
+    ['Terms', 'https://4proptrader.com/en/terms'],
+    ['Konsistenzrechner', 'href="/prop-trading-konsistenzregel.html"'],
+    ['Auszahlungsratgeber', 'href="/prop-trading-auszahlung.html"'],
+    ['Drawdown-Ratgeber', 'href="/prop-trading-drawdown-arten.html"'],
+    ['Check-Grafik', 'id="fourCheckTitle"'],
+    ['Mobiles Grafik-Layout', 'class="four-mobile"']
+  ];
+  for (const [label, token] of required) if(!four.includes(token)) errors.push('4PropTrader '+label+' fehlt');
+  if (four.split('<h1').length!==2) errors.push('4PropTrader braucht genau eine H1');
+  if (four.includes('<p><div class="table-scroll">')) errors.push('4PropTrader hat verschachteltes p/div in der Auszahlungstabelle');
+  const links = four.split('href="https://4proptrader.com/?referrer=martin-6394"').length-1;
+  const disclosure = four.split('rel="sponsored nofollow noopener noreferrer"').length-1;
+  if (links<4 || disclosure < links) errors.push('4PropTrader: bisherige Affiliate-Links fehlen oder sind nicht gekennzeichnet');
+}
+if(!readFileSync('dist/prop-trading-drawdown-arten.html','utf8').includes('href="/4proptrader.html#erfahrungen-und-regeln"')) errors.push('4PropTrader Kontextlink aus dem EOD-Ratgeber fehlt');
+
 if (errors.length) {
   console.error('SEO-/Build-Prüfung fehlgeschlagen (' + errors.length + '):\n' + errors.map(e => ' - ' + e).join('\n'));
   process.exitCode = 1;
