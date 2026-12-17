@@ -1,0 +1,164 @@
+[
+  {
+    "id": "instant-funding",
+    "slug": "funded-account",
+    "category": "wissen",
+    "format": "carousel",
+    "section": "Wie kommt man an einen Funded Account?",
+    "anchors": [
+      "Instant Funding",
+      "ohne Regeln"
+    ],
+    "hook": "Ohne Challenge ≠ ohne Regeln.",
+    "slides": [
+      {
+        "headline": "Ohne Challenge ≠ ohne Regeln.",
+        "body": "Instant Funding kann einen direkten Programmzugang ermöglichen."
+      },
+      {
+        "headline": "Was entfällt?",
+        "body": "Je nach Modell entfällt die klassische Evaluation."
+      },
+      {
+        "headline": "Was bleibt?",
+        "body": "Gebühren, Verlustgrenzen und Auszahlungsvoraussetzungen können weiterhin gelten."
+      },
+      {
+        "headline": "Prüfe das konkrete Modell.",
+        "body": "Direkter Zugang bedeutet weder automatisch Echtgeld noch garantierte Auszahlung."
+      }
+    ],
+    "first_comment": "Welche Bedingungen würdest du bei einem direkten Zugang zuerst prüfen?"
+  },
+  {
+    "id": "daily-loss",
+    "slug": "prop-trading-drawdown-arten",
+    "category": "wissen",
+    "format": "reel",
+    "section": "Ist der Drawdown dasselbe wie das Tagesverlustlimit?",
+    "anchors": [
+      "maximalen",
+      "Daily Loss Limit"
+    ],
+    "hook": "Zwei Limits. Nicht dasselbe.",
+    "slides": [
+      {
+        "headline": "Zwei Limits. Nicht dasselbe.",
+        "body": "Gesamt-Drawdown und Tagesverlustlimit können parallel gelten."
+      },
+      {
+        "headline": "Gesamtlimit",
+        "body": "Begrenzt den erlaubten Rückgang nach der jeweiligen Vertragsregel."
+      },
+      {
+        "headline": "Tageslimit",
+        "body": "Begrenzt den Verlust innerhalb eines Handelstages."
+      },
+      {
+        "headline": "Beide Regeln prüfen.",
+        "body": "Auch ein statisches Drawdown-Modell kann ein separates Tageslimit haben."
+      }
+    ],
+    "first_comment": "Achte besonders darauf, wann ein Handelstag laut Anbieter beginnt und endet."
+  },
+  {
+    "id": "payout-split",
+    "slug": "prop-trading-auszahlung",
+    "category": "wissen",
+    "format": "carousel",
+    "section": "Was ist eine Payout-Cap?",
+    "anchors": [
+      "Profit-Split von 80 %",
+      "tatsächlich ausgezahlten Anteil"
+    ],
+    "hook": "80 % Profit Split: Was heißt das?",
+    "slides": [
+      {
+        "headline": "80 % Profit Split: Was heißt das?",
+        "body": "Fiktives Beispiel: Ein anrechenbarer Betrag von 1.000 $."
+      },
+      {
+        "headline": "800 $ Anteil",
+        "body": "1.000 $ × 80 % = 800 $.",
+        "visual": {
+          "type": "ratio",
+          "part": 800,
+          "total": 1000,
+          "label": "Fiktiver Gewinnanteil",
+          "unit": "USD"
+        }
+      },
+      {
+        "headline": "Nicht 80 % der Kontogröße.",
+        "body": "Gemeint ist der nach den Regeln auszahlbare Gewinnanteil."
+      },
+      {
+        "headline": "Weitere Bedingungen beachten.",
+        "body": "Limits, Puffer und Gebühren können das Ergebnis beeinflussen."
+      }
+    ],
+    "first_comment": "Der Profit Split allein sagt nichts darüber aus, welcher Betrag überhaupt beantragt werden darf."
+  },
+  {
+    "id": "payout-timing",
+    "slug": "prop-trading-auszahlung",
+    "category": "wissen",
+    "format": "reel",
+    "section": "Wann ist die erste Auszahlung möglich?",
+    "anchors": [
+      "Bearbeitungszeit",
+      "nicht identisch mit dem Zahlungseingang"
+    ],
+    "hook": "Antrag ≠ Geldeingang.",
+    "slides": [
+      {
+        "headline": "Antrag ≠ Geldeingang.",
+        "body": "Eine mögliche Auszahlung ist nicht automatisch sofort auf dem Konto."
+      },
+      {
+        "headline": "1. Anspruch prüfen",
+        "body": "Mindesttage, Puffer und weitere Regeln beachten."
+      },
+      {
+        "headline": "2. Antrag stellen",
+        "body": "Der Anbieter prüft den Antrag gemäß seinen Bedingungen."
+      },
+      {
+        "headline": "3. Zahlungseingang",
+        "body": "Bearbeitungszeit und Zahlungsweg können die Dauer beeinflussen."
+      }
+    ],
+    "first_comment": "Welche Unterscheidung ist dir beim Payout wichtig: Antragsfenster oder tatsächliche Bearbeitungsdauer?"
+  },
+  {
+    "id": "source-check",
+    "slug": "anbietervergleich2027",
+    "category": "vergleich",
+    "format": "carousel",
+    "section": "Transparenz und Auszahlungsnachweise",
+    "anchors": [
+      "einzelne positive Erfahrungsberichte",
+      "nachvollziehbare Vertragsbedingungen"
+    ],
+    "hook": "Bewertungen sind kein Beweis.",
+    "slides": [
+      {
+        "headline": "Bewertungen sind kein Beweis.",
+        "body": "Einzelne positive Erfahrungsberichte garantieren keine zuverlässigen Auszahlungen."
+      },
+      {
+        "headline": "Vertrag zuerst",
+        "body": "Suche nachvollziehbare Regeln und klare Ansprechpartner."
+      },
+      {
+        "headline": "Unklarheiten erkennen",
+        "body": "Achte auf dokumentierte Änderungen und den Umgang mit Streitfällen."
+      },
+      {
+        "headline": "Selbst abwägen",
+        "body": "Nutze den Vergleich als Orientierung, nicht als Garantie."
+      }
+    ],
+    "first_comment": "Welche offiziellen Unterlagen sind für dich bei der Prüfung einer Prop-Firm am wichtigsten?"
+  }
+]
