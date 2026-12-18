@@ -1,6 +1,7 @@
 """V11 rolling weekly draft production. No remote publishing or writes to history.
 Run only on a fresh output directory; history is updated from verified remote receipts.
 """
+from reel_audio import prepare_audio
 import argparse,json,hashlib,subprocess
 from datetime import date,datetime,timedelta
 from pathlib import Path
@@ -69,12 +70,14 @@ def run(args):
     plan=build(catalog,history,args.source,args.revision,today,args.week)
     p=palette((args.source/"public/style.css").read_text())
     args.out.mkdir(parents=True,exist_ok=False)
-    (args.out/"weekly-plan.json").write_text(json.dumps(plan,ensure_ascii=False,indent=2))
     for draft in plan["drafts"]:
         folder=render(draft,p,args.out/"media")
         if draft["format"]=="reel":
             manifest=json.loads((folder/"manifest.json").read_text())
             reel(folder,p,manifest["media"])
+            draft["audio_status"]=manifest["audio_status"]=prepare_audio(folder,draft)
+            (folder/"manifest.json").write_text(json.dumps(manifest,ensure_ascii=False,indent=2))
+    (args.out/"weekly-plan.json").write_text(json.dumps(plan,ensure_ascii=False,indent=2))
     render_stories(plan,p,args.out/"stories")
     files=[{"path":str(f.relative_to(args.out)),"sha256":hashlib.sha256(f.read_bytes()).hexdigest()} for f in sorted(args.out.rglob("*")) if f.is_file()]
     (args.out/"verification.json").write_text(json.dumps({"publication_enabled":False,"files":files,"count":len(plan["drafts"])},indent=2))

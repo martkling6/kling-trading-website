@@ -1,6 +1,7 @@
 """V5: immutable review packages and fail-closed Metricool draft payloads.
 No live publishing calls are made here. Keep the durable ledger outside public Git.
 """
+from reel_audio import check_reel
 import argparse, hashlib, json, sqlite3, re, subprocess
 from pathlib import Path
 from datetime import datetime, timezone
@@ -27,6 +28,7 @@ def safe_media(folder,name):
             if im.size!=(1080,1350) or im.format!="PNG":raise ValueError("Invalid image format")
             im.verify()
     else:
+        check_reel(p)
         probe=json.loads(subprocess.check_output(["ffprobe","-v","error","-show_streams","-show_format","-of","json",str(p)]))
         v=next(s for s in probe["streams"] if s["codec_type"]=="video")
         if (v["width"],v["height"],v["codec_name"],v["pix_fmt"])!=(1080,1920,"h264","yuv420p"):raise ValueError("Invalid reel")
@@ -35,6 +37,8 @@ def safe_media(folder,name):
 
 def pack(folder,kind,hour=10):
     d=json.loads((folder/"manifest.json").read_text(encoding="utf-8"))
+    if kind == "REEL" and d.get("audio_status") == "missing_narration":
+        raise ValueError("Missing Albrecht narration")
     if d["id"]!=folder.name or d["publication"]!="blocked_pending_review" or d["status"]!="draft":raise ValueError("Invalid draft manifest")
     if not d.get("sources") or not d.get("evidence") or not d.get("caption"):raise ValueError("Missing evidence")
     if d.get("fixture") or d["category"] in ("news","aktion"):raise ValueError("Unverified current claims")

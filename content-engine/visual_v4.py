@@ -1,4 +1,5 @@
-"""V4 visual drafts and animated, silent vertical reels."""
+"""V4 visual drafts and animated vertical reels."""
+from reel_audio import prepare_audio
 import json, math, subprocess, shutil, tempfile
 from pathlib import Path
 from PIL import Image, ImageDraw
@@ -109,6 +110,8 @@ def run(plan,source,out):
         manifest={**d,"publication":"blocked_pending_review","media":[f"slide-{i:02d}.png" for i in range(1,len(images)+1)]}
         if d["topic_id"] in ("drawdown","konsistenz"):
             manifest["reel"]=reel_frames(images,p,folder/"reel.mp4",d)
+            manifest["audio_status"]=prepare_audio(folder,d)
+            manifest["reel"]["audio"]=manifest["audio_status"]=="audio_checked_pending_review"
             subprocess.run(["ffmpeg","-v","error","-ss","2","-i",str(folder/"reel.mp4"),"-frames:v","1",str(folder/"reel-preview.png")],check=True)
         (folder/"manifest.json").write_text(json.dumps(manifest,ensure_ascii=False,indent=2))
         (folder/"qa.json").write_text(json.dumps(qa,ensure_ascii=False,indent=2))

@@ -148,3 +148,8 @@ Dieses Protokoll dokumentiert bestätigte Projektverwaltung und künftig umgeset
 - Anbieter-/Kontomodellvergleich, SEO-Seiten, Anbieterprofile, Sitemap und Audits bereits entwickelt.
 - GitHub Actions: Build-Workflow vorhanden; manueller Wix-Release wegen Site-ID-404 pausiert; Diagnoselauf erfolgreich (nur Login).
 - Details und Einschränkungen siehe `PROJECT_STATUS.md`.
+
+
+## 2026-12-18 – Tonprüfung für Reels
+
+V4 und V11 übernehmen lokale Albrecht-Aufnahmen aus KT_ALBRECHT_DIR/<Entwurfs-ID>.wav. Ohne Aufnahme bleibt reel.mp4 eine stumme Vorschau mit missing_narration im Manifest. Der V5-Paketexport prüft Tonspur, Dauer, Pegel und Stille. Lokaler Test mit python -m unittest test_reel_audio im Verzeichnis content-engine. Keine automatische Sprachbestellung oder Veröffentlichung.
