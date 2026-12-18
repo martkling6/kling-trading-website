@@ -2,6 +2,10 @@
 
 Dieses Protokoll dokumentiert bestätigte Projektverwaltung und künftig umgesetzte Änderungen. Frühere Änderungen werden **nicht rückwirkend als einzeln verifiziert** ausgegeben; Git-Historie bleibt die technische Quelle.
 
+## 2026-12-18 – Befristete NextPropTrader-Weihnachtsaktion
+- 65 % Weihnachtsrabatt als separate Aktion gepflegt. 50K (59,15 €) und 100K (83,65 €) im Partner-Checkout ohne Partnercode verifiziert; TGF10 wurde separat akzeptiert. Reset (35 €) und Bundle-Rabatt sind Anbieterangaben. Reguläre Preise, Affiliate-Ziel, Funded-Gebühr und Mehrwertsteuerhinweis bleiben unverändert.
+- Aktion im Profil und Vergleich automatisch ausblenden; die Anbieter-Mail nennt für den 26.12. um 22 Uhr keine Zeitzone. Technische Abschaltung vorsorglich 18 Uhr UTC. Wix-Veröffentlichung separat.
+
 ## 2026-12-18 – Mehrwertsteuerhinweis im Kontenvergleich
 - Preisbeträge (Einstieg, Rabatt, Zusatz- und Funded-Gebühren sowie Summen) einheitlich mit dezentem Sternchen versehen. Die kurze Fußnote direkt über den Kontokarten und unter der Direktvergleichstabelle weist auf möglicherweise hinzukommende Mehrwertsteuer und den maßgeblichen Checkout-Endpreis hin.
 - Keine Änderung von Preisen, Währungen, Daten, Rabattberechnung, Affiliate-Links oder Leistungsbeträgen. Wix-Release separat zu bestätigen.

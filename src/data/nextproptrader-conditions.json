@@ -296,6 +296,41 @@
       "active": false,
       "expiry_reviewed_at": "2026-12-18",
       "expiry_review_note": "Email offer expired 2026-12-16 at 22:00 as announced; no official extension or replacement confirmed in 2026-12-18 review. Do not display as active or apply to prices."
+    },
+    {
+      "id": "npt-christmas-2026-12-18",
+      "code": null,
+      "percent": 65,
+      "scope": "evaluation_accounts_resets_bundles",
+      "families": [
+        "futures_evaluation"
+      ],
+      "verified_model_prices_eur": {
+        "50000": 59.15,
+        "100000": 83.65
+      },
+      "permanent": false,
+      "starts_at": "2026-12-18T11:07:58Z",
+      "expires_at": "2026-12-26T18:00:00Z",
+      "announced_end": "2026-12-26 22:00",
+      "timezone_note": "Anbieter-Mail nennt keine Zeitzone. Der Hinweis wird vorsorglich am 26.12. um 18:00 UTC (22:00 Dubai, 19:00 MEZ) ausgeblendet. Das ist keine bestätigte Ablaufzeit.",
+      "source": "NextPropTrader provider newsletter 2026-12-18 and official partner checkout at https://nextproptrader.com/partner/kling",
+      "affiliate_url": "https://nextproptrader.com/partner/kling",
+      "status": "checkout_verified_for_50k_and_100k",
+      "checkout_verified": true,
+      "verification_date": "2026-12-18",
+      "reset_advertised_eur": 35,
+      "partner_code_seen": "TGF10",
+      "partner_discount_checkout_eur": {
+        "50000": 5.92,
+        "100000": 8.37
+      },
+      "partner_price_displayed_eur": {
+        "50000": 53.23,
+        "100000": 75.28
+      },
+      "no_extension_claimed": true,
+      "date_range_label": "Weihnachtsaktion bis 26.12. laut Anbieter"
     }
   ],
   "sources": [
@@ -313,5 +348,5 @@
     "16 Dec 2026 email promotion expired at announced 22:00 deadline. Historical record only; never show as active or apply 50% to displayed prices without new official confirmation.",
     "18.12.2026: All six regular evaluation prices verified against official landing page; funded fee manually payable every 30 days, covers up to five active accounts; no auto-renewal. No newer official offer found in reviewed mail."
   ],
-  "promotion_update_source": "NextPropTrader partner emails; temporary promotions should only replace baseline after verification"
+  "promotion_update_source": "NextPropTrader newsletter and official partner checkout, 2026-12-18. The distinct Dec 16 offer remains expired."
 }
