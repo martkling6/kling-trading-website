@@ -33,7 +33,7 @@ for (const url of urls) { const pathname = new URL(url).pathname; if (pathname !
 const builtFiles = new Set(urls.map(url => decodeURIComponent(new URL(url).pathname)));
 for (const url of urls) { if (url !== origin+'/' && !url.endsWith('.html')) errors.push('Nicht-kanonische Sitemap-URL: '+url); }
 
-const providerFiles = ['bulenox','4proptrader','thetradingpit','nextproptrader','ftmo','the5ers'];
+const providerFiles = ['bulenox','4proptrader','thetradingpit','nextproptrader','ftmo','the5ers','myfundedfutures'];
 const modelIds = new Set();
 const warnings = [];
 let modelCount = 0;
@@ -56,7 +56,7 @@ for (const provider of providerFiles) {
     if (modelIds.has(model.id)) errors.push('Doppelte Modell-ID: ' + id);
     modelIds.add(model.id);
     if (!Number.isFinite(model.size) || model.size <= 0) errors.push('Ungültige Kontogröße: ' + id);
-    if (!Number.isFinite(model.price) || model.price < 0) errors.push('Ungültiger Einstiegspreis: ' + id);
+    if (!(model.price === null && model.price_status === 'not_verified' && model.price_reference) && (!Number.isFinite(model.price) || model.price < 0)) errors.push('Ungültiger Einstiegspreis: ' + id);
     if (model.activation != null && (!Number.isFinite(model.activation) || model.activation < 0)) errors.push('Ungültige Zusatzgebühr: ' + id);
     if (model.drawdown != null && !['static','end_of_day','intraday_trailing'].includes(model.drawdown)) warnings.push('Unbekanntes Drawdown-Modell: ' + id);
     if (model.payout_cap == null && !model.payout_cap_rule) warnings.push('Auszahlungslimit nicht dokumentiert: ' + id);
@@ -208,6 +208,26 @@ else {
   if (links<4 || disclosure < links) errors.push('4PropTrader: bisherige Affiliate-Links fehlen oder sind nicht gekennzeichnet');
 }
 if(!readFileSync('dist/prop-trading-drawdown-arten.html','utf8').includes('href="/4proptrader.html#erfahrungen-und-regeln"')) errors.push('4PropTrader Kontextlink aus dem EOD-Ratgeber fehlt');
+
+// MFFU publication and conditions safeguards.
+const mffOutput = 'dist/myfundedfutures.html';
+if (!existsSync(mffOutput)) errors.push('MFFU-Profil fehlt im Build');
+else {
+  const page=readFileSync(mffOutput,'utf8');
+  if ((page.match(/<h1\b/gi)||[]).length!==1 || !page.includes('content="index,follow,max-image-preview:large"')) errors.push('MFFU H1 oder Indexierungsfreigabe fehlt');
+  const links=[...page.matchAll(/<a\b[^>]*href="https:\/\/myfundedfutures\.com\/challenge\?ref=15601"[^>]*>/g)];
+  if (links.length<4 || links.some(l=>!l[0].includes('rel="sponsored nofollow noopener noreferrer"'))) errors.push('MFFU Partnerlink fehlt oder ist nicht als Werbung gekennzeichnet');
+}
+for (const path of ['dist/index.html','dist/anbieter.html','dist/anbietervergleich2027.html']) {
+  if (!readFileSync(path,'utf8').includes('href="/myfundedfutures.html"')) errors.push('MFFU interner Link fehlt: '+path);
+}
+if (!sitemap.includes('<loc>https://www.kling-trading.de/myfundedfutures.html</loc>')) errors.push('MFFU Sitemap-Eintrag fehlt');
+const mffJson=readFileSync('public/data/myfundedfutures-conditions.json','utf8');
+if (mffJson!==readFileSync('src/data/myfundedfutures-conditions.json','utf8')) errors.push('MFFU interne/öffentliche Daten weichen ab');
+const mffData=JSON.parse(mffJson);
+if (mffData.models.length!==16 || new Set(mffData.models.map(m=>m.family)).size!==5 || mffData.models.filter(m=>m.price===null).length!==8) errors.push('MFFU Modellbestand/Preisstatus unvollständig');
+if (mffData.affiliate_url!=='https://myfundedfutures.com/challenge?ref=15601'||mffData.partner_code!=='KLING'||mffData.offers.length!==0) errors.push('MFFU Partnerdaten oder nicht verifizierte Rabatte fehlerhaft');
+if (!readFileSync('dist/anbietervergleich2027.html','utf8').includes('/data/myfundedfutures-conditions.json')) errors.push('MFFU Vergleichsdaten nicht eingebunden');
 
 if (errors.length) {
   console.error('SEO-/Build-Prüfung fehlgeschlagen (' + errors.length + '):\n' + errors.map(e => ' - ' + e).join('\n'));

@@ -2,6 +2,11 @@
 
 Dieses Protokoll dokumentiert bestätigte Projektverwaltung und künftig umgesetzte Änderungen. Frühere Änderungen werden **nicht rückwirkend als einzeln verifiziert** ausgegeben; Git-Historie bleibt die technische Quelle.
 
+## 2026-12-18 – MFFU-Freigabe und Integration in die Webseite
+- Freigegebenes MFFU-Profil als indexierbare Route integriert; kanonische URL, Sitemap, interner Anbieter-/Startseiten-/Vergleichslink und vier gekennzeichnete Affiliate-Links.
+- 16 Basismodelle in fünf Familien in die bestehende Datenbank aufgenommen, insgesamt 93 Kontomodelle bei sieben Anbietern. 8 belegte Angebotsmomentaufnahmen, 8 nicht verifizierte Preise (keine 0-$-Anzeige); KLING ohne eingerechneten Rabatt. Builder-150k-Limit widersprüchlich; kein unbelegter Cap. Evaluation und Sim-Funded Drawdown getrennt.
+- Gezielter MFFU-Audit ergänzt, Veröffentlichung über bestehenden Wix-Codespaces-Weg; kein neuer Wix-Release nachgewiesen. Isolierte Blogentwürfe bleiben unverändert.
+
 ## 2026-12-18 – Konditionsabgleich NXT und FTMO; MyFundedFutures-Vorschau
 - NextPropTrader: alle sechs regulären EUR-Preise und die Funded-/Payout-FAQ erneut abgeglichen; öffentliche und interne JSON-Dateien synchronisiert. Die 50-%-Aktion vom 16.12. ist abgelaufen, der Partnercode TGF10 bleibt als gemeldeter, nicht checkout-verifizierter Code erhalten. 95 € je 30 Tage manuell für bis zu fünf aktive Funded-Konten; Auszahlungsarten/-gebühren und Bearbeitung präzisiert.
 - FTMO: 15 CFD-Modelle und öffentlich angezeigte 100k-Aktionspreise geprüft; Swing-Sonderfall ab 17.12. in Daten und Vergleich dokumentiert. Das separate offizielle Futures-Angebot (Growth/Pro, 6 Modelle, USD-Monatsabo, 90 % Payout Ratio) in Profil und Vergleich ergänzt; Monatsgebühr als solche gekennzeichnet, keine Annahme zum Futures-Partnertracking. Offizielle Preis-/Regelquellen verlinkt; kein Kauf/Checkout bestätigt.

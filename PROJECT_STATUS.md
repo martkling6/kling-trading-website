@@ -6,7 +6,7 @@ Deutschsprachiges Prop-Trading-Informations- und Affiliateportal https://www.kli
 
 ## Bereits umgesetzt / nicht erneut als neue Idee vorschlagen
 - Design und Grundstruktur in den vergangenen Projektarbeiten umfassend überarbeitet.
-- Anbieter- und Kontomodellvergleich **bereits vorhanden**: Filter und Vergleich; laut Repository-Audit 6 Anbieter und 63 Kontomodelle. **Keinen zweiten Prop-Firm-Finder vorschlagen.**
+- Anbieter- und Kontomodellvergleich **bereits vorhanden**: Filter und Vergleich; 7 Anbieter und 93 Kontomodelle nach Integration von MFFU (Build noch zu bestätigen). **Keinen zweiten Prop-Firm-Finder vorschlagen.**
 - Anbieterprofile und strukturierte Konditionsdaten, u. a. Bulenox-Auszahlungsregeln.
 - Wissens-/SEO-Inhalte zu Drawdown-Arten, Auszahlung und Konsistenzregeln sowie weitere bestehende Seiten.
 - Sitemap, Canonical-/OG-Prüfungen, interne Verlinkungen und Search-Console-Indexierung bereits wiederholt bearbeitet. **Keine pauschalen Komplettprüfungen ohne konkreten Anlass.**
@@ -59,5 +59,5 @@ Vor jeder Empfehlung `PROJECT_STATUS.md`, `AGENTS.md`, offene GitHub Issues und 
 
 ## Konditionen und Anbieterentwurf (18.12.2026)
 - NextPropTrader und FTMO anhand offizieller Quellen neu abgeglichen; die NXT-Aktion vom 16.12. ist ausgelaufen. FTMO Growth/Pro Futures-Modelle werden separat mit USD-Monatsgebühren dargestellt; bestehende CFD-Modelle bleiben erhalten. Futures-Partnertracking offen.
-- MFFU-Anbieterprofil als isolierter Entwurf in `content/provider-drafts/myfundedfutures.html`; keine Live-Route oder Sitemap-Integration bis zur Freigabe. Die Rabattwirkung von KLING sowie widersprüchliche Tarif-/FAQ-Angaben vor Veröffentlichung prüfen.
+- MFFU-Anbieterprofil am 18.12. vom Nutzer freigegeben, in `src/legacy/myfundedfutures.html` übernommen; Sitemap (29 URLs), Startseite, Übersicht und Vergleich verlinkt; 16 Basismodelle (8 beobachtete Angebots-/8 nicht verifizierte Preise). KLING ohne bestätigte Rabattwirkung, Builder-150k-Widerspruch ausdrücklich gekennzeichnet. Noch kein Live-Nachweis.
 - Wix-Release ungeändert manuell und noch nicht erfolgt.
