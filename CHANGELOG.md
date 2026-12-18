@@ -2,6 +2,12 @@
 
 Dieses Protokoll dokumentiert bestätigte Projektverwaltung und künftig umgesetzte Änderungen. Frühere Änderungen werden **nicht rückwirkend als einzeln verifiziert** ausgegeben; Git-Historie bleibt die technische Quelle.
 
+## 2026-12-18 – Konditionsabgleich NXT und FTMO; MyFundedFutures-Vorschau
+- NextPropTrader: alle sechs regulären EUR-Preise und die Funded-/Payout-FAQ erneut abgeglichen; öffentliche und interne JSON-Dateien synchronisiert. Die 50-%-Aktion vom 16.12. ist abgelaufen, der Partnercode TGF10 bleibt als gemeldeter, nicht checkout-verifizierter Code erhalten. 95 € je 30 Tage manuell für bis zu fünf aktive Funded-Konten; Auszahlungsarten/-gebühren und Bearbeitung präzisiert.
+- FTMO: 15 CFD-Modelle und öffentlich angezeigte 100k-Aktionspreise geprüft; Swing-Sonderfall ab 17.12. in Daten und Vergleich dokumentiert. Das separate offizielle Futures-Angebot (Growth/Pro, 6 Modelle, USD-Monatsabo, 90 % Payout Ratio) in Profil und Vergleich ergänzt; Monatsgebühr als solche gekennzeichnet, keine Annahme zum Futures-Partnertracking. Offizielle Preis-/Regelquellen verlinkt; kein Kauf/Checkout bestätigt.
+- MyFundedFutures: isolierter, noindex-HTML-Entwurf unter `content/provider-drafts/myfundedfutures.html`, fünf Modellfamilien, aktuelle Quellen, Affiliate-Link ref=15601, Code KLING ohne unbelegten Rabatt. Für MFFU keine Sitemap-, Navigation- oder Vergleichsintegration vor Freigabe.
+- Lokale HTML-/JS-Syntax- und JSON-Konsistenzprüfung; keine Wix-Live-Veröffentlichung.
+
 ## 2026-12-17 – Futures-Prop-Firm-Entwurf für priorisierte Veröffentlichung redaktionell aufgewertet
 - Den bereits fertigen, isolierten Artikel `content/blog-drafts/futures-prop-firm.html` als nächstes geplantes SEO-Thema vor Instant Funding priorisiert und für die später freizugebende Veröffentlichung zwischen 23. und 30.12.2026 nachbearbeitet.
 - Natürliche Ich-/Du-Ansprache, detaillierter, quellenbasierter Praxisvergleich **NextPropTrader Equity-/Intraday-Trailing und Funded-Consistency 30/20 %** vs. **4PropTrader EOD-Trailing und Performance-Consistency 40 % mit mindestens vier profitablen Tagen** samt direkter interner Verlinkung zu den bestehenden Anbieteranalysen.

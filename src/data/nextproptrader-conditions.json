@@ -1,6 +1,6 @@
 {
   "provider": "nextproptrader",
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-18",
   "currency": "EUR",
   "affiliate_url": "https://nextproptrader.com/partner/kling",
   "models": [
@@ -29,7 +29,23 @@
       "payout_conditions": "Nur Funded Accounts; KYC, Threshold, Lucky Punch und Daily Lucky Punch; mindestens 5 profitable Handelstage durch Daily Lucky Punch, aber keine feste Mindestzahl Funded Trading Days.",
       "payout_min_qualifying_days": 5,
       "payout_frequency_rule": "Keine feste Frequenz; nächster Antrag nach vollständig ausgezahltem vorherigem Payout",
-      "payout_source": "https://nextproptrader.com/de/faq?category=npt-kb-payouts"
+      "payout_source": "https://nextproptrader.com/de/faq?category=npt-kb-payouts",
+      "funded_fee_billing_period_days": 30,
+      "funded_fee_auto_renewal": false,
+      "max_active_funded_accounts": 5,
+      "payout_methods": [
+        "PayPal",
+        "Bank transfer",
+        "ACH"
+      ],
+      "payout_fee_eur_by_method": {
+        "PayPal": 0,
+        "Bank transfer": 25,
+        "ACH": 25
+      },
+      "payout_processing_rule": "Regulär Montag bis Mittwoch, spätestens in der folgenden Woche; keine Krypto-Auszahlungen freigegeben.",
+      "payout_threshold_usd": 10500,
+      "verification_date": "2026-12-18"
     },
     {
       "id": "npt-futures-25000",
@@ -56,7 +72,23 @@
       "payout_conditions": "Nur Funded Accounts; KYC, Threshold, Lucky Punch und Daily Lucky Punch; mindestens 5 profitable Handelstage durch Daily Lucky Punch, aber keine feste Mindestzahl Funded Trading Days.",
       "payout_min_qualifying_days": 5,
       "payout_frequency_rule": "Keine feste Frequenz; nächster Antrag nach vollständig ausgezahltem vorherigem Payout",
-      "payout_source": "https://nextproptrader.com/de/faq?category=npt-kb-payouts"
+      "payout_source": "https://nextproptrader.com/de/faq?category=npt-kb-payouts",
+      "funded_fee_billing_period_days": 30,
+      "funded_fee_auto_renewal": false,
+      "max_active_funded_accounts": 5,
+      "payout_methods": [
+        "PayPal",
+        "Bank transfer",
+        "ACH"
+      ],
+      "payout_fee_eur_by_method": {
+        "PayPal": 0,
+        "Bank transfer": 25,
+        "ACH": 25
+      },
+      "payout_processing_rule": "Regulär Montag bis Mittwoch, spätestens in der folgenden Woche; keine Krypto-Auszahlungen freigegeben.",
+      "payout_threshold_usd": 26250,
+      "verification_date": "2026-12-18"
     },
     {
       "id": "npt-futures-50000",
@@ -83,7 +115,23 @@
       "payout_conditions": "Nur Funded Accounts; KYC, Threshold, Lucky Punch und Daily Lucky Punch; mindestens 5 profitable Handelstage durch Daily Lucky Punch, aber keine feste Mindestzahl Funded Trading Days.",
       "payout_min_qualifying_days": 5,
       "payout_frequency_rule": "Keine feste Frequenz; nächster Antrag nach vollständig ausgezahltem vorherigem Payout",
-      "payout_source": "https://nextproptrader.com/de/faq?category=npt-kb-payouts"
+      "payout_source": "https://nextproptrader.com/de/faq?category=npt-kb-payouts",
+      "funded_fee_billing_period_days": 30,
+      "funded_fee_auto_renewal": false,
+      "max_active_funded_accounts": 5,
+      "payout_methods": [
+        "PayPal",
+        "Bank transfer",
+        "ACH"
+      ],
+      "payout_fee_eur_by_method": {
+        "PayPal": 0,
+        "Bank transfer": 25,
+        "ACH": 25
+      },
+      "payout_processing_rule": "Regulär Montag bis Mittwoch, spätestens in der folgenden Woche; keine Krypto-Auszahlungen freigegeben.",
+      "payout_threshold_usd": 52500,
+      "verification_date": "2026-12-18"
     },
     {
       "id": "npt-futures-100000",
@@ -110,7 +158,23 @@
       "payout_conditions": "Nur Funded Accounts; KYC, Threshold, Lucky Punch und Daily Lucky Punch; mindestens 5 profitable Handelstage durch Daily Lucky Punch, aber keine feste Mindestzahl Funded Trading Days.",
       "payout_min_qualifying_days": 5,
       "payout_frequency_rule": "Keine feste Frequenz; nächster Antrag nach vollständig ausgezahltem vorherigem Payout",
-      "payout_source": "https://nextproptrader.com/de/faq?category=npt-kb-payouts"
+      "payout_source": "https://nextproptrader.com/de/faq?category=npt-kb-payouts",
+      "funded_fee_billing_period_days": 30,
+      "funded_fee_auto_renewal": false,
+      "max_active_funded_accounts": 5,
+      "payout_methods": [
+        "PayPal",
+        "Bank transfer",
+        "ACH"
+      ],
+      "payout_fee_eur_by_method": {
+        "PayPal": 0,
+        "Bank transfer": 25,
+        "ACH": 25
+      },
+      "payout_processing_rule": "Regulär Montag bis Mittwoch, spätestens in der folgenden Woche; keine Krypto-Auszahlungen freigegeben.",
+      "payout_threshold_usd": 103500,
+      "verification_date": "2026-12-18"
     },
     {
       "id": "npt-futures-150000",
@@ -137,7 +201,23 @@
       "payout_conditions": "Nur Funded Accounts; KYC, Threshold, Lucky Punch und Daily Lucky Punch; mindestens 5 profitable Handelstage durch Daily Lucky Punch, aber keine feste Mindestzahl Funded Trading Days.",
       "payout_min_qualifying_days": 5,
       "payout_frequency_rule": "Keine feste Frequenz; nächster Antrag nach vollständig ausgezahltem vorherigem Payout",
-      "payout_source": "https://nextproptrader.com/de/faq?category=npt-kb-payouts"
+      "payout_source": "https://nextproptrader.com/de/faq?category=npt-kb-payouts",
+      "funded_fee_billing_period_days": 30,
+      "funded_fee_auto_renewal": false,
+      "max_active_funded_accounts": 5,
+      "payout_methods": [
+        "PayPal",
+        "Bank transfer",
+        "ACH"
+      ],
+      "payout_fee_eur_by_method": {
+        "PayPal": 0,
+        "Bank transfer": 25,
+        "ACH": 25
+      },
+      "payout_processing_rule": "Regulär Montag bis Mittwoch, spätestens in der folgenden Woche; keine Krypto-Auszahlungen freigegeben.",
+      "payout_threshold_usd": 155000,
+      "verification_date": "2026-12-18"
     },
     {
       "id": "npt-futures-250000",
@@ -164,7 +244,23 @@
       "payout_conditions": "Nur Funded Accounts; KYC, Threshold, Lucky Punch und Daily Lucky Punch; mindestens 5 profitable Handelstage durch Daily Lucky Punch, aber keine feste Mindestzahl Funded Trading Days.",
       "payout_min_qualifying_days": 5,
       "payout_frequency_rule": "Keine feste Frequenz; nächster Antrag nach vollständig ausgezahltem vorherigem Payout",
-      "payout_source": "https://nextproptrader.com/de/faq?category=npt-kb-payouts"
+      "payout_source": "https://nextproptrader.com/de/faq?category=npt-kb-payouts",
+      "funded_fee_billing_period_days": 30,
+      "funded_fee_auto_renewal": false,
+      "max_active_funded_accounts": 5,
+      "payout_methods": [
+        "PayPal",
+        "Bank transfer",
+        "ACH"
+      ],
+      "payout_fee_eur_by_method": {
+        "PayPal": 0,
+        "Bank transfer": 25,
+        "ACH": 25
+      },
+      "payout_processing_rule": "Regulär Montag bis Mittwoch, spätestens in der folgenden Woche; keine Krypto-Auszahlungen freigegeben.",
+      "payout_threshold_usd": 256000,
+      "verification_date": "2026-12-18"
     }
   ],
   "offers": [
@@ -192,24 +288,30 @@
       "expires_at": "2026-12-16T22:00:00+01:00",
       "source": "NextPropTrader official promotional emails 2026-12-16: Today only. 50% OFF everything; Cash open in 30 minutes. 50% OFF.",
       "affiliate_url": "https://nextproptrader.com/partner/kling",
-      "status": "email_confirmed_time_limited",
+      "status": "expired_unless_officially_reconfirmed",
       "checkout_verified": false,
       "timezone_note": "Email states 22:00 but does not specify timezone; Europe/Berlin used conservatively, verify with provider.",
       "example": "50k account advertised for EUR 85",
-      "no_extension_claimed": true
+      "no_extension_claimed": true,
+      "active": false,
+      "expiry_reviewed_at": "2026-12-18",
+      "expiry_review_note": "Email offer expired 2026-12-16 at 22:00 as announced; no official extension or replacement confirmed in 2026-12-18 review. Do not display as active or apply to prices."
     }
   ],
   "sources": [
     "https://nextproptrader.com/de",
     "https://nextproptrader.com/de/faq?category=npt-kb-evaluation",
-    "https://nextproptrader.com/de/faq?category=npt-kb-payouts"
+    "https://nextproptrader.com/de/faq?category=npt-kb-payouts",
+    "https://nextproptrader.com/en/faq?category=npt-kb-funded",
+    "https://nextproptrader.com/en/faq?category=npt-kb-payouts"
   ],
   "notes": [
     "95 EUR funded fee is monthly, not a one-time activation fee; one monthly fee covers up to five active funded accounts per trader.",
     "Permanent partner code TGF10: 10% as reported by partner; use own partner landing page.",
     "Temporary campaigns are announced by email and should be updated separately after verification.",
     "Official payout FAQ: no fixed payout max or cadence, minimum $50, funded KYC/threshold/Lucky Punch/Daily Lucky Punch and effectively 5 profitable days.",
-    "16 Dec 2026 email promotion: 50% on all accounts, resets and bundles; ends at 22:00 per email (timezone not specified). Automatically expires in comparison; do not overwrite baseline prices."
+    "16 Dec 2026 email promotion expired at announced 22:00 deadline. Historical record only; never show as active or apply 50% to displayed prices without new official confirmation.",
+    "18.12.2026: All six regular evaluation prices verified against official landing page; funded fee manually payable every 30 days, covers up to five active accounts; no auto-renewal. No newer official offer found in reviewed mail."
   ],
   "promotion_update_source": "NextPropTrader partner emails; temporary promotions should only replace baseline after verification"
 }

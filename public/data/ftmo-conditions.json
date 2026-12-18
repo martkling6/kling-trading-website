@@ -1,6 +1,6 @@
 {
   "provider": "ftmo",
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-18",
   "currency": "EUR",
   "affiliate_url": "https://trader.ftmo.com/?affiliates=dpxgjiPdgaPYGARbbNrA",
   "models": [
@@ -51,7 +51,15 @@
       "payout_source": "https://ftmo.com/de/faq/wie-kann-ich-meine-belohnung-erhalten/",
       "payout_fee_usd": 0,
       "profit_split_upgrade_percent": 90,
-      "profit_split_upgrade_condition": "Scaling Plan oder Premium Programme"
+      "profit_split_upgrade_condition": "Scaling Plan oder Premium Programme",
+      "verification_date": "2026-12-18",
+      "swing_exception": {
+        "effective_from": "2026-12-17",
+        "scope": "Swing-Konto in ausgewählten Ländern, gemäß Checkout",
+        "profit_target_phase2_percent": 6,
+        "max_daily_loss_percent": 3,
+        "source": "https://ftmo.com/en/trading-objectives/"
+      }
     },
     {
       "id": "ftmo-1step-10000",
@@ -103,7 +111,8 @@
       "payout_source": "https://ftmo.com/de/faq/wie-kann-ich-meine-belohnung-erhalten/",
       "payout_fee_usd": 0,
       "profit_split_upgrade_percent": null,
-      "profit_split_upgrade_condition": null
+      "profit_split_upgrade_condition": null,
+      "verification_date": "2026-12-18"
     },
     {
       "id": "ftmo-2step-25000",
@@ -152,7 +161,15 @@
       "payout_source": "https://ftmo.com/de/faq/wie-kann-ich-meine-belohnung-erhalten/",
       "payout_fee_usd": 0,
       "profit_split_upgrade_percent": 90,
-      "profit_split_upgrade_condition": "Scaling Plan oder Premium Programme"
+      "profit_split_upgrade_condition": "Scaling Plan oder Premium Programme",
+      "verification_date": "2026-12-18",
+      "swing_exception": {
+        "effective_from": "2026-12-17",
+        "scope": "Swing-Konto in ausgewählten Ländern, gemäß Checkout",
+        "profit_target_phase2_percent": 6,
+        "max_daily_loss_percent": 3,
+        "source": "https://ftmo.com/en/trading-objectives/"
+      }
     },
     {
       "id": "ftmo-1step-25000",
@@ -204,7 +221,8 @@
       "payout_source": "https://ftmo.com/de/faq/wie-kann-ich-meine-belohnung-erhalten/",
       "payout_fee_usd": 0,
       "profit_split_upgrade_percent": null,
-      "profit_split_upgrade_condition": null
+      "profit_split_upgrade_condition": null,
+      "verification_date": "2026-12-18"
     },
     {
       "id": "ftmo-2step-50000",
@@ -253,7 +271,15 @@
       "payout_source": "https://ftmo.com/de/faq/wie-kann-ich-meine-belohnung-erhalten/",
       "payout_fee_usd": 0,
       "profit_split_upgrade_percent": 90,
-      "profit_split_upgrade_condition": "Scaling Plan oder Premium Programme"
+      "profit_split_upgrade_condition": "Scaling Plan oder Premium Programme",
+      "verification_date": "2026-12-18",
+      "swing_exception": {
+        "effective_from": "2026-12-17",
+        "scope": "Swing-Konto in ausgewählten Ländern, gemäß Checkout",
+        "profit_target_phase2_percent": 6,
+        "max_daily_loss_percent": 3,
+        "source": "https://ftmo.com/en/trading-objectives/"
+      }
     },
     {
       "id": "ftmo-1step-50000",
@@ -305,7 +331,8 @@
       "payout_source": "https://ftmo.com/de/faq/wie-kann-ich-meine-belohnung-erhalten/",
       "payout_fee_usd": 0,
       "profit_split_upgrade_percent": null,
-      "profit_split_upgrade_condition": null
+      "profit_split_upgrade_condition": null,
+      "verification_date": "2026-12-18"
     },
     {
       "id": "ftmo-2step-100000",
@@ -354,7 +381,17 @@
       "payout_source": "https://ftmo.com/de/faq/wie-kann-ich-meine-belohnung-erhalten/",
       "payout_fee_usd": 0,
       "profit_split_upgrade_percent": 90,
-      "profit_split_upgrade_condition": "Scaling Plan oder Premium Programme"
+      "profit_split_upgrade_condition": "Scaling Plan oder Premium Programme",
+      "verification_date": "2026-12-18",
+      "swing_exception": {
+        "effective_from": "2026-12-17",
+        "scope": "Swing-Konto in ausgewählten Ländern, gemäß Checkout",
+        "profit_target_phase2_percent": 6,
+        "max_daily_loss_percent": 3,
+        "source": "https://ftmo.com/en/trading-objectives/"
+      },
+      "regular_price": 540,
+      "promo_price_note": "Öffentlich sichtbarer Angebotspreis; Aktionsseite nennt als Bedingung, dass noch keine aktive 100k-Challenge besteht. Checkout maßgeblich."
     },
     {
       "id": "ftmo-1step-100000",
@@ -406,7 +443,10 @@
       "payout_source": "https://ftmo.com/de/faq/wie-kann-ich-meine-belohnung-erhalten/",
       "payout_fee_usd": 0,
       "profit_split_upgrade_percent": null,
-      "profit_split_upgrade_condition": null
+      "profit_split_upgrade_condition": null,
+      "verification_date": "2026-12-18",
+      "regular_price": 499,
+      "promo_price_note": "Öffentlich sichtbarer Angebotspreis; Checkout maßgeblich."
     },
     {
       "id": "ftmo-2step-200000",
@@ -455,7 +495,15 @@
       "payout_source": "https://ftmo.com/de/faq/wie-kann-ich-meine-belohnung-erhalten/",
       "payout_fee_usd": 0,
       "profit_split_upgrade_percent": 90,
-      "profit_split_upgrade_condition": "Scaling Plan oder Premium Programme"
+      "profit_split_upgrade_condition": "Scaling Plan oder Premium Programme",
+      "verification_date": "2026-12-18",
+      "swing_exception": {
+        "effective_from": "2026-12-17",
+        "scope": "Swing-Konto in ausgewählten Ländern, gemäß Checkout",
+        "profit_target_phase2_percent": 6,
+        "max_daily_loss_percent": 3,
+        "source": "https://ftmo.com/en/trading-objectives/"
+      }
     },
     {
       "id": "ftmo-1step-200000",
@@ -507,7 +555,8 @@
       "payout_source": "https://ftmo.com/de/faq/wie-kann-ich-meine-belohnung-erhalten/",
       "payout_fee_usd": 0,
       "profit_split_upgrade_percent": null,
-      "profit_split_upgrade_condition": null
+      "profit_split_upgrade_condition": null,
+      "verification_date": "2026-12-18"
     },
     {
       "id": "ftmo-instant-5000",
@@ -536,7 +585,7 @@
       "payout_cap_rule": "Keine Instant-spezifische feste Obergrenze in den geprüften Produktquellen bestätigt",
       "payout_conditions": "Erster Reward-Antrag 14 Tage nach dem ersten Trade; 30 % Konsistenzregel, Identitätsprüfung und Vertragsbedingungen beachten. Simuliertes Konto ohne Evaluation.",
       "payout_source": "https://ftmo.com/en/instant-account/",
-      "verification_date": "2026-12-17"
+      "verification_date": "2026-12-18"
     },
     {
       "id": "ftmo-instant-10000",
@@ -565,7 +614,7 @@
       "payout_cap_rule": "Keine Instant-spezifische feste Obergrenze in den geprüften Produktquellen bestätigt",
       "payout_conditions": "Erster Reward-Antrag 14 Tage nach dem ersten Trade; 30 % Konsistenzregel, Identitätsprüfung und Vertragsbedingungen beachten. Simuliertes Konto ohne Evaluation.",
       "payout_source": "https://ftmo.com/en/instant-account/",
-      "verification_date": "2026-12-17"
+      "verification_date": "2026-12-18"
     },
     {
       "id": "ftmo-instant-25000",
@@ -594,7 +643,7 @@
       "payout_cap_rule": "Keine Instant-spezifische feste Obergrenze in den geprüften Produktquellen bestätigt",
       "payout_conditions": "Erster Reward-Antrag 14 Tage nach dem ersten Trade; 30 % Konsistenzregel, Identitätsprüfung und Vertragsbedingungen beachten. Simuliertes Konto ohne Evaluation.",
       "payout_source": "https://ftmo.com/en/instant-account/",
-      "verification_date": "2026-12-17"
+      "verification_date": "2026-12-18"
     },
     {
       "id": "ftmo-instant-50000",
@@ -623,7 +672,7 @@
       "payout_cap_rule": "Keine Instant-spezifische feste Obergrenze in den geprüften Produktquellen bestätigt",
       "payout_conditions": "Erster Reward-Antrag 14 Tage nach dem ersten Trade; 30 % Konsistenzregel, Identitätsprüfung und Vertragsbedingungen beachten. Simuliertes Konto ohne Evaluation.",
       "payout_source": "https://ftmo.com/en/instant-account/",
-      "verification_date": "2026-12-17"
+      "verification_date": "2026-12-18"
     },
     {
       "id": "ftmo-instant-100000",
@@ -652,7 +701,235 @@
       "payout_cap_rule": "Keine Instant-spezifische feste Obergrenze in den geprüften Produktquellen bestätigt",
       "payout_conditions": "Erster Reward-Antrag 14 Tage nach dem ersten Trade; 30 % Konsistenzregel, Identitätsprüfung und Vertragsbedingungen beachten. Simuliertes Konto ohne Evaluation.",
       "payout_source": "https://ftmo.com/en/instant-account/",
-      "verification_date": "2026-12-17"
+      "verification_date": "2026-12-18"
+    },
+    {
+      "id": "ftmo-futures-growth-50000",
+      "provider": "ftmo",
+      "family": "ftmo_futures_growth",
+      "program_label": "FTMO Futures Growth",
+      "option": null,
+      "size": 50000,
+      "price": 119,
+      "currency": "USD",
+      "billing_period": "monthly_evaluation",
+      "activation": 0,
+      "fee_refundable": false,
+      "reset_fee": 109,
+      "drawdown": "end_of_day",
+      "drawdown_usd": 2000,
+      "profit_target": 3000,
+      "max_daily_loss_usd": null,
+      "funded_daily_loss_usd": 1000,
+      "funded_daily_loss_type": "soft_pause",
+      "contract_limit_minis": 5,
+      "min_trading_days": 0,
+      "consistency_percent": 40,
+      "consistency_phase": "evaluation_only",
+      "profit_split_percent": 90,
+      "market": "Futures",
+      "price_status": "official_list_price",
+      "price_reference": "https://ftmo.com/en/futures/comparison-table/",
+      "payout_cap": 2500,
+      "payout_cap_rule": "Bis $2,500 je Antrag (Sim-Funded, vor 90/10-Split)",
+      "payout_min_usd": 20,
+      "payout_min_qualifying_days": 4,
+      "payout_qualifying_profit_usd": 150,
+      "payout_conditions": "4 qualifizierende Tage je Zyklus, je mindestens $150; maximal 50% des verfügbaren Gewinns anforderbar, 50% des Antrags als neuer Gewinn erforderlich; keine Funded-Konsistenzregel.",
+      "payout_frequency_rule": "Nach 4 qualifizierenden Tagen je Zyklus",
+      "payout_source": "https://ftmo.com/en/futures/comparison-table/",
+      "direct_url": "https://ftmo.com/en/futures/",
+      "verification_date": "2026-12-18"
+    },
+    {
+      "id": "ftmo-futures-growth-100000",
+      "provider": "ftmo",
+      "family": "ftmo_futures_growth",
+      "program_label": "FTMO Futures Growth",
+      "option": null,
+      "size": 100000,
+      "price": 169,
+      "currency": "USD",
+      "billing_period": "monthly_evaluation",
+      "activation": 0,
+      "fee_refundable": false,
+      "reset_fee": 159,
+      "drawdown": "end_of_day",
+      "drawdown_usd": 3000,
+      "profit_target": 6000,
+      "max_daily_loss_usd": null,
+      "funded_daily_loss_usd": 2000,
+      "funded_daily_loss_type": "soft_pause",
+      "contract_limit_minis": 10,
+      "min_trading_days": 0,
+      "consistency_percent": 40,
+      "consistency_phase": "evaluation_only",
+      "profit_split_percent": 90,
+      "market": "Futures",
+      "price_status": "official_list_price",
+      "price_reference": "https://ftmo.com/en/futures/comparison-table/",
+      "payout_cap": 3000,
+      "payout_cap_rule": "Bis $3,000 je Antrag (Sim-Funded, vor 90/10-Split)",
+      "payout_min_usd": 20,
+      "payout_min_qualifying_days": 4,
+      "payout_qualifying_profit_usd": 300,
+      "payout_conditions": "4 qualifizierende Tage je Zyklus, je mindestens $300; maximal 50% des verfügbaren Gewinns anforderbar, 50% des Antrags als neuer Gewinn erforderlich; keine Funded-Konsistenzregel.",
+      "payout_frequency_rule": "Nach 4 qualifizierenden Tagen je Zyklus",
+      "payout_source": "https://ftmo.com/en/futures/comparison-table/",
+      "direct_url": "https://ftmo.com/en/futures/",
+      "verification_date": "2026-12-18"
+    },
+    {
+      "id": "ftmo-futures-growth-150000",
+      "provider": "ftmo",
+      "family": "ftmo_futures_growth",
+      "program_label": "FTMO Futures Growth",
+      "option": null,
+      "size": 150000,
+      "price": 229,
+      "currency": "USD",
+      "billing_period": "monthly_evaluation",
+      "activation": 0,
+      "fee_refundable": false,
+      "reset_fee": 219,
+      "drawdown": "end_of_day",
+      "drawdown_usd": 4500,
+      "profit_target": 9000,
+      "max_daily_loss_usd": null,
+      "funded_daily_loss_usd": 3000,
+      "funded_daily_loss_type": "soft_pause",
+      "contract_limit_minis": 15,
+      "min_trading_days": 0,
+      "consistency_percent": 40,
+      "consistency_phase": "evaluation_only",
+      "profit_split_percent": 90,
+      "market": "Futures",
+      "price_status": "official_list_price",
+      "price_reference": "https://ftmo.com/en/futures/comparison-table/",
+      "payout_cap": 4000,
+      "payout_cap_rule": "Bis $4,000 je Antrag (Sim-Funded, vor 90/10-Split)",
+      "payout_min_usd": 20,
+      "payout_min_qualifying_days": 4,
+      "payout_qualifying_profit_usd": 450,
+      "payout_conditions": "4 qualifizierende Tage je Zyklus, je mindestens $450; maximal 50% des verfügbaren Gewinns anforderbar, 50% des Antrags als neuer Gewinn erforderlich; keine Funded-Konsistenzregel.",
+      "payout_frequency_rule": "Nach 4 qualifizierenden Tagen je Zyklus",
+      "payout_source": "https://ftmo.com/en/futures/comparison-table/",
+      "direct_url": "https://ftmo.com/en/futures/",
+      "verification_date": "2026-12-18"
+    },
+    {
+      "id": "ftmo-futures-pro-50000",
+      "provider": "ftmo",
+      "family": "ftmo_futures_pro",
+      "program_label": "FTMO Futures Pro",
+      "option": null,
+      "size": 50000,
+      "price": 139,
+      "currency": "USD",
+      "billing_period": "monthly_evaluation",
+      "activation": 0,
+      "fee_refundable": false,
+      "reset_fee": 129,
+      "drawdown": "end_of_day",
+      "drawdown_usd": 3000,
+      "profit_target": 3000,
+      "max_daily_loss_usd": 1000,
+      "funded_daily_loss_usd": 1000,
+      "funded_daily_loss_type": "hard_breach",
+      "contract_limit_minis": 5,
+      "min_trading_days": 0,
+      "consistency_percent": 50,
+      "consistency_phase": "evaluation_only",
+      "profit_split_percent": 90,
+      "market": "Futures",
+      "price_status": "official_list_price",
+      "price_reference": "https://ftmo.com/en/futures/comparison-table/",
+      "payout_cap": 5000,
+      "payout_cap_rule": "Bis $5,000 je Antrag (Sim-Funded, vor 90/10-Split)",
+      "payout_min_usd": 20,
+      "payout_min_qualifying_days": 5,
+      "payout_qualifying_profit_usd": 200,
+      "payout_conditions": "5 qualifizierende Tage je Zyklus, je mindestens $200; maximal 100% des verfügbaren Gewinns anforderbar, 50% des Antrags als neuer Gewinn erforderlich; keine Funded-Konsistenzregel.",
+      "payout_frequency_rule": "Nach 5 qualifizierenden Tagen je Zyklus",
+      "payout_source": "https://ftmo.com/en/futures/comparison-table/",
+      "direct_url": "https://ftmo.com/en/futures/",
+      "verification_date": "2026-12-18"
+    },
+    {
+      "id": "ftmo-futures-pro-100000",
+      "provider": "ftmo",
+      "family": "ftmo_futures_pro",
+      "program_label": "FTMO Futures Pro",
+      "option": null,
+      "size": 100000,
+      "price": 199,
+      "currency": "USD",
+      "billing_period": "monthly_evaluation",
+      "activation": 0,
+      "fee_refundable": false,
+      "reset_fee": 189,
+      "drawdown": "end_of_day",
+      "drawdown_usd": 4500,
+      "profit_target": 6000,
+      "max_daily_loss_usd": 1500,
+      "funded_daily_loss_usd": 1500,
+      "funded_daily_loss_type": "hard_breach",
+      "contract_limit_minis": 10,
+      "min_trading_days": 0,
+      "consistency_percent": 50,
+      "consistency_phase": "evaluation_only",
+      "profit_split_percent": 90,
+      "market": "Futures",
+      "price_status": "official_list_price",
+      "price_reference": "https://ftmo.com/en/futures/comparison-table/",
+      "payout_cap": 6000,
+      "payout_cap_rule": "Bis $6,000 je Antrag (Sim-Funded, vor 90/10-Split)",
+      "payout_min_usd": 20,
+      "payout_min_qualifying_days": 5,
+      "payout_qualifying_profit_usd": 300,
+      "payout_conditions": "5 qualifizierende Tage je Zyklus, je mindestens $300; maximal 100% des verfügbaren Gewinns anforderbar, 50% des Antrags als neuer Gewinn erforderlich; keine Funded-Konsistenzregel.",
+      "payout_frequency_rule": "Nach 5 qualifizierenden Tagen je Zyklus",
+      "payout_source": "https://ftmo.com/en/futures/comparison-table/",
+      "direct_url": "https://ftmo.com/en/futures/",
+      "verification_date": "2026-12-18"
+    },
+    {
+      "id": "ftmo-futures-pro-150000",
+      "provider": "ftmo",
+      "family": "ftmo_futures_pro",
+      "program_label": "FTMO Futures Pro",
+      "option": null,
+      "size": 150000,
+      "price": 269,
+      "currency": "USD",
+      "billing_period": "monthly_evaluation",
+      "activation": 0,
+      "fee_refundable": false,
+      "reset_fee": 259,
+      "drawdown": "end_of_day",
+      "drawdown_usd": 6000,
+      "profit_target": 9000,
+      "max_daily_loss_usd": 2000,
+      "funded_daily_loss_usd": 2000,
+      "funded_daily_loss_type": "hard_breach",
+      "contract_limit_minis": 15,
+      "min_trading_days": 0,
+      "consistency_percent": 50,
+      "consistency_phase": "evaluation_only",
+      "profit_split_percent": 90,
+      "market": "Futures",
+      "price_status": "official_list_price",
+      "price_reference": "https://ftmo.com/en/futures/comparison-table/",
+      "payout_cap": 8000,
+      "payout_cap_rule": "Bis $8,000 je Antrag (Sim-Funded, vor 90/10-Split)",
+      "payout_min_usd": 20,
+      "payout_min_qualifying_days": 5,
+      "payout_qualifying_profit_usd": 500,
+      "payout_conditions": "5 qualifizierende Tage je Zyklus, je mindestens $500; maximal 100% des verfügbaren Gewinns anforderbar, 50% des Antrags als neuer Gewinn erforderlich; keine Funded-Konsistenzregel.",
+      "payout_frequency_rule": "Nach 5 qualifizierenden Tagen je Zyklus",
+      "payout_source": "https://ftmo.com/en/futures/comparison-table/",
+      "direct_url": "https://ftmo.com/en/futures/",
+      "verification_date": "2026-12-18"
     }
   ],
   "offers": [],
@@ -661,7 +938,11 @@
     "https://ftmo.com/de/1-step-challenge/",
     "https://ftmo.com/de/faq/welche-gebuehren-erheben-sie-und-fallen-sie-wiederkehrend-an/",
     "https://ftmo.com/en/instant-account/",
-    "https://ftmo.com/de/comparison-table/"
+    "https://ftmo.com/de/comparison-table/",
+    "https://ftmo.com/en/futures/comparison-table/",
+    "https://ftmo.com/en/futures/trading-objectives-and-rules/",
+    "https://ftmo.com/en/futures/faq/who-can-join-ftmo-futures/",
+    "https://promo.ftmo.com/l26b-start-today-achieve-more-tomorrow/"
   ],
   "notes": [
     "Prices are official currently displayed amounts; 100k has website sale prices, not an affiliate-specific coupon.",
@@ -670,6 +951,8 @@
     "1-Step drawdown corrected to end-of-day trailing and consistency rule clarified using official FTMO trading objectives and October 2026 update: https://ftmo.com/en/trading-objectives/ ; https://ftmo.com/blog/introducing-the-1-step-ftmo-challenge/",
     "FTMO Reward FAQ checked 2026-12-15: earliest claim day 14 after first trade on FTMO Account; minimum closed profit $20 bank/Visa/Mastercard, $50 crypto; payment method limits not account payout caps; no general fixed payout cap specified.",
     "1-Step 90% reward; 2-Step standard 80%, up to 90% after Scaling Plan/Premium Programme qualification.",
-    "2026-12-17: Instant models added at official EUR list prices; checkout not verified. No evaluation, 10% intraday trailing, 3% daily loss, 30% consistency, 90% reward, non-refundable fee."
+    "2026-12-17: Instant models added at official EUR list prices; checkout not verified. No evaluation, 10% intraday trailing, 3% daily loss, 30% consistency, 90% reward, non-refundable fee.",
+    "18.12.2026: CFD-Preise unverändert auf offiziellen Seiten. 100k 2-Step Aktionspreis 439 EUR (540 EUR regulär), 1-Step 399 EUR (499 EUR regulär), Checkout nicht geprüft. Swing-Sonderregeln nur ausgewählte Länder ab 17.12.2026.",
+    "FTMO Futures: Growth und Pro sind separate USD-Evaluation-Abonnements; 6 Modelle, keine Aktivierungsgebühr, Abo endet nach bestandener Evaluation. Partnertracking des separaten Futures-Produkts nicht überprüft; offizieller Direktlink."
   ]
 }

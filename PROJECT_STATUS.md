@@ -55,3 +55,9 @@ Deutschsprachiges Prop-Trading-Informations- und Affiliateportal https://www.kli
 
 ## Verbindliche Fortsetzung
 Vor jeder Empfehlung `PROJECT_STATUS.md`, `AGENTS.md`, offene GitHub Issues und betroffene Quelldateien lesen. Keine abgeschlossenen Funktionen erneut als neu vorschlagen. Nach jeder Arbeit Status/Issue/Changelog aktualisieren. Nicht stillschweigend 'live' behaupten.
+
+
+## Konditionen und Anbieterentwurf (18.12.2026)
+- NextPropTrader und FTMO anhand offizieller Quellen neu abgeglichen; die NXT-Aktion vom 16.12. ist ausgelaufen. FTMO Growth/Pro Futures-Modelle werden separat mit USD-Monatsgebühren dargestellt; bestehende CFD-Modelle bleiben erhalten. Futures-Partnertracking offen.
+- MFFU-Anbieterprofil als isolierter Entwurf in `content/provider-drafts/myfundedfutures.html`; keine Live-Route oder Sitemap-Integration bis zur Freigabe. Die Rabattwirkung von KLING sowie widersprüchliche Tarif-/FAQ-Angaben vor Veröffentlichung prüfen.
+- Wix-Release ungeändert manuell und noch nicht erfolgt.
