@@ -1,4 +1,5 @@
 ---
+import { addFaqChat } from '../utils/faq-chat';
 export const prerender = true;
 export function getStaticPaths(){
 const pages = import.meta.glob('../legacy/*.html', { query: '?raw', import: 'default', eager: true }) as Record<string, string>;
@@ -36,4 +37,4 @@ const page = html
   .replace(/href=(["'])\/(?!\/)([^"'?#]+)\.html\1/g, (_m,q,path)=>'href='+q+'/'+path+'.html'+q);
 
 ---
-<Fragment set:html={page} />
+<Fragment set:html={addFaqChat(page, canonicalUrl)} />
