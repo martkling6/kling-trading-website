@@ -241,6 +241,11 @@ for (const [plan, prices] of Object.entries(mffCheckout)) {
 if (mffData.affiliate_url!=='https://myfundedfutures.com/challenge?ref=15601'||mffData.partner_code!=='KLING'||mffData.offers.length!==0) errors.push('MFFU Partnerdaten oder nicht verifizierte Rabatte fehlerhaft');
 if (!readFileSync('dist/anbietervergleich2027.html','utf8').includes('/data/myfundedfutures-conditions.json')) errors.push('MFFU Vergleichsdaten nicht eingebunden');
 
+// VAT notice: both result cards and direct comparison, without modifying numeric prices.
+const vatComparison = readFileSync('dist/anbietervergleich2027.html','utf8');
+const vatNotice = '* Je nach Anbieter und Wohnsitz kann zusätzlich Mehrwertsteuer anfallen. Maßgeblich ist der Endpreis im Checkout.';
+if (!vatComparison.includes('id="kt-vat-note" class="kt-vat-note"') || vatComparison.split(vatNotice).length !== 3 || !vatComparison.includes('class="kt-vat-mark"') || !vatComparison.includes('feeMoney')) errors.push('Mehrwertsteuer-Hinweis oder Preissternchen fehlt');
+
 if (errors.length) {
   console.error('SEO-/Build-Prüfung fehlgeschlagen (' + errors.length + '):\n' + errors.map(e => ' - ' + e).join('\n'));
   process.exitCode = 1;

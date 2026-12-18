@@ -2,6 +2,10 @@
 
 Dieses Protokoll dokumentiert bestätigte Projektverwaltung und künftig umgesetzte Änderungen. Frühere Änderungen werden **nicht rückwirkend als einzeln verifiziert** ausgegeben; Git-Historie bleibt die technische Quelle.
 
+## 2026-12-18 – Mehrwertsteuerhinweis im Kontenvergleich
+- Preisbeträge (Einstieg, Rabatt, Zusatz- und Funded-Gebühren sowie Summen) einheitlich mit dezentem Sternchen versehen. Die kurze Fußnote direkt über den Kontokarten und unter der Direktvergleichstabelle weist auf möglicherweise hinzukommende Mehrwertsteuer und den maßgeblichen Checkout-Endpreis hin.
+- Keine Änderung von Preisen, Währungen, Daten, Rabattberechnung, Affiliate-Links oder Leistungsbeträgen. Wix-Release separat zu bestätigen.
+
 ## 2026-12-18 – MFFU-Checkout abgeglichen
 - Acht fehlende und fünf abweichende Preise in Vergleich, Daten und Profil korrigiert. 13 Preispaare aus vier Checkout-Ansichten ohne Zusatzoptionen. Signature separat. KLING löst keine zweite Rabattberechnung aus.
 - Preisprüfung im Audit auf konkrete Plan-Größen-Paare umgestellt. Vergleichs-JavaScript mit simuliertem DOM sowie Profil- und Datenabgleich lokal getestet. Wix-Release separat.
