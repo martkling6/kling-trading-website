@@ -2,6 +2,10 @@
 
 Dieses Protokoll dokumentiert bestätigte Projektverwaltung und künftig umgesetzte Änderungen. Frühere Änderungen werden **nicht rückwirkend als einzeln verifiziert** ausgegeben; Git-Historie bleibt die technische Quelle.
 
+## 2026-12-18 – MFFU-Checkout abgeglichen
+- Acht fehlende und fünf abweichende Preise in Vergleich, Daten und Profil korrigiert. 13 Preispaare aus vier Checkout-Ansichten ohne Zusatzoptionen. Signature separat. KLING löst keine zweite Rabattberechnung aus.
+- Preisprüfung im Audit auf konkrete Plan-Größen-Paare umgestellt. Vergleichs-JavaScript mit simuliertem DOM sowie Profil- und Datenabgleich lokal getestet. Wix-Release separat.
+
 ## 2026-12-18 – MFFU-Freigabe und Integration in die Webseite
 - Freigegebenes MFFU-Profil als indexierbare Route integriert; kanonische URL, Sitemap, interner Anbieter-/Startseiten-/Vergleichslink und vier gekennzeichnete Affiliate-Links.
 - 16 Basismodelle in fünf Familien in die bestehende Datenbank aufgenommen, insgesamt 93 Kontomodelle bei sieben Anbietern. 8 belegte Angebotsmomentaufnahmen, 8 nicht verifizierte Preise (keine 0-$-Anzeige); KLING ohne eingerechneten Rabatt. Builder-150k-Limit widersprüchlich; kein unbelegter Cap. Evaluation und Sim-Funded Drawdown getrennt.

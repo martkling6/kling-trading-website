@@ -225,7 +225,19 @@ if (!sitemap.includes('<loc>https://www.kling-trading.de/myfundedfutures.html</l
 const mffJson=readFileSync('public/data/myfundedfutures-conditions.json','utf8');
 if (mffJson!==readFileSync('src/data/myfundedfutures-conditions.json','utf8')) errors.push('MFFU interne/öffentliche Daten weichen ab');
 const mffData=JSON.parse(mffJson);
-if (mffData.models.length!==16 || new Set(mffData.models.map(m=>m.family)).size!==5 || mffData.models.filter(m=>m.price===null).length!==8) errors.push('MFFU Modellbestand/Preisstatus unvollständig');
+const mffCheckout = {
+  builder: {25000:52.5,50000:76.5,100000:141,150000:199},
+  rapid: {25000:72.5,50000:104.5,100000:178,150000:231.5},
+  rapid_eod: {25000:72.5,50000:100},
+  pro: {50000:132.5,100000:200.5,150000:278.5}
+};
+if (mffData.models.length!==16 || new Set(mffData.models.map(m=>m.id)).size!==16 || mffData.models.filter(m=>m.family==='mff_signature').length!==3) errors.push('MFFU Modellbestand unvollständig');
+for (const [plan, prices] of Object.entries(mffCheckout)) {
+  for (const [size, price] of Object.entries(prices)) {
+    const model = mffData.models.find(m=>m.family==='mff_'+plan && m.size===Number(size));
+    if (model?.price!==price || model.regular_price!==price*2 || model.activation!==0 || model.billing_period!=='one_time_evaluation' || model.price_status!=='checkout_offer_snapshot') errors.push('MFFU Checkout prüfen: '+plan+' '+size);
+  }
+}
 if (mffData.affiliate_url!=='https://myfundedfutures.com/challenge?ref=15601'||mffData.partner_code!=='KLING'||mffData.offers.length!==0) errors.push('MFFU Partnerdaten oder nicht verifizierte Rabatte fehlerhaft');
 if (!readFileSync('dist/anbietervergleich2027.html','utf8').includes('/data/myfundedfutures-conditions.json')) errors.push('MFFU Vergleichsdaten nicht eingebunden');
 

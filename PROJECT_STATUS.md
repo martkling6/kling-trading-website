@@ -59,5 +59,5 @@ Vor jeder Empfehlung `PROJECT_STATUS.md`, `AGENTS.md`, offene GitHub Issues und 
 
 ## Konditionen und Anbieterentwurf (18.12.2026)
 - NextPropTrader und FTMO anhand offizieller Quellen neu abgeglichen; die NXT-Aktion vom 16.12. ist ausgelaufen. FTMO Growth/Pro Futures-Modelle werden separat mit USD-Monatsgebühren dargestellt; bestehende CFD-Modelle bleiben erhalten. Futures-Partnertracking offen.
-- MFFU-Anbieterprofil am 18.12. vom Nutzer freigegeben, in `src/legacy/myfundedfutures.html` übernommen; Sitemap (29 URLs), Startseite, Übersicht und Vergleich verlinkt; 16 Basismodelle (8 beobachtete Angebots-/8 nicht verifizierte Preise). KLING ohne bestätigte Rabattwirkung, Builder-150k-Widerspruch ausdrücklich gekennzeichnet. Noch kein Live-Nachweis.
+- MFFU-Anbieterprofil am 18.12. vom Nutzer freigegeben, in `src/legacy/myfundedfutures.html` übernommen; Sitemap (29 URLs), Startseite, Übersicht und Vergleich verlinkt; 16 Basismodelle (13 Checkout-Preise und 3 separate Signature-Angebotspreise). 50 % öffentlicher Rabatt bereits enthalten bei Builder, Rapid, Rapid EOD und Pro. KLING ohne belegten Zusatzrabatt, Builder-150k-Widerspruch ausdrücklich gekennzeichnet. Noch kein Live-Nachweis.
 - Wix-Release ungeändert manuell und noch nicht erfolgt.
