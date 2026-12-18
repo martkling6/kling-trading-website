@@ -2,6 +2,10 @@
 
 Dieses Protokoll dokumentiert bestätigte Projektverwaltung und künftig umgesetzte Änderungen. Frühere Änderungen werden **nicht rückwirkend als einzeln verifiziert** ausgegeben; Git-Historie bleibt die technische Quelle.
 
+## 2026-12-18 – MFFU Rapid EOD 50k: Basispreis und Tagesverlustlimit getrennt
+- Partner-Checkout, Tradovate: ohne Tagesverlustlimit 137,50 $ (regulär 275 $), mit optionalem Limit von 1.000 $: 100 $ (regulär 200 $). 50 % öffentlicher Rabatt in beiden Bestellübersichten; kein zusätzlicher Rabatt durch KLING belegt.
+- Profil, Vergleichsdaten und Preis-Audit korrigiert; andere Modelle, Partnerlink und übrige Bedingungen unverändert.
+
 ## 2026-12-18 – Befristete NextPropTrader-Weihnachtsaktion
 - 65 % Weihnachtsrabatt als separate Aktion gepflegt. 50K (59,15 €) und 100K (83,65 €) im Partner-Checkout ohne Partnercode verifiziert; TGF10 wurde separat akzeptiert. Reset (35 €) und Bundle-Rabatt sind Anbieterangaben. Reguläre Preise, Affiliate-Ziel, Funded-Gebühr und Mehrwertsteuerhinweis bleiben unverändert.
 - Aktion im Profil und Vergleich automatisch ausblenden; die Anbieter-Mail nennt für den 26.12. um 22 Uhr keine Zeitzone. Technische Abschaltung vorsorglich 18 Uhr UTC. Wix-Veröffentlichung separat.

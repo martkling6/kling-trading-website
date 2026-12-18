@@ -428,7 +428,7 @@
       "provider": "myfundedfutures",
       "family": "mff_rapid_eod",
       "size": 50000,
-      "price": 100,
+      "price": 137.5,
       "currency": "USD",
       "market": "Futures",
       "billing_period": "one_time_evaluation",
@@ -438,7 +438,7 @@
       "drawdown_usd": 2000,
       "profit_target": 3000,
       "price_status": "checkout_offer_snapshot",
-      "price_reference": "https://myfundedfutures.com/challenge",
+      "price_reference": "https://myfundedfutures.com/challenge?ref=15601&id=93",
       "verification_date": "2026-12-18",
       "payout_source": "https://help.myfundedfutures.com/en/articles/13745661-payout-policy-overview-best-and-fastest-prop-firm-payouts",
       "partner_code": "KLING",
@@ -452,9 +452,9 @@
       "payout_cap_rule": "Kein festes Limit je Zyklus; verbleibender berechtigter Gewinn maßgeblich.",
       "payout_conditions": "Puffer 2.100 $, neuer Gewinn 500 $ zur erneuten Freischaltung; mindestens 500 $. Keine Funded-Konsistenz.",
       "payout_frequency_rule": "Täglicher Antrag nach 24 Stunden, sofern berechtigt",
-      "regular_price": 200,
-      "promo_price_note": "50 % öffentlicher Rabatt bereits enthalten.",
-      "checkout_summary_verified": false
+      "regular_price": 275,
+      "promo_price_note": "50 % öffentlicher Rabatt bereits enthalten. Mit optionalem Tagesverlustlimit von 1.000 $ zeigte der Checkout 100 $ statt regulär 200 $. Der hier verglichene Preis gilt ohne dieses Limit.",
+      "checkout_summary_verified": true
     },
     {
       "id": "mff-signature-5000",
@@ -566,7 +566,7 @@
     "https://help.myfundedfutures.com/en/articles/18543937-signature-plans-a-comprehensive-guide"
   ],
   "notes": [
-    "13 Basispreise aus der Kontoauswahl im Checkout vom 18.12.2026, ohne Add-ons. Bestellübersicht für Builder 25k, Rapid 25k, Rapid EOD 25k und Pro 50k mit KLING. Signature nur laut Tarifseite.",
+    "13 Basispreise aus der Kontoauswahl im Checkout vom 18.12.2026, ohne Add-ons. Bestellübersicht für Builder 25k, Rapid 25k, Rapid EOD 25k/50k und Pro 50k mit KLING. Signature nur laut Tarifseite.",
     "Signature-FAQ nennt abweichende Grundpreise; keine unbestätigten Listenpreise übernommen. Keine automatische Vergütung aus KLING abgeleitet."
   ]
 }

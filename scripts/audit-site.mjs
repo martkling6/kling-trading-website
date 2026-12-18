@@ -228,7 +228,7 @@ const mffData=JSON.parse(mffJson);
 const mffCheckout = {
   builder: {25000:52.5,50000:76.5,100000:141,150000:199},
   rapid: {25000:72.5,50000:104.5,100000:178,150000:231.5},
-  rapid_eod: {25000:72.5,50000:100},
+  rapid_eod: {25000:72.5,50000:137.5},
   pro: {50000:132.5,100000:200.5,150000:278.5}
 };
 if (mffData.models.length!==16 || new Set(mffData.models.map(m=>m.id)).size!==16 || mffData.models.filter(m=>m.family==='mff_signature').length!==3) errors.push('MFFU Modellbestand unvollständig');
