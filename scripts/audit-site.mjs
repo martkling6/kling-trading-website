@@ -241,6 +241,19 @@ for (const [plan, prices] of Object.entries(mffCheckout)) {
 if (mffData.affiliate_url!=='https://myfundedfutures.com/challenge?ref=15601'||mffData.partner_code!=='KLING'||mffData.offers.length!==0) errors.push('MFFU Partnerdaten oder nicht verifizierte Rabatte fehlerhaft');
 if (!readFileSync('dist/anbietervergleich2027.html','utf8').includes('/data/myfundedfutures-conditions.json')) errors.push('MFFU Vergleichsdaten nicht eingebunden');
 
+// NXT Christmas promotion: exact official partner-page prices, source distinction and expiry.
+const nptDataText=readFileSync('public/data/nextproptrader-conditions.json','utf8');
+if (nptDataText!==readFileSync('src/data/nextproptrader-conditions.json','utf8')) errors.push('NXT interne/öffentliche Daten weichen ab');
+const nptData=JSON.parse(nptDataText);
+const nptPromo=nptData.offers.find(o=>o.id==='npt-christmas-2026-12-18');
+const nptPrices={10000:38.15,25000:48.65,50000:59.15,100000:83.65,150000:104.65,250000:174.65};
+if (nptPromo?.percent!==65 || nptPromo.code!==null || nptPromo.expires_at!=='2026-12-26T18:00:00Z' || nptPromo.checkout_verified_sizes?.join(',')!=='50000,100000') errors.push('NXT Aktionsdaten, Ablauf oder Checkout-Nachweis stimmen nicht');
+for (const [size,price] of Object.entries(nptPrices)) {
+  if (nptPromo?.verified_model_prices_eur?.[size]!==price || !nptPromo.website_verified_sizes?.includes(Number(size))) errors.push('NXT Aktionspreis fehlt: '+size);
+  if (!readFileSync(nptBuilt,'utf8').includes('data-npt-size="'+size+'"')) errors.push('NXT Aktionspreis im Profil fehlt: '+size);
+}
+if (!readFileSync('dist/anbietervergleich2027.html','utf8').includes('nptCheckout')) errors.push('NXT Preisquellen-Unterscheidung fehlt');
+
 // VAT notice: both result cards and direct comparison, without modifying numeric prices.
 const vatComparison = readFileSync('dist/anbietervergleich2027.html','utf8');
 const vatNotice = '* Je nach Anbieter und Wohnsitz kann zusätzlich Mehrwertsteuer anfallen. Maßgeblich ist der Endpreis im Checkout.';

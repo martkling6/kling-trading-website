@@ -2,6 +2,10 @@
 
 Dieses Protokoll dokumentiert bestätigte Projektverwaltung und künftig umgesetzte Änderungen. Frühere Änderungen werden **nicht rückwirkend als einzeln verifiziert** ausgegeben; Git-Historie bleibt die technische Quelle.
 
+## 2026-12-19 – NXT Weihnachtsaktion für alle sechs Kontogrößen
+- Offizielle Kling-Partnerseite live kontrolliert: 10K 38,15 €, 25K 48,65 €, 50K 59,15 €, 100K 83,65 €, 150K 104,65 €, 250K 174,65 € (65 %, ohne Partnercode). Zusätzlich angezeigte TGF10-Preise separat in den Vergleichsdetails; nur 50K und 100K wurden am 18.12. im Checkout bestätigt.
+- Alle sechs Aktionspreise in Vergleich und Profil, unveränderte automatische Abschaltung am 26.12. und MwSt.-Hinweis. Audit ergänzt; Wix-Veröffentlichung separat.
+
 ## 2026-12-18 – MFFU Rapid EOD 50k: Basispreis und Tagesverlustlimit getrennt
 - Partner-Checkout, Tradovate: ohne Tagesverlustlimit 137,50 $ (regulär 275 $), mit optionalem Limit von 1.000 $: 100 $ (regulär 200 $). 50 % öffentlicher Rabatt in beiden Bestellübersichten; kein zusätzlicher Rabatt durch KLING belegt.
 - Profil, Vergleichsdaten und Preis-Audit korrigiert; andere Modelle, Partnerlink und übrige Bedingungen unverändert.
