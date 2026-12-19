@@ -50,7 +50,7 @@ const rows=[
 ['Zusätzliche Einmalgebühr',m=>feeMoney(m.activation||0,m)+(m.family==='bootcamp'?'<small style="display:block">nach erfolgreichem Abschluss</small>':'')],
 ['Einstieg inkl. Einmalgebühr',m=>feeMoney(total(m),m)+(m.billing_period==='monthly_evaluation'?'<small style="display:block">Nur erster Monat; Folgegebühren nicht enthalten</small>':'')+(m.family==='bootcamp'?'<small style="display:block">in zwei Zahlungen</small>':'')],
 ['Kontophase',m=>m.family==='ftmo_instant'?'Direktzugang zum simulierten FTMO Account, ohne Evaluation':m.family==='fast_track'?'Direkteinstieg / programmspezifisch':'Evaluation / Qualifikation; Auszahlungen erst nach erfolgreichem Übergang in die finanzierte Phase'],
-['Profit Split (finanzierte Phase)',m=>m.profit_split_percent!=null?m.profit_split_percent+' %':'Nicht angegeben'],
+['Profit Split (finanzierte Phase)',m=>m.family==='mff_signature'?'80 % Standard (Sim Funded); 90 % / 95 % gegen Aufpreis bei Kauf; Live 90 %':(m.profit_split_percent!=null?m.profit_split_percent+' %':'Nicht angegeben')],
 ['Auszahlungslimit (finanzierte Phase)',m=>m.payout_cap_rule||(m.payout_cap!=null?fmt(m.payout_cap):'Nicht verifiziert')],
 ['Auszahlungsbedingungen (finanzierte Phase)',m=>m.payout_conditions||'Programmabhängig – Anbieterprofil prüfen'],
 ['Partnercode',m=>m.partner_code?m.partner_code+(m.price_status==='checkout_offer_snapshot'?' (50 % bereits enthalten)':' (Rabatt nicht verifiziert)'):m.provider==='the5ers'?'6VGN4MU6 (10 %, nicht eingerechnet)':isNptPromo(activeOffer(m))?'TGF10 (zusätzlich akzeptiert, nicht eingerechnet)':activeOffer(m)?.code?activeOffer(m).code+' ('+activeOffer(m).percent+' %)':'Kein bestätigter Code'],
