@@ -1,6 +1,6 @@
 {
   "provider": "myfundedfutures",
-  "updated_at": "2026-12-18",
+  "updated_at": "2026-12-19",
   "currency": "USD",
   "affiliate_url": "https://myfundedfutures.com/challenge?ref=15601",
   "partner_code": "KLING",
@@ -486,7 +486,15 @@
       "payout_conditions": "Kein Gewinnpuffer; Positionen geschlossen, Mindestbetrag und übrige Regeln erfüllt.",
       "payout_cap_rule": "Kein festes Auszahlungslimit in geprüften Quellen angegeben; tägliches Gewinnlimit ist kein Payout-Cap.",
       "rule_source": "https://help.myfundedfutures.com/en/articles/18543937-signature-plans-a-comprehensive-guide",
-      "min_trading_days_note": "Tarifseite / Help Center uneinheitlich zur separaten Mindestzahl; vor Kauf prüfen."
+      "min_trading_days_note": "Laut offizieller Signature-FAQ keine Mindesthandelstage in der Evaluation.",
+      "profit_split_options_percent": [
+        80,
+        90,
+        95
+      ],
+      "profit_split_note": "Sim Funded: 80 % Standard; 90 % oder 95 % als kostenpflichtige Checkout-Option seit 17.12.2026. Nur bei Kauf wählbar, nicht nachträglich änderbar. Live: 90 %. Aufpreise nicht verifiziert.",
+      "profit_split_addon_source": "https://help.myfundedfutures.com/en/articles/18543937-signature-plans-a-comprehensive-guide",
+      "profit_split_addon_verified_at": "2026-12-19"
     },
     {
       "id": "mff-signature-10000",
@@ -518,7 +526,15 @@
       "payout_conditions": "Kein Gewinnpuffer; Positionen geschlossen, Mindestbetrag und übrige Regeln erfüllt.",
       "payout_cap_rule": "Kein festes Auszahlungslimit in geprüften Quellen angegeben; tägliches Gewinnlimit ist kein Payout-Cap.",
       "rule_source": "https://help.myfundedfutures.com/en/articles/18543937-signature-plans-a-comprehensive-guide",
-      "min_trading_days_note": "Tarifseite / Help Center uneinheitlich zur separaten Mindestzahl; vor Kauf prüfen."
+      "min_trading_days_note": "Laut offizieller Signature-FAQ keine Mindesthandelstage in der Evaluation.",
+      "profit_split_options_percent": [
+        80,
+        90,
+        95
+      ],
+      "profit_split_note": "Sim Funded: 80 % Standard; 90 % oder 95 % als kostenpflichtige Checkout-Option seit 17.12.2026. Nur bei Kauf wählbar, nicht nachträglich änderbar. Live: 90 %. Aufpreise nicht verifiziert.",
+      "profit_split_addon_source": "https://help.myfundedfutures.com/en/articles/18543937-signature-plans-a-comprehensive-guide",
+      "profit_split_addon_verified_at": "2026-12-19"
     },
     {
       "id": "mff-signature-20000",
@@ -550,7 +566,15 @@
       "payout_conditions": "Kein Gewinnpuffer; Positionen geschlossen, Mindestbetrag und übrige Regeln erfüllt.",
       "payout_cap_rule": "Kein festes Auszahlungslimit in geprüften Quellen angegeben; tägliches Gewinnlimit ist kein Payout-Cap.",
       "rule_source": "https://help.myfundedfutures.com/en/articles/18543937-signature-plans-a-comprehensive-guide",
-      "min_trading_days_note": "Tarifseite / Help Center uneinheitlich zur separaten Mindestzahl; vor Kauf prüfen."
+      "min_trading_days_note": "Laut offizieller Signature-FAQ keine Mindesthandelstage in der Evaluation.",
+      "profit_split_options_percent": [
+        80,
+        90,
+        95
+      ],
+      "profit_split_note": "Sim Funded: 80 % Standard; 90 % oder 95 % als kostenpflichtige Checkout-Option seit 17.12.2026. Nur bei Kauf wählbar, nicht nachträglich änderbar. Live: 90 %. Aufpreise nicht verifiziert.",
+      "profit_split_addon_source": "https://help.myfundedfutures.com/en/articles/18543937-signature-plans-a-comprehensive-guide",
+      "profit_split_addon_verified_at": "2026-12-19"
     }
   ],
   "offers": [],
