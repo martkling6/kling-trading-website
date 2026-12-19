@@ -33,7 +33,7 @@ for (const url of urls) { const pathname = new URL(url).pathname; if (pathname !
 const builtFiles = new Set(urls.map(url => decodeURIComponent(new URL(url).pathname)));
 for (const url of urls) { if (url !== origin+'/' && !url.endsWith('.html')) errors.push('Nicht-kanonische Sitemap-URL: '+url); }
 
-const providerFiles = ['bulenox','4proptrader','thetradingpit','nextproptrader','ftmo','the5ers','myfundedfutures'];
+const providerFiles = ['bulenox','4proptrader','thetradingpit','nextproptrader','ftmo','the5ers','myfundedfutures','earn2trade','iqcapital'];
 const modelIds = new Set();
 const warnings = [];
 let modelCount = 0;
@@ -48,7 +48,7 @@ for (const provider of providerFiles) {
     continue;
   }
   if (!data.updated_at) warnings.push(provider + ': Aktualisierungsdatum fehlt');
-  if (!data.affiliate_url) warnings.push(provider + ': Anbieterlink fehlt');
+  if (!data.affiliate_url && !(data.partner_status==='pending' && /^https:\/\//.test(data.official_url||''))) warnings.push(provider + ': Anbieterlink fehlt');
   for (const [index, model] of data.models.entries()) {
     const id = model.id || provider + '[Index ' + index + ']';
     modelCount++;
@@ -259,6 +259,28 @@ const vatComparison = readFileSync('dist/anbietervergleich2027.html','utf8');
 const vatNotice = '* Je nach Anbieter und Wohnsitz kann zusätzlich Mehrwertsteuer anfallen. Maßgeblich ist der Endpreis im Checkout.';
 if (!vatComparison.includes('id="kt-vat-note" class="kt-vat-note"') || vatComparison.split(vatNotice).length !== 3 || !vatComparison.includes('class="kt-vat-mark"') || !vatComparison.includes('feeMoney')) errors.push('Mehrwertsteuer-Hinweis oder Preissternchen fehlt');
 
+
+// New provider expansion: ensure source/public data, routes, model counts and CTA fallbacks remain consistent.
+for (const [provider, count] of [['earn2trade',11],['iqcapital',32]]) {
+  const raw = readFileSync('public/data/'+provider+'-conditions.json','utf8');
+  if (raw !== readFileSync('src/data/'+provider+'-conditions.json','utf8')) errors.push(provider+': Quelle/öffentliche Daten unterscheiden sich');
+  const data = JSON.parse(raw);
+  if (data.models.length !== count) errors.push(provider+': unerwartete Zahl Basismodelle');
+  if (!data.official_url || (data.partner_status==='pending' && (data.affiliate_url || data.partner_code))) errors.push(provider+': Partnerstatus und Linkdaten inkonsistent');
+  const path = 'dist/'+provider+'.html';
+  if (!existsSync(path)) { errors.push(provider+': Profil fehlt im Build'); continue; }
+  const html = readFileSync(path,'utf8');
+  for(const model of data.models) {
+    if(!html.includes('data-model-id="'+model.id+'"')) errors.push('Modell in Profil fehlt: '+model.id);
+    if(!model.price_reference || !model.payout_source || !model.rules_source || !model.step_category) errors.push('Quellen/Typ fehlen: '+model.id);
+    if(model.public_offer_price!=null && (!model.public_offer_date || !model.public_offer_note || model.public_offer_price>model.price)) errors.push('Aktionspreis ohne Datums-/Kontextangabe: '+model.id);
+    if(model.step_category==='instant' && model.profit_target!==null) errors.push('Instant fälschlich mit Evaluationsziel: '+model.id);
+  }
+  if((html.match(/<h1\b/gi)||[]).length!==1 || !html.includes('type="application/ld+json"') || !html.includes('data-partner-link') || !html.includes('href="/risikohinweis.html"') || !html.includes('href="/anbietervergleich2027.html')) errors.push(provider+': SEO, Verlinkung oder CTA unvollständig');
+  if(!sitemap.includes('/'+provider+'.html</loc>')) errors.push(provider+': Sitemap-Eintrag fehlt');
+  for(const page of ['index.html','anbieter.html','anbietervergleich2027.html']) if(!readFileSync('dist/'+page,'utf8').includes('href="/'+provider+'.html"')) errors.push(page+': Anbieterlink fehlt '+provider);
+  if(!readFileSync('dist/anbietervergleich2027.html','utf8').includes('/data/'+provider+'-conditions.json')) errors.push(provider+': Vergleichsdaten fehlen');
+}
 if (errors.length) {
   console.error('SEO-/Build-Prüfung fehlgeschlagen (' + errors.length + '):\n' + errors.map(e => ' - ' + e).join('\n'));
   process.exitCode = 1;
