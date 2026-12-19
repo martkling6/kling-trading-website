@@ -2,6 +2,11 @@
 
 Dieses Protokoll dokumentiert bestätigte Projektverwaltung und künftig umgesetzte Änderungen. Frühere Änderungen werden **nicht rückwirkend als einzeln verifiziert** ausgegeben; Git-Historie bleibt die technische Quelle.
 
+## 2026-12-19 – Entwurf Earn2Trade und IQ Capital (nur Feature-Branch)
+- Zwei eigenständige Anbieterprofile mit 11 bzw. 32 Basismodellen, Preisen, Risiko- und Payout-Regeln, CSS-Diagrammen, FAQ, Quellen und SEO-Markup vorbereitet; öffentlicher Rabattstand getrennt von Listenpreis und Partnercode.
+- Vergleich erweitert um beide Anbieter, CFD/Krypto-Markt, echte Instant-/2-Step-Zuordnung, direkte Links ohne Affiliate-Kennzeichnung solange Partnerschaft fehlt, exakte Darstellung unbekannter Zusatzgebühren; Einstieg über Startseite, Anbieterübersicht und Sitemap vorbereitet.
+- Affiliate-Registrierung/Checkout-Abgleich offen; keine Veröffentlichung oder Änderung an main. Offene Werte und Release-Checkliste siehe docs/PROVIDER_EXPANSION_2026-12-19.md.
+
 ## 2026-12-19 – NXT Weihnachtsaktion für alle sechs Kontogrößen
 - Offizielle Kling-Partnerseite live kontrolliert: 10K 38,15 €, 25K 48,65 €, 50K 59,15 €, 100K 83,65 €, 150K 104,65 €, 250K 174,65 € (65 %, ohne Partnercode). Zusätzlich angezeigte TGF10-Preise separat in den Vergleichsdetails; nur 50K und 100K wurden am 18.12. im Checkout bestätigt.
 - Alle sechs Aktionspreise in Vergleich und Profil, unveränderte automatische Abschaltung am 26.12. und MwSt.-Hinweis. Audit ergänzt; Wix-Veröffentlichung separat.
