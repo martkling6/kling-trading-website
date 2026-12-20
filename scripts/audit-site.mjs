@@ -28,6 +28,29 @@ for (const url of urls) {
   if (ogUrl !== url) errors.push('og:url weicht ab: ' + url + ' → ' + (ogUrl || 'fehlt'));
   if (!/<title>[^<]+<\/title>/i.test(html)) errors.push('Seitentitel fehlt: ' + url);
 }
+// Sitemap and canonical signals must agree for known migration aliases.
+const seoAliases = {
+  'post/einführung-in-0dte-optionen.html': 'post-einfuehrung-in-0dte-optionen.html',
+  'post-einf%C3%BChrung-in-0dte-optionen.html': 'post-einfuehrung-in-0dte-optionen.html',
+  'post/topstepx-plattform.html': 'post-topstepx-plattform.html',
+  'post/der-trailing-drawdown.html': 'post-der-trailing-drawdown.html',
+  'post/prop-trading-steuern.html': 'post-prop-trading-steuern.html',
+  'post/so-meisterst-du-die-neuen-trading-regeln-mit-the-trading-pit.html': 'post-so-meisterst-du-die-neuen-trading-regeln-mit-the-trading-pit.html',
+  'the5ers.html': 'th5ers.html'
+};
+for (const [alias, target] of Object.entries(seoAliases)) {
+  const preferred = origin + '/' + target;
+  if (urls.some(url => decodeURIComponent(new URL(url).pathname) === '/' + alias)) errors.push('Alias in Sitemap: ' + alias);
+  if (!urls.includes(preferred)) errors.push('Kanonisches Ziel fehlt in Sitemap: ' + preferred);
+  const filename = join('dist', alias);
+  if (!existsSync(filename)) {
+    errors.push('Historische Alias-Route fehlt im Build: ' + alias);
+    continue;
+  }
+  const html = readFileSync(filename, 'utf8');
+  if (!html.includes('<link rel="canonical" href="' + preferred + '">')) errors.push('Alias-Canonical weicht ab: ' + alias);
+  if (!html.includes('<meta property="og:url" content="' + preferred + '">')) errors.push('Alias og:url weicht ab: ' + alias);
+}
 if (!urls.length) errors.push('Sitemap enthält keine URLs.');
 for (const url of urls) { const pathname = new URL(url).pathname; if (pathname !== '/' && !pathname.endsWith('.html')) errors.push('Sitemap enthält nicht veröffentlichte Clean-URL: '+url); }
 const builtFiles = new Set(urls.map(url => decodeURIComponent(new URL(url).pathname)));
