@@ -1,5 +1,11 @@
 # Kling Trading – Projektänderungsprotokoll
 
+## 2026-12-20 – Canonicals für migrierte Artikel
+
+- Für veröffentlichte Blogartikel werden ausschließlich die im Blog verlinkten flachen URLs in der Quell-Sitemap geführt. Historische Aliasrouten verweisen per Canonical und og:url auf die Primärseite. Die The5ers-Variante verweist auf das bestehende Profil unter `/th5ers.html`.
+- Die bisher fehlerhafte 0DTE-Adresse mit Umlaut im Blogpfad leitet in Wix dauerhaft auf den erreichbaren Artikel um. Der Build prüft jetzt die Übereinstimmung von Canonicals und Quell-Sitemap für die Aliasgruppen.
+
+
 Dieses Protokoll dokumentiert bestätigte Projektverwaltung und künftig umgesetzte Änderungen. Frühere Änderungen werden **nicht rückwirkend als einzeln verifiziert** ausgegeben; Git-Historie bleibt die technische Quelle.
 
 ## 2026-12-19 – NXT Weihnachtsaktion für alle sechs Kontogrößen

@@ -25,7 +25,17 @@ for (const {file,html} of entries) {
  if (file.startsWith('post-')) routeMap.set(file.replace(/\.html$/,''),html);
  if (file === 'the5ers.html') routeMap.set('the5ers',html);
 }
-return [...routeMap.entries()].filter(([path])=>Boolean(path)).map(([path,html])=>({params:{slug:path},props:{html,canonicalUrl:'https://www.kling-trading.de/'+encodeURI(path)+'.html'}}));
+// Keep legacy routes reachable, but give each article a single indexable URL.
+const preferredPath: Record<string, string> = {
+  'post/einführung-in-0dte-optionen': 'post-einfuehrung-in-0dte-optionen',
+  'post-einf%C3%BChrung-in-0dte-optionen': 'post-einfuehrung-in-0dte-optionen',
+  'post/topstepx-plattform': 'post-topstepx-plattform',
+  'post/der-trailing-drawdown': 'post-der-trailing-drawdown',
+  'post/prop-trading-steuern': 'post-prop-trading-steuern',
+  'post/so-meisterst-du-die-neuen-trading-regeln-mit-the-trading-pit': 'post-so-meisterst-du-die-neuen-trading-regeln-mit-the-trading-pit',
+  'the5ers': 'th5ers'
+};
+return [...routeMap.entries()].filter(([path])=>Boolean(path)).map(([path,html])=>({params:{slug:path},props:{html,canonicalUrl:'https://www.kling-trading.de/'+encodeURI(preferredPath[path] ?? path)+'.html'}}));
 }
 const { html, canonicalUrl } = Astro.props;
 const page = html
