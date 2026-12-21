@@ -1,5 +1,10 @@
 # Kling Trading – Projektänderungsprotokoll
 
+## 2026-12-21 – 4PropTrader Weihnachtsaktion
+
+- XMAS72: 72 % auf Futures-Evaluationen vom 21. bis 23. Dezember. Im öffentlichen Checkout bei 25K und 50K geprüft; Zahlungsmittel bestimmt die Abrechnungswährung. Keine Änderung der Aktivierungsgebühr oder des Affiliate-Links.
+- Befristete Anzeige im Anbieterprofil und im Kontenvergleich; technische Abschaltung am 24.12. um 00:00 Uhr (Berlin), keine vom Anbieter bestätigte Uhrzeit. Wix-Veröffentlichung separat.
+
 ## 2026-12-20 – Canonicals für migrierte Artikel
 
 - Für veröffentlichte Blogartikel werden ausschließlich die im Blog verlinkten flachen URLs in der Quell-Sitemap geführt. Historische Aliasrouten verweisen per Canonical und og:url auf die Primärseite. Die The5ers-Variante verweist auf das bestehende Profil unter `/th5ers.html`.

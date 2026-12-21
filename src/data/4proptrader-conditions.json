@@ -1,6 +1,6 @@
 {
   "provider": "4proptrader",
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-21",
   "currency": "EUR",
   "affiliate_url": "https://4proptrader.com/?referrer=martin-6394",
   "models": [
@@ -257,6 +257,31 @@
       "source": "Offizielle 4PropTrader E-Mail vom 16.12.2026 22:17 MEZ, Betreff: Do You Want to Get Funded?",
       "status": "official_email_confirmed",
       "checkout_verified": false,
+      "affiliate_url": "https://4proptrader.com/?referrer=martin-6394"
+    },
+    {
+      "id": "4pt-xmas72-2026-12-21",
+      "code": "XMAS72",
+      "percent": 72,
+      "scope": "futures_evaluations",
+      "families": [
+        "futures_evaluation"
+      ],
+      "permanent": false,
+      "requires_code": true,
+      "starts_at": "2026-12-21T00:00:00+01:00",
+      "expires_at": "2026-12-24T00:00:00+01:00",
+      "date_range_label": "21.–23.12.2026",
+      "timezone_note": "Der Anbieter nennt nur Kalendertage. Beginn und Ablauf dienen der zeitgesteuerten Anzeige (Europe/Berlin), nicht als bestätigte Checkout-Zeiten.",
+      "source": "Offizielle 4PropTrader E-Mail vom 20.12.2026 (22:19 MEZ) und Futures-Preisseite: https://4proptrader.com/en/futures-funded-account",
+      "status": "public_offer_checkout_sample_verified",
+      "checkout_verified": false,
+      "checkout_verified_sizes": [
+        25000,
+        50000
+      ],
+      "activation_discount": false,
+      "public_offer": true,
       "affiliate_url": "https://4proptrader.com/?referrer=martin-6394"
     }
   ],
