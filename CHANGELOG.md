@@ -1,5 +1,9 @@
 # Kling Trading – Projektänderungsprotokoll
 
+## 2026-12-21 – ATAS-Anleitung für NextPropTrader
+
+- Neue Anleitung für Rithmic und dxFeed Prop mit Fehlerhilfe, eigener Ablaufgrafik und Links aus Wissen und Anbieterprofil. Als Entwurf ohne neuen Affiliate-Link und ohne Wix-Veröffentlichung.
+
 ## 2026-12-21 – 4PropTrader Weihnachtsaktion
 
 - XMAS72: 72 % auf Futures-Evaluationen vom 21. bis 23. Dezember. Im öffentlichen Checkout bei 25K und 50K geprüft; Zahlungsmittel bestimmt die Abrechnungswährung. Keine Änderung der Aktivierungsgebühr oder des Affiliate-Links.
