@@ -1,4 +1,5 @@
 ---
+import { addFaqChat } from '../utils/faq-chat';
 import html from '../legacy/index.html?raw';
 const canonicalUrl = 'https://www.kling-trading.de/';
 const page = html
@@ -9,4 +10,4 @@ const page = html
   .replace(/href=(["'])\/(?!\/)([^"'?#]+)\.html\1/g, (_m,q,path)=>'href='+q+'/'+path+'.html'+q);
 
 ---
-<Fragment set:html={page} />
+<Fragment set:html={addFaqChat(page, canonicalUrl)} />
