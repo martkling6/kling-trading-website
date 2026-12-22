@@ -1,5 +1,6 @@
 import { readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
+import { createHash } from 'node:crypto';
 
 const origin = 'https://www.kling-trading.de';
 const sitemap = readFileSync('public/sitemap.xml', 'utf8');
@@ -282,6 +283,15 @@ const vatComparison = readFileSync('dist/anbietervergleich2027.html','utf8');
 const vatNotice = '* Je nach Anbieter und Wohnsitz kann zusätzlich Mehrwertsteuer anfallen. Maßgeblich ist der Endpreis im Checkout.';
 if (!vatComparison.includes('id="kt-vat-note" class="kt-vat-note"') || vatComparison.split(vatNotice).length !== 3 || !vatComparison.includes('class="kt-vat-mark"') || !vatComparison.includes('feeMoney')) errors.push('Mehrwertsteuer-Hinweis oder Preissternchen fehlt');
 
+// Every fetched conditions JSON is content-versioned, matching the exact deployed bytes.
+for (const name of ['4proptrader', 'nextproptrader', 'anbietervergleich2027']) {
+  const built = readFileSync('dist/' + name + '.html', 'utf8');
+  const source = readFileSync('src/legacy/' + name + '.html', 'utf8');
+  for (const [path] of source.matchAll(/\/data\/[a-z0-9-]+-conditions\.json/g)) {
+    const version = createHash('sha256').update(readFileSync('dist' + path)).digest('hex').slice(0, 16);
+    if (!built.includes(path + '?v=' + version) || new RegExp(path.replace('.', '\\.') + '["\']').test(built)) errors.push('Konditionsdaten ohne passenden Cache-Fingerprint: ' + name + ' ' + path);
+  }
+}
 if (errors.length) {
   console.error('SEO-/Build-Prüfung fehlgeschlagen (' + errors.length + '):\n' + errors.map(e => ' - ' + e).join('\n'));
   process.exitCode = 1;

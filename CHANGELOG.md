@@ -1,5 +1,10 @@
 # Kling Trading – Projektänderungsprotokoll
 
+## 2026-12-22 – Versionierte Konditionsdaten
+
+- Live-Auslieferung: 4PropTrader-JSON ohne Query lieferte weiterhin den alten Datenstand; ein Abruf mit neuem Query enthielt XMAS72. Profil und Vergleich zeigten deshalb noch reguläre Preise.
+- Der Astro-Build versieht die eingebundenen Konditions-JSON-URLs mit einem SHA-256-Fingerprint der tatsächlichen öffentlichen Datei. Bei Datenänderung wechselt die URL automatisch; keine Preis-, Rabatt-, Link- oder Ablaufänderung. Build-Audit prüft Fingerprint gegen ausgelieferte Datei. Wix-Release und Live-Darstellung separat zu bestätigen.
+
 ## 2026-12-21 – 4PropTrader Weihnachtsaktion
 
 - XMAS72: 72 % auf Futures-Evaluationen vom 21. bis 23. Dezember. Im öffentlichen Checkout bei 25K und 50K geprüft; Zahlungsmittel bestimmt die Abrechnungswährung. Keine Änderung der Aktivierungsgebühr oder des Affiliate-Links.
