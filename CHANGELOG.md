@@ -1,4 +1,11 @@
+Warning: truncated output (original token count: 7767)
+Total output lines: 201
+
 # Kling Trading – Projektänderungsprotokoll
+
+## 2026-12-22 – ATAS-Anleitung für NextPropTrader
+
+- Anleitung für Rithmic und dxFeed Prop mit sechs eigenen, als Schema gekennzeichneten SVG-Bediengrafiken, nummerierten Einrichtungsschritten, Fehlerhilfe und Abschlusscheckliste; Sitemap-Eintrag und Links aus Wissen und NextPropTrader-Profil. Bestehenden Kling-Partnerlink für NextPropTrader transparent ergänzt. ATAS-Affiliate-Link folgt später; Wix-Release separat zu bestätigen.
 
 ## 2026-12-22 – Versionierte Konditionsdaten
 
@@ -63,60 +70,7 @@ Dieses Protokoll dokumentiert bestätigte Projektverwaltung und künftig umgeset
 
 ## 2026-12-17 – Traffic-Ausreißer aus der SEO-Erfolgsmessung ausgeschlossen
 - Nutzer hat erklärt, dass die intensive Website-Arbeit und viele eigene Seitenaufrufe den Ausschlag vom **15.12.2026** verursachten. Deshalb ist dieser Tag für Analysen von realem Interesse, organischem Wachstum und Conversion **vollständig auszuschließen**.
-- Im 28-Tage-API-Rohwert 156 Sitzungen, davon 131 am 15.12.; rechnerisch verbleiben **25 Sitzungen an 27 Tagen**, in denen weiterhin Eigenaufrufe enthalten sein können. Keine Aussage über 25 echte externe Besucher; die Gesamtzahl eindeutiger Besucher lässt sich nicht zuverlässig durch tagesweise Subtraktion bereinigen.
-- Quellenkorrektur im Live-/Klickbasisbericht und Issue #2 dokumentiert. Keine Live-Webseitenänderung und kein zusätzliches Tracking.
-
-## 2026-12-17 – 4PropTrader-Liveprüfung und Wix-Analytics-Messbasis erhoben
-- Nach User-Release bestehende 4PropTrader-Seite und verknüpften Drawdown-Ratgeber auf echten Wix-Live-URLs **read-only geprüft**: HTTP 200, Index- und Open-Graph-Metadaten, Abschnitt „Erfahrungen und Regeln“, SVG/Mobilansicht, 40-%-Regel, bestehende Ratgeberlinks, Backlink sowie gekennzeichneter ursprünglicher Affiliate-Link bestätigt. [Actions #50040726323](https://github.com/martkling6/kling-trading-website/actions/runs/50040726323).
-- Offizielle Wix Analytics Data API für 19.11.–16.12.2026 abgefragt: 156 Sitzungen / 151 ausgewiesene eindeutige Besucher. Davon am 15.12. 131 Sitzungen; nur 25 Sitzungen an allen übrigen 27 Tagen. Peak ohne Ursachenklärung **nicht als echten oder kaufbereiten Organic-Traffic ausgeben**.
-- API unterstützt nur Gesamt-Analytics-Messarten (Sessions, Unique Visitors, Kontaktklicks, Sales/Orders/Forms), **keine outbound Affiliate-Klicks**. Wix Analytics „Button-Klicks“ ist seit 16.12. aktiviert; reale Linkzeilen im Wix-Verhaltensbericht und Consent weiter offen. Keine zusätzlichen Tracker, keine JavaScript-Änderung, kein erneuter Wix-Release.
-- Bericht: `docs/LIVE_4PROPTRADER_WIX_KLICKBASIS_2026-12-17.md`; Issues #2 und #5 aktualisiert. 4PropTrader-Affiliate-Reaktivierung weiterhin **nicht nachgewiesen**.
-
-## 2026-12-17 – NextPropTrader live bestätigt und 4PropTrader auf qualifizierte SEO-Klicks optimiert
-- Nach User-Release Read-only-Verifikation der veröffentlichten NextPropTrader-Seite und des Kontextlinks aus dem Funded-Account-Ratgeber: HTTP 200 und alle gewünschten Inhalte/Grafiken/Links einschließlich Affiliate-Attributen und 95-€-Angabe bestätigt. [GitHub Actions #50035496364](https://github.com/martkling6/kling-trading-website/actions/runs/50035496364).
-- Bestehendes 4PropTrader-Anbieterprofil um übersichtlichen, differenzierten Abschnitt zu „Erfahrungen und Regeln“ ergänzt: klare Trennung von belegbaren offiziellen Regeln und nicht behaupteten persönlichen Payout-Erlebnissen, Risiken, 40-%-Konsistenzbeispiel, mobile eigene SVG-Infografik zur Evaluation/Performance/Payout und drei zusätzliche FAQ-Fragen.
-- EOD-Drawdown-Ratgeber verlinkt auf die vertiefte Anbieteranalyse; 4PropTrader-Seite verlinkt jetzt Auszahlungsratgeber, Drawdown-Modelle und Konsistenzrechner. Älteres ungültiges Payout-Tabellen-Markup korrigiert.
-- **Keine erneute SEO-Snippet-Änderung**, keine neue Landingpage und **kein zusätzlicher Affiliate-Link**, solange Reaktivierung/Attribution für das 4P-Konto unbestätigt ist. Alte gekennzeichnete Links bleiben vorhanden.
-- Neue CI-Regressionstests; **Astro/TS und Build-Audit erfolgreich** ([Actions #50035961380](https://github.com/martkling6/kling-trading-website/actions/runs/50035961380)). Details: `docs/SEO_4PROPTRADER_CONTENT_2026-12-17.md`, Issue #5. **4P-Neuerung nur im GitHub-Code**, manueller Wix-Release noch ausstehend; beide isolierten Blogartikel unverändert unveröffentlicht.
-
-## 2026-12-17 – NextPropTrader-Seriositätsanalyse redaktionell und visuell vertieft
-- Bestehendes Profil (keine neue SEO-konkurrenzierende URL) um fundierte „Ist NextPropTrader seriös?“-Einordnung aus offiziellen Quellen, bisheriger persönlicher Supporterfahrung und vorsichtig bewerteten externen Rezensionen ergänzt. Präzise Hinweise zu Hedging, Tradingzeiten, Equity-Trailing, Funded-Phase und Payout-Kriterien.
-- Zwei originale, zur Website passende SVG-Infografiken samt Mobil-Alternativen und barrierearmen Bildbeschreibungen: Quellenmatrix statt pauschaler Anbieterbenotung und 30-%-/20-%-Consistency-Beispiel bei 10.000 $ Gesamtgewinn.
-- Fehlerhafte 95-$-Funded-Gebühr im Alttext nach offiziellem Abgleich korrigiert auf **95 € für 30 Tage, manuell zu zahlen**, für maximal fünf aktive Funded-Konten zusammen; keine automatische Abonnementabbuchung. H1/Fazit/FAQ/Quellenstand entsprechend aktualisiert. Alte Evaluation-Preise nicht ohne neue Verifikation umdatiert.
-- Bestehende Payout- und Konsistenz-Ratgeber sowie Drawdown-Erklärungen intern verlinkt, zusätzlich sachlicher Kontextlink aus dem Funded-Account-Ratgeber zum neuen Abschnitt. Alle bisherigen Affiliate-URLs erhalten; ein neuer, transparenter Partner-CTA nach der ausgewogenen Einordnung.
-- Die seit 16.12. veröffentlichten SEO-Title-, Meta-Description- und OG-Felder absichtlich unverändert gelassen. Zielgerichtete CI-Prüfungen auf Links, Quellen, 2 Grafiken, 2 Mobilversionen und Affiliate-Disclosure erweitert. **Astro/TS und Build erfolgreich** ([Actions #50027778967](https://github.com/martkling6/kling-trading-website/actions/runs/50027778967)). Dokumentation: `docs/SEO_NEXTPROPTRADER_SERIOSITAET_2026-12-17.md`, Issue #5.
-- **Nur GitHub-Code aktualisiert, keine Wix-Live-Veröffentlichung.** Zwei gestaffelte Blogentwürfe weiterhin isoliert und unveröffentlicht.
-
-## 2026-12-17 – NextPropTrader/4PropTrader als SEO- und Affiliate-Schwerpunkte untersucht
-- Verbundene Google Search Console, 14.09.–14.12.2026 (final): NextPropTrader 44 Klicks / 1.315 Impressionen / 3,35 % CTR; 4PropTrader 6 / 2.467 / 0,24 % CTR. Zusätzliche 28-Tage- und Keyword-Analysen, insbesondere „nextproptrader seriös“ (22 Klicks / 89 Impressionen in 28 Tagen) und „4proptrader“ (0 / 226 in 28 Tagen), durchgeführt.
-- Google SERPs, offizielle Affiliateregeln und reputationsrelevante unabhängige Bewertungen betrachtet; Verifizierungslücken gekennzeichnet. Echte Nutzerprovisionen als Monetarisierungsnachweis, **nicht** aus GSC-Klicks extrapoliert.
-- 4PropTrader-Reaktivierungsanfrage vom 15.12.2026 im verbundenen Postfach verifiziert; keine Aktivierungsbestätigung gefunden. Quelle der ursprünglichen E-Mail war service@, der offizielle Support ist support@; kein erneuter Versand ausgelöst.
-- Priorisierung und Recherche unter `docs/SEO_POTENZIAL_NEXTPROPTRADER_4PROPTRADER_2026-12-17.md` dokumentiert und Issue #5 aktualisiert. **Keine Webseitenänderung oder Wix-Veröffentlichung**, vor allem keine vorzeitigen Snippet-Änderungen.
-
-## 2026-12-17 – Wettbewerber derproptrader.de mit SEO-/Inhalts-Fokus analysiert
-- Öffentliche Domainseiten zu Positionierung, Betreiber/Trust, Trading-Journal, Kontenvergleich, Anbieterprofilen, News, Experteninhalten und Affiliate-Transparenz untersucht; belegbare Stärken von nicht verifizierten Schlussfolgerungen getrennt.
-- OpenSEO/DataForSEO fand **125 erfasste organische Keyword-Rankings** für die Domain im deutschen Markt; Beispiel „apex trader funding“: Position 9 im Datenstand 20.11.2026. **Keine verifizierten Besucher-, Umsatz- oder Backlinkzahlen** und keine direkte Gleichsetzung mit eigener GSC-Performance.
-- Differenzierungsfelder für Kling Trading: öffentlich nachvollziehbare **Bewertungsmethodik**, datierte Quellen-/Regelverifikation je Modell, gezielter Longtail-SEO-Content und eigenständige zitierfähige Daten statt persönlicher Trading-Story-Kopie.
-- Vollständige Analyse: `docs/KONKURRENZANALYSE_DERPROPTRADER_2026-12-17.md`. **Recherchedokument auf GitHub, keine Änderungen an Live-Webseite, Preisen, Modellfilter oder Veröffentlichungszeitplan.**
-
-## 2026-12-17 – Freigegebene persönliche Über-mich-Seite im GitHub-Code umgesetzt
-- Vom Nutzer abgenommene Vorschau als eigenständige responsive HTML-Seite `src/legacy/ueber-mich.html` und `public/about.css` umgesetzt: natürliche Betreiber-Vorstellung, redaktionelle Grundsätze, Affiliate-Transparenz, CTA zum bestehenden Anbietervergleich, grafisches MK-Motiv statt eines nicht vorhandenen Porträtfotos.
-- Eindeutige SEO-Metadaten/Canonical und AboutPage-/Person-JSON-LD angelegt. In Sitemap aufgenommen (28 URLs). Navigation und Footer aller bekannten veröffentlichten Seiten (einschließlich der kanonischen 0DTE-Variante) um „Über mich“ ergänzt; responsive Standardnavigation bis Tabletbreite verbessert.
-- Versehentlich in `public/style.css` stehenden Nicht-CSS-Text entfernt; keine Anbieterpreise, Affiliate-Ziele oder SEO-Snippets verändert. Beide zurückgehaltenen Artikel bleiben unveröffentlicht.
-- `scripts/audit-site.mjs` prüft neue Seite, strukturierte Daten und About-Verlinkung auf Sitemap-Seiten. **GitHub Actions Astro/TS, Build und Audits erfolgreich** ([Run #50014208272](https://github.com/martkling6/kling-trading-website/actions/runs/50014208272)). Nachweis in Issue #7.
-- **Nur GitHub-Code, kein Wix-Live-Release.** Veröffentlichung nach dem bewährten Nutzer-Codespaces-Befehl, anschließend Live-Prüfung.
-
-## 2026-12-16 – Erste externe Redaktion für freiwillige Erwähnung kontaktiert
-- Für Trading-Treff exklusiven, nicht öffentlichen Fachbeitragsentwurf zu tatsächlichem Futures-Drawdown-Spielraum und CME-ES/MES/NQ/MNQ-Kontraktwerten erstellt (`docs/outreach/trading-treff-gastbeitrag-drawdown-entwurf-2026-12-16.md`); Beispiele hypothetisch, Quellen genannt, KI-Unterstützung und erforderliche menschliche Endprüfung gekennzeichnet.
-- Redaktionsempfänger über offizielle Kontaktseite verifiziert. iCloud-E-Mail mit sachlicher Themenanfrage an `info@trading-treff.de` **gesendet**; Betreff „Fachbeitragsvorschlag: 50K-Futures-Challenge – Drawdown und tatsächliches Risiko“, Status `submitted`, Gesendet-Kopie bestätigt.
-- Kein Artikel an Dritte übertragen, keine Zusage, kein bezahlter/verabredeter Backlink. Rückmeldung offen. Dokumentiert in Issue #6. Keine Wix-Live-Änderung.
-
-## 2026-12-16 – Interne SEO-Kontextlinks verbessert und Backlink-Chancen geprüft
-- 7 neue, redaktionell eingebettete interne Kontextlinks über 5 existierende Seiten: Prop-Trading-Grundlagen, Trailing-Drawdown-Ratgeber, TopstepX-Ratgeber, NextPropTrader und 4PropTrader. Ziele: neuer Funded-Account-Ratgeber, aktueller Drawdown-Erklärartikel und bestehender Anbietervergleich.
-- Früheren TopstepX-Hinweis auf inzwischen historische Plattform-/Rabattangaben präzisiert. Keine Änderung von SEO-Titel, Meta-Beschreibung, URL/Canonical, Anbieterpreisen, Affiliate-Links oder der zwei unveröffentlichten Artikel.
-- `scripts/audit-site.mjs` prüft die sieben neuen Linkpfade auf Vorhandensein im gebauten HTML und jeweils existierendes Ziel. GitHub CI einschließlich Astro-Check und Build **erfolgreich** ([Run #49921668856](https://github.com/martkling6/kling-trading-website/actions/runs/49921668856)).
-- OpenSEO-Backlink-Stichprobe für eigene Domain ohne erfasste Links/Referrer; Summary teils ohne Zahlen. Drei sachlich passende redaktionelle/Community-Kontaktpunkte recherchiert, keine Kontaktaufnahme oder gekauften Links; Details: `docs/SEO_INTERNE_LINKS_BACKLINKS_2026-12-16.md` und Issue #6.
-- **Nur GitHub-Code aktualisiert, keine neue Wix-Live-Veröffentlichung.**
+- Im …2767 tokens truncated…r GitHub-Code aktualisiert, keine neue Wix-Live-Veröffentlichung.**
 
 ## 2026-12-16 – Neue Google-Crawl-Information zum Blogartikel
 - Google Search Console hat den frisch veröffentlichten Funded-Account-Artikel auf Mobilgerät erfolgreich abgerufen (16.12.2026, 22:20:27 UTC). Befund: „Gecrawlt – zurzeit nicht indexiert“; Crawling und Indexierung erlaubt, Google-Canonical identisch mit deklariertem Canonical. Kurz nach Veröffentlichung kein belastbarer Anlass für erneute technische SEO-Änderungen.
