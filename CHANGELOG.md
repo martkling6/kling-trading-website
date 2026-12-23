@@ -1,5 +1,9 @@
 # Kling Trading – Projektänderungsprotokoll
 
+## 2026-12-23 – Kalenderfilter nach Live-Prüfung korrigiert
+
+- Tagescockpit und MES-Risikorechner live erfolgreich geprüft; Wirtschaftskalender-Filter scheiterte durch zu spät initialisierte Datumsvariable. Reihenfolge korrigiert, Tabelle erst nach vollständiger Erstellung ersetzt, versioniertes Skript v2 und DOM-Regressionstest ergänzt. Wix-Release separat.
+
 ## 2026-12-23 – Trading-Tagescockpit und Werkzeuge
 
 - Startseitenillustration durch freigegebene responsive Cockpit-Karte ersetzt: Kassabörsen-Zeiten (Tokio, London, New York) in Berlin-Zeit inkl. Sommerzeit, Feiertage und verkürzte Sitzungen, geplante aktuelle Wirtschaftstermine und Prop-News-Regel-Check. Neue indexierbare, intern verlinkte Seiten Wirtschaftskalender und Positionsgrößenrechner samt Quellen, Risiken und Sitemap-Einträgen. Initial 110 ausgewählte amtliche Termine bis Ende 2027.
