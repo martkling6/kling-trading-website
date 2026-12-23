@@ -1,0 +1,37 @@
+name: Refresh public trading calendar
+on:
+  schedule:
+    - cron: '17 4,12 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: trading-calendar-data-main
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install HTML parser
+        run: python -m pip install lxml==6.1.1
+      - name: Read and validate official calendars
+        run: python scripts/refresh-trading-calendar.py
+      - name: Commit only validated public calendar data
+        run: |
+          git add -- public/data/trading-calendar.json
+          if git diff --cached --quiet -- public/data/trading-calendar.json; then
+            echo "Calendar unchanged"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh verified public trading calendar"
+          git push origin HEAD:main

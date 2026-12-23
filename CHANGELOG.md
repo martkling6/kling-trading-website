@@ -1,5 +1,10 @@
 # Kling Trading – Projektänderungsprotokoll
 
+## 2026-12-23 – Trading-Tagescockpit und Werkzeuge
+
+- Startseitenillustration durch freigegebene responsive Cockpit-Karte ersetzt: Kassabörsen-Zeiten (Tokio, London, New York) in Berlin-Zeit inkl. Sommerzeit, Feiertage und verkürzte Sitzungen, geplante aktuelle Wirtschaftstermine und Prop-News-Regel-Check. Neue indexierbare, intern verlinkte Seiten Wirtschaftskalender und Positionsgrößenrechner samt Quellen, Risiken und Sitemap-Einträgen. Initial 110 ausgewählte amtliche Termine bis Ende 2027.
+- Regelmäßiger eigenständiger GitHub-Datenabgleich (zweimal täglich) schreibt ausschließlich die validierte öffentliche Kalender-JSON-Datei, nicht Wix-Deploys oder Anbieterpreise; Browser lädt JSON aus dem öffentlichen Repository, statischer lokaler Ersatz und sichtbarer Quellenstand. Veraltete/fehlerhafte Quellen nicht als aktuell ausgeben. Wix-Release und erster planmäßiger Datenlauf separat prüfen.
+
 ## 2026-12-23 – ATAS-Partnerlinks ergänzt
 
 - ATAS-Hauptseite, Demo und Schnellstart mit Martins bereitgestellter Partnerkennung im Verbindungsratgeber verlinkt; Hilfeartikel bleiben neutral. Werbehinweis und gesponserte Linkattribute ergänzt; der Web-Prototyp bleibt außen vor. Wix-Release separat zu bestätigen. Frühere Changelog-Einträge aus dem vollständigen Stand wiederhergestellt.
