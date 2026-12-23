@@ -79,5 +79,23 @@ for (const draft of planned) {
   if(existsSync('dist/'+draft.url)) errors.push('Unpublished draft accidentally included in dist: '+draft.url);
   if(blog.includes('href="/'+draft.url+'"') || wissen.includes('href="/'+draft.url+'"')) errors.push('Unpublished article accidentally linked: '+draft.url);
 }
+// News-Trading editorial article: protect sources, contextual entry points and accessible artwork.
+const newsSlug='news-trading-prop-trading.html',newsFile='dist/'+newsSlug;
+if(!existsSync(newsFile)) errors.push('News-Trading article missing');
+else {
+  const news=readFileSync(newsFile,'utf8'),head=news.split('</head>')[0];
+  requireOnce(news, /<h1\b[^>]*>/gi, 'News-Trading H1');
+  requireOnce(head, /<title\b[^>]*>/gi, 'News-Trading title');
+  requireOnce(head, /<meta\s+name=["']description["']/gi, 'News-Trading description');
+  if((news.match(/<svg\b/g)||[]).length!==3) errors.push('News article: 3 original visuals required');
+  if(!news.includes('<article class="ed-main">')) errors.push('News: missing article element');
+  if(getMeta(news,'property','og:type')!=='article') errors.push('News: og:type invalid');
+  for(const href of ['/', '/wirtschaftskalender.html','/boersenzeiten.html','/anbietervergleich2027.html','/ftmo.html','/th5ers.html','/myfundedfutures.html']) if(!news.includes('href="'+href+'"')) errors.push('News link missing: '+href);
+  for(const url of ['https://ftmo.com/de/faq/darf-ich-news-traden/','https://www.the5ers.com/faqs/is-news-trading-allowed-in-the-high-stakes-program2024/','https://help.myfundedfutures.com/en/articles/8230009-news-trading-policy']) if(!news.includes(url)) errors.push('News official reference missing: '+url);
+  const json=news.match(/<script\s+type=["']application\/ld\+json["']>([\s\S]*?)<\/script>/i);
+  try{const item=JSON.parse(json?.[1]||'');if(item['@type']!=='Article'||item.datePublished!=='2026-12-23'||item.mainEntityOfPage!=='https://www.kling-trading.de/'+newsSlug)errors.push('News: article schema invalid')}catch(e){errors.push('News: invalid JSON-LD')}
+}
+for(const [label,filename] of [['Blog','src/legacy/blog.html'],['Wissen','src/legacy/wissen.html'],['Kalender','src/legacy/wirtschaftskalender.html']]) if(!readFileSync(filename,'utf8').includes('href="/'+newsSlug+'"')) errors.push(label+' missing News-Trading link');
+if(!sitemap.includes('<loc>https://www.kling-trading.de/'+newsSlug+'</loc>')) errors.push('News article missing from sitemap');
 if(errors.length){console.error('Editorial release audit FAILED:\n'+errors.map(e=>' - '+e).join('\n'));process.exitCode=1}
-else console.log('Editorial release audit passed: 1 indexable article with 2 SVGs, 2 isolated complete drafts, contextual links, schema & sitemap verified.');
+else console.log('Editorial release audit passed: 2 audited indexable articles, original SVGs, 2 isolated complete drafts, contextual links, schema & sitemap verified.');

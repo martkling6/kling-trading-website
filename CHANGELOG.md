@@ -1,5 +1,9 @@
 # Kling Trading – Projektänderungsprotokoll
 
+## 2026-12-23 – News-Trading-Praxisratgeber
+
+- Eigenständiger, indexierbarer Praxisratgeber zu News-Trading in Prop-Konten: maßgebliche Termine, FTMO-CFD-/The5ers-High-Stakes-/MFF-Regeln quellenbasiert abgegrenzt, fiktives Orderzeitfenster und MES-Slippage-Rechenbeispiel, persönliche Checkliste, drei originale SVG-Illustrationen. Interne Links aus Blog, Wissen und Wirtschaftskalender; Sitemap und Article-Metadaten ergänzt. Wix-Release separat zu bestätigen.
+
 ## 2026-12-23 – Cockpit-Button auf Börsenzeiten umgestellt
 
 - Nur den zweiten Startseitenbutton auf die neue Seite Börsenzeiten & Feiertage umgestellt; übrige Cockpit-Elemente und Positionsgrößenrechner als eigenständiges Tool bleiben erhalten. Die neue Seite nutzt denselben automatisch gepflegten Börsenkalender; Kassasessions, Berliner Sommerzeit und CME-Quellenhinweis. Wix-Release separat.
