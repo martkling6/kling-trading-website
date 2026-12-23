@@ -8,7 +8,7 @@ export function localDay(date,zone=BERLIN){const p=localParts(date,zone);return 
 function localTime(date,zone=BERLIN){const p=localParts(date,zone);return p.hour+':'+p.minute}
 function addDays(day,n){const d=new Date(day+'T12:00:00Z');d.setUTCDate(d.getUTCDate()+n);return d.toISOString().slice(0,10)}
 function weekday(day){return new Date(day+'T12:00Z').getUTCDay()}
-function localInstant(day,time,zone){
+export function localInstant(day,time,zone){
   const [y,m,d]=day.split('-').map(Number),[h,mi]=time.split(':').map(Number);
   const target=Date.UTC(y,m-1,d,h,mi);let guess=target;
   for(let i=0;i<4;i++){const p=localParts(new Date(guess),zone);const shown=Date.UTC(+p.year,+p.month-1,+p.day,+p.hour,+p.minute,+p.second);
@@ -133,7 +133,7 @@ function validData(data){
   const knownIds=['tokio','london','newyork'];
   return data.events.every(e=>typeof e.title==='string'&&e.title.length<=100&&['USD','EUR'].includes(e.region)&&['hoch','mittel'].includes(e.importance)&&sources[e.source]&&Number.isFinite(Date.parse(e.when)))&&data.markets.every(m=>knownIds.includes(m.id)&&['Asia/Tokyo','Europe/London','America/New_York'].includes(m.tz)&&Array.isArray(m.periods)&&m.periods.every(p=>Array.isArray(p)&&p.length===2&&p.every(t=>/^\d{2}:\d{2}$/.test(t)))&&Array.isArray(m.closed)&&m.closed.every(goodDay)&&m.early&&Object.values(m.early).every(x=>/^\d{2}:\d{2}$/.test(x)));
 }
-async function loadData(){
+export async function loadData(){
   const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),3500);
   let current=null;
   try{

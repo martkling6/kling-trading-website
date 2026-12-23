@@ -1,5 +1,9 @@
 # Kling Trading – Projektänderungsprotokoll
 
+## 2026-12-23 – Cockpit-Button auf Börsenzeiten umgestellt
+
+- Nur den zweiten Startseitenbutton auf die neue Seite Börsenzeiten & Feiertage umgestellt; übrige Cockpit-Elemente und Positionsgrößenrechner als eigenständiges Tool bleiben erhalten. Die neue Seite nutzt denselben automatisch gepflegten Börsenkalender; Kassasessions, Berliner Sommerzeit und CME-Quellenhinweis. Wix-Release separat.
+
 ## 2026-12-23 – Kalenderfilter nach Live-Prüfung korrigiert
 
 - Tagescockpit und MES-Risikorechner live erfolgreich geprüft; Wirtschaftskalender-Filter scheiterte durch zu spät initialisierte Datumsvariable. Reihenfolge korrigiert, Tabelle erst nach vollständiger Erstellung ersetzt, versioniertes Skript v2 und DOM-Regressionstest ergänzt. Wix-Release separat.
