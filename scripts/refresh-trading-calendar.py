@@ -35,7 +35,9 @@ with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
   k=futures[f]
   try:docs[k]=f.result()
   except Exception as err:
-   if k not in [f'BLS{year+1}',f'BEA{year+1}']:raise
+   if k not in [f'BLS{year+1}',f'BEA{year+1}']:
+    print(f'Required calendar unavailable: {k}: {err}',file=sys.stderr)
+    raise
    print(f'Next year unavailable: {k}: {err}',file=sys.stderr)
 def txt(node):return ' '.join(node.text_content().split())
 def cells(row):return [txt(x) for x in row.xpath('th|td')]
