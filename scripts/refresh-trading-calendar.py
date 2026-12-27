@@ -103,20 +103,32 @@ def parse_markets(y):
  table=tabs[0]
  for sup in table.xpath('.//sup'):sup.drop_tree()
  rows=[cells(tr) for tr in table.xpath('.//tr')]
- if not rows or str(y) not in rows[0]:return None
- column=rows[0].index(str(y));closed=[]
- for row in rows[1:]:
-  if column>=len(row):continue
-  match=re.search(r'([A-Za-z]+) (\d{1,2})(?:\s|$|\()',row[column])
-  if match:
-   d=D.datetime.strptime(f'{match.group(1)} {match.group(2)} {y}','%B %d %Y').date();closed.append(str(d))
- early={}
- for node in nyse.xpath('//p'):
-  s=txt(node)
-  if 'Each market will close early at 1:00 p.m.' not in s:continue
-  for match in re.finditer(r'([A-Za-z]+) (\d{1,2}), (20\d\d)',s):
-   if int(match.group(3))==y:
-    d=D.datetime.strptime(' '.join(match.groups()),'%B %d %Y').date();early[str(d)]='13:00'
+ if not rows:return None
+ if str(y) in rows[0]:
+  column=rows[0].index(str(y));closed=[]
+  for row in rows[1:]:
+   if column>=len(row):continue
+   match=re.search(r'([A-Za-z]+) (\d{1,2})(?:\s|$|\()',row[column])
+   if match:
+    d=D.datetime.strptime(f'{match.group(1)} {match.group(2)} {y}','%B %d %Y').date();closed.append(str(d))
+  early={}
+  # The December 2026 redesign moved the footnotes from paragraphs to spans.
+  for node in nyse.xpath('//p | //li | //span'):
+   s=txt(node)
+   if 'Each market will close early at 1:00 p.m.' not in s:continue
+   for match in re.finditer(r'([A-Za-z]+) (\d{1,2}), (20\d\d)',s):
+    if int(match.group(3))==y:
+     d=D.datetime.strptime(' '.join(match.groups()),'%B %d %Y').date();early[str(d)]='13:00'
+ elif y==2026 and rows[0][0]=='Holiday' and rows[0][1:]==['2027','2028','2029']:
+  # NYSE rolled its public table forward on 26 December 2026. For the
+  # remaining 2026 dates, use the official ICE/NYSE announcement, 23 Dec 2025:
+  # https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/
+  # Cash equities only; normal weekends remain handled by the client.
+  # Limit this fallback to the known rollover, not failed/partial documents.
+  closed=['2026-01-01','2026-01-19','2026-02-16','2026-04-03','2026-05-25','2026-06-19','2026-07-03','2026-09-07','2026-11-26','2026-12-25']
+  early={'2026-11-27':'13:00','2026-12-24':'13:00'}
+  print('NYSE 2026: using verified ICE announcement of 2025-12-23 after table rollover',file=sys.stderr)
+ else:return None
  if len(closed)<8:return None
  # London cash market official holiday table.
  london=docs['LSE'];lclosed=[];learly={}
