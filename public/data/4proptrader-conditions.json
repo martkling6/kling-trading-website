@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-30",
   "provider": "4proptrader",
   "currency": "EUR",
   "affiliate_url": "https://4proptrader.com/?referrer=martin-6394",
@@ -267,6 +267,59 @@
       "checkout_checked_at": "2026-12-24",
       "affiliate_attribution_verified": false,
       "affiliate_url": "https://4proptrader.com/?referrer=martin-6394"
+    },
+    {
+      "permanent": false,
+      "requires_code": true,
+      "starts_at": "2026-12-30T00:00:00+01:00",
+      "expires_at": "2027-01-02T00:00:00+01:00",
+      "date_range_label": "30.12.2026–01.01.2027",
+      "timezone_note": "Nur Kalendertage angekündigt; Europe/Berlin als technische Anzeigegrenze, keine bestätigte Checkout-Endzeit.",
+      "affiliate_url": "https://4proptrader.com/?referrer=martin-6394",
+      "id": "4pt-close88-2026-12-30",
+      "code": "CLOSE88",
+      "percent": 88,
+      "scope": "futures_evaluations",
+      "families": [
+        "futures_evaluation"
+      ],
+      "public_offer": true,
+      "activation_discount": false,
+      "source": "Offizielle E-Mail vom 29.12.2026 (22:17 MEZ), https://4proptrader.com/en/futures-funded-account; öffentliche Preisliste und 50K Checkout über Partnerlink am 30.12.2026 geprüft.",
+      "status": "public_offer_checkout_sample_verified",
+      "checkout_verified": false,
+      "checkout_verified_sizes": [
+        50000
+      ],
+      "checkout_samples": {
+        "50000": {
+          "EUR_paypal": 17.88,
+          "USD_card_wallet": 21.0
+        }
+      },
+      "checkout_checked_at": "2026-12-30",
+      "affiliate_attribution_verified": false
+    },
+    {
+      "permanent": false,
+      "requires_code": true,
+      "starts_at": "2026-12-30T00:00:00+01:00",
+      "expires_at": "2027-01-02T00:00:00+01:00",
+      "date_range_label": "30.12.2026–01.01.2027",
+      "timezone_note": "Nur Kalendertage angekündigt; Europe/Berlin als technische Anzeigegrenze, keine bestätigte Checkout-Endzeit.",
+      "affiliate_url": "https://4proptrader.com/?referrer=martin-6394",
+      "id": "4pt-reset70-2026-12-30",
+      "code": "RESET70",
+      "percent": 70,
+      "scope": "account_resets",
+      "families": [
+        "account_reset"
+      ],
+      "public_offer": true,
+      "activation_discount": false,
+      "source": "Offizielle E-Mail vom 29.12.2026 (22:17 MEZ); öffentliches Anbieter-Angebotsfenster am 30.12. bestätigt, nennt ausgewählte Pläne; Reset-Checkout nicht geprüft.",
+      "status": "official_email_and_public_banner_confirmed",
+      "checkout_verified": false
     }
   ],
   "affiliate_status": "reactivated_support_confirmed_2026-12-17",

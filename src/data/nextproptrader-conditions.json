@@ -1,6 +1,6 @@
 {
   "provider": "nextproptrader",
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-30",
   "currency": "EUR",
   "affiliate_url": "https://nextproptrader.com/partner/kling",
   "models": [
@@ -352,6 +352,64 @@
         250000
       ],
       "website_verification_date": "2026-12-19"
+    },
+    {
+      "id": "npt-newyear-2026-12-29",
+      "code": null,
+      "percent": 70,
+      "scope": "futures_evaluations",
+      "families": [
+        "futures_evaluation"
+      ],
+      "verified_model_prices_eur": {
+        "10000": 32.7,
+        "25000": 41.7,
+        "50000": 50.7,
+        "100000": 71.7,
+        "150000": 89.7,
+        "250000": 149.7
+      },
+      "partner_price_displayed_eur": {
+        "10000": 29.43,
+        "25000": 37.53,
+        "50000": 45.63,
+        "100000": 64.53,
+        "150000": 80.73,
+        "250000": 134.73
+      },
+      "permanent": false,
+      "starts_at": "2026-12-29T11:07:00Z",
+      "expires_at": "2027-01-04T20:00:00Z",
+      "announced_end": "2027-01-04",
+      "timezone_note": "Anbieter nennt nur 04.01.2027; vorsorgliche Anzeigegrenze 04.01. 20:00 UTC (Dubai Mitternacht); keine bestätigte Checkout-Endzeit.",
+      "source": "Offizielle Anbieter-Mail vom 29.12.2026 (12:07 MEZ); offizielle Partnerseite und 50K/100K Checkout am 30.12.2026 vor Zahlung geprüft.",
+      "affiliate_url": "https://nextproptrader.com/partner/kling",
+      "status": "partner_landing_verified_all_six_checkout_sample_verified_50k_100k",
+      "checkout_verified": false,
+      "checkout_verified_sizes": [
+        50000,
+        100000
+      ],
+      "website_verified_sizes": [
+        10000,
+        25000,
+        50000,
+        100000,
+        150000,
+        250000
+      ],
+      "website_verification_date": "2026-12-30",
+      "verification_date": "2026-12-30",
+      "partner_code_seen": "TGF10",
+      "partner_discount_checkout_eur": {
+        "50000": 5.07,
+        "100000": 7.17
+      },
+      "reset_advertised_eur": 30,
+      "reset_checkout_verified": false,
+      "date_range_label": "Neujahrsaktion bis 04.01. laut Anbieter",
+      "campaign_name": "Neujahrsaktion",
+      "affiliate_attribution_verified": false
     }
   ],
   "sources": [
@@ -370,5 +428,5 @@
     "18.12.2026: All six regular evaluation prices verified against official landing page; funded fee manually payable every 30 days, covers up to five active accounts; no auto-renewal.",
     "19.12.2026: Christmas offer prices confirmed on official partner landing page for all six evaluation sizes; 50k and 100k also verified in checkout on 18.12. Partner landing page displays an additional TGF10 price for all six, separately; checkout verified for 50k and 100k only. Do not combine discounts arithmetically or present partner prices as universally checkout-verified."
   ],
-  "promotion_update_source": "Official NextPropTrader newsletter 2026-12-18, partner checkout for 50k/100k 2026-12-18, partner landing page for all six sizes 2026-12-19. The Dec 16 offer remains expired."
+  "promotion_update_source": "Anbieter-Mail 29.12.2026; alle sechs Partnerseitenpreise und Checkout-Stichprobe 50K/100K am 30.12.2026; Zahlungsabschluss und Reset-Checkout nicht geprüft."
 }

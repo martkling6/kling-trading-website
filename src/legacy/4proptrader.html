@@ -27,8 +27,8 @@
 <p><a class="btn secondary" href="#modelle">Konten, Kosten und aktuelle Regeln vergleichen ↓</a></p>
 <p class="four-source-note">Redaktionelle Prüfung dieser Regelzusammenfassung: 17.12.2026. Die übrigen Preisangaben im Artikel stammen aus der Prüfung vom 15.12.2026. Maßgeblich sind die offiziellen Konto- und Vertragsbedingungen. Affiliate-Links zu 4PropTrader sind auf dieser Seite als Werbung gekennzeichnet.</p></section><section id="modelle"><h2>Futures-Challenges: Kontogrößen und Kosten</h2><p>Die offizielle Preisseite führt sechs Kontogrößen. Die folgenden Beträge sind <strong>regulär angezeigte 30-Tage-Preise ohne zeitlich begrenzte Rabattaktion</strong>. Aktuelle Aktionen können davon deutlich abweichen; der Preis im Checkout ist maßgeblich.</p><div class="note" id="four-public-offer" aria-live="polite" hidden>
 <strong data-four-offer-title></strong> <span data-four-offer-dates></span><br>
-Der Rabatt gilt für die Futures-Evaluation, nicht für die Aktivierungsgebühr. Der Endpreis und die Währung hängen vom gewählten Zahlungsmittel ab; maßgeblich ist der Checkout.
-</div>
+Der Rabatt gilt für die Futures-Evaluation, nicht für die Aktivierungsgebühr. Der Endpreis und die Währung hängen vom gewählten Zahlungsmittel ab; maßgeblich ist der Checkout. <span data-four-offer-sample></span>
+</div><div class="note" id="four-reset-offer" aria-live="polite" hidden></div>
 <script>
 (() => {
   const box = document.getElementById('four-public-offer');
@@ -43,6 +43,12 @@ Der Rabatt gilt für die Futures-Evaluation, nicht für die Aktivierungsgebühr.
         o.families?.includes('futures_evaluation') && typeof o.percent === 'number' &&
         typeof o.code === 'string' && now >= Date.parse(o.starts_at) && now < Date.parse(o.expires_at));
       box.hidden = !offer;
+      const sample = offer?.checkout_samples?.['50000'];
+      box.querySelector('[data-four-offer-sample]').textContent = sample ? '50K-Stichprobe vom ' + offer.checkout_checked_at.split('-').reverse().join('.') + ': ' + new Intl.NumberFormat('de-DE',{style:'currency',currency:'EUR'}).format(sample.EUR_paypal) + ' per PayPal bzw. ' + sample.USD_card_wallet.toFixed(2).replace('.',',') + ' USD per Karte/Wallet.' : '';
+      const resets = (data.offers || []).find(o => o.public_offer === true && o.families?.includes('account_reset') && now >= Date.parse(o.starts_at) && now < Date.parse(o.expires_at));
+      const resetBox = document.getElementById('four-reset-offer');
+      resetBox.hidden = !resets;
+      resetBox.textContent = resets ? resets.percent + ' % auf ausgewählte Account-Resets mit ' + resets.code + ' (' + resets.date_range_label + '). Separates Angebot; Codes nicht kombinierbar. Der Reset-Checkout wurde nicht geprüft.' : '';
       box.querySelector('[data-four-offer-title]').textContent = offer ?
         offer.percent + ' % auf Futures-Evaluationen mit Code ' + offer.code + '.' : '';
       box.querySelector('[data-four-offer-dates]').textContent = offer ? 'Angebotszeitraum: ' + offer.date_range_label + '.' : '';

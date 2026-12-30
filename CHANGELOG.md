@@ -1,5 +1,9 @@
 # Kling Trading – Projektänderungsprotokoll
 
+## 2026-12-30 – Neujahrsangebote 4PropTrader und NextPropTrader
+
+- CLOSE88 (88 % auf Futures-Evaluationen, 30.12.–01.01.) und getrennt RESET70 auf ausgewählte Resets ergänzt. NXT-Neujahrsaktion (70 %, laut Anbieter bis 04.01.) mit TGF10-Beispiel und zeitgesteuerter Rückkehr zu regulären Konditionen. Offizielle Anbieterpreise und 50K-/100K-NXT-Checkout sowie 50K-4PropTrader-Checkout am 30.12. geprüft; bestehende Affiliate-Links, Modelle und übrige Anbieter unverändert. Wix-Release separat zu bestätigen.
+
 ## 2026-12-23 – News-Trading-Praxisratgeber
 
 - Eigenständiger, indexierbarer Praxisratgeber zu News-Trading in Prop-Konten: maßgebliche Termine, FTMO-CFD-/The5ers-High-Stakes-/MFF-Regeln quellenbasiert abgegrenzt, fiktives Orderzeitfenster und MES-Slippage-Rechenbeispiel, persönliche Checkliste, drei originale SVG-Illustrationen. Interne Links aus Blog, Wissen und Wirtschaftskalender; Sitemap und Article-Metadaten ergänzt. Wix-Release separat zu bestätigen.

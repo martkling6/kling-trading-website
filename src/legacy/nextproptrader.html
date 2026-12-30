@@ -44,7 +44,7 @@ try{
 const response=await fetch('/data/nextproptrader-conditions.json',{cache:'no-store'});
 if(!response.ok)return;
 const data=await response.json();
-const offer=data.offers?.find(item=>item.id==='npt-christmas-2026-12-18'&&item.checkout_verified);
+const offer=(data.offers||[]).filter(item=>item.verified_model_prices_eur&&item.website_verified_sizes?.length&&Date.now()>=Date.parse(item.starts_at)&&Date.now()<Date.parse(item.expires_at)).sort((a,b)=>Date.parse(b.starts_at)-Date.parse(a.starts_at))[0];
 const start=Date.parse(offer?.starts_at), end=Date.parse(offer?.expires_at);
 if(!(Date.now()>=start&&Date.now()<end))return;
 const prices=offer.verified_model_prices_eur;
@@ -56,16 +56,19 @@ for(const cell of document.querySelectorAll('[data-npt-size]')){
   const label=document.createElement('small');
   label.style.display='block';
   label.style.color='#9dded6';
-  label.textContent='Aktuell '+eur.format(prices[size])+' (−65 %)';
+  label.textContent='Aktuell '+eur.format(prices[size])+' (−'+offer.percent+' %)';
   cell.append(label);
   promoLabels.push(label);
 }
 const heading=document.createElement('strong');
-heading.textContent='Weihnachtsaktion: 65 % auf Evaluationen';
+heading.textContent=(offer.campaign_name||'Zeitlich begrenzte Aktion')+': '+offer.percent+' % auf Evaluationen';
 const detail=document.createElement('p');
-detail.textContent='Alle sechs Aktionspreise ohne Partnercode wurden am 19.12. auf der offiziellen Partnerseite bestätigt; 50K und 100K zusätzlich im Checkout am 18.12. Laut Anbieter gilt die Aktion auch für Resets und Bundles (Reset: ca. 35 €). Die Partnerseite zeigt zusätzlich reduzierte Preise mit TGF10; 50K und 100K wurden auch damit im Checkout geprüft. Die Funded-Gebühr ist separat.';
+const date=(v)=>v?.split('-').reverse().join('.')||'';
+const verifiedSizes=offer.checkout_verified_sizes||[];
+const examples=verifiedSizes.filter(s=>Number.isFinite(offer.partner_price_displayed_eur?.[s])).map(s=>s/1000+'K: '+eur.format(offer.partner_price_displayed_eur[s]));
+detail.textContent='Aktionspreise ohne Partnercode laut offizieller Partnerseite (geprüft '+date(offer.website_verification_date)+'). '+(verifiedSizes.length?'Checkout-Stichprobe '+verifiedSizes.map(s=>s/1000+'K').join(' und ')+' am '+date(offer.verification_date)+'. ':'')+(examples.length?'Zusätzlich wurde TGF10 im Checkout akzeptiert ('+examples.join(', ')+' vor Zahlung; nicht im Tabellenpreis enthalten). ':'')+(offer.reset_advertised_eur?'Reset laut Anbieter-Mail: '+eur.format(offer.reset_advertised_eur)+'; nicht im Reset-Checkout geprüft. ':'')+'Die Funded-Gebühr ist separat.';
 const timing=document.createElement('p');
-timing.textContent='Laut Anbieter bis 26.12.2026 um 22 Uhr (Zeitzone nicht angegeben). Je nach Wohnsitz kann Mehrwertsteuer hinzukommen. Maßgeblich ist der Endpreis im Checkout.';
+timing.textContent=(offer.date_range_label||'Zeitlich begrenzt')+'. Genaue Ablaufzeit nicht bestätigt. Je nach Wohnsitz kann Mehrwertsteuer hinzukommen. Maßgeblich ist der Endpreis im Checkout.';
 const link=document.createElement('a');
 link.href='https://nextproptrader.com/partner/kling';
 link.rel='sponsored nofollow noopener noreferrer';
