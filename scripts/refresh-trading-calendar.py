@@ -59,21 +59,62 @@ def bls(y):
     counts[title]+=1;add(dt,'USD',title,imp,k,kind);break
  # Do not silently publish an incomplete year from a blocked or redesigned response.
  return counts['US-Verbraucherpreise (CPI)']>=10 and counts['US-Arbeitsmarktbericht (NFP)']>=10 and counts['US-Erzeugerpreise (PPI)']>=10 and counts['US-Offene Stellen (JOLTS)']>=9
+BEA_DATES='https://apps.bea.gov/API/signup/release_dates.json'
+def bea_official_dates(y):
+ # Only needed for the narrowly identified stale-year header case. Never
+ # infer the publication year from the reporting period in a release title.
+ if a.fixtures: raw=(a.fixtures/'bea-release-dates.json').read_bytes()
+ else:
+  request=urllib.request.Request(BEA_DATES,headers={'User-Agent':'Mozilla/5.0 (compatible; KlingTradingCalendar/1.0; https://www.kling-trading.de/wirtschaftskalender.html)','Accept':'application/json','Cache-Control':'no-cache'})
+  with urllib.request.urlopen(request,timeout=25) as response:
+   if not response.url.startswith('https://'):raise ValueError('insecure BEA JSON redirect')
+   raw=response.read(5_000_001)
+ if not 2000<len(raw)<=5_000_000:raise ValueError('BEA JSON: invalid document size')
+ data=json.loads(raw);result={}
+ for category in ('Personal Income and Outlays','Gross Domestic Product'):
+  values=data[category]['release_dates']
+  if not isinstance(values,list):raise ValueError(f'BEA JSON: invalid dates for {category}')
+  instants=[]
+  for value in values:
+   dt=D.datetime.fromisoformat(value)
+   if dt.tzinfo is None:raise ValueError('BEA JSON timestamp has no timezone')
+   if dt.astimezone(ny).year==y:instants.append(dt.astimezone(D.timezone.utc))
+  if len(instants)<10 or len(set(instants))!=len(instants):raise ValueError(f'BEA JSON: incomplete or duplicate {category} for {y}')
+  result[category]=set(instants)
+ return result
+
 def bea(y):
  k=f'BEA{y}';doc=docs.get(k)
- if doc is None or not any(txt(x)==f'Year {y}' for x in doc.xpath('//th')):return False
- pce=0;gdp=0
+ if doc is None:return False
+ headings={txt(x) for x in doc.xpath('//th') if re.fullmatch(r'Year 20\d\d',txt(x))}
+ # The full source rolled into 2027 with a stale Year 2026 header.
+ # Only accept a single preceding-year header on the current-year page;
+ # require an exact independent match to official explicit-year timestamps.
+ stale=(y==year and headings=={f'Year {y-1}'})
+ if headings!={f'Year {y}'} and not stale:return False
+ rows=[];dates={'Personal Income and Outlays':[],'Gross Domestic Product':[]}
  for row in doc.xpath('//tr[contains(@class,"scheduled-releases-type-press")]'):
   day=row.xpath('.//div[@class="release-date"]/text()');tm=row.xpath('.//small[@class="text-muted"]/text()');lab=row.xpath('.//td[contains(@class,"release-title")]/text()')
   if not (day and tm and lab):continue
   val=lab[0].strip()
-  if val.startswith('Personal Income and Outlays'):title,imp,kind='US-Konsumausgaben (PCE)','hoch','Inflation';pce+=1
-  elif val.startswith('GDP (Advance Estimate)'):title,imp,kind='US-BIP (erste Schätzung)','hoch','Wachstum';gdp+=1
-  elif val.startswith('GDP (Second Estimate)'):title,imp,kind='US-BIP (zweite Schätzung)','mittel','Wachstum';gdp+=1
-  elif val.startswith('GDP (Third Estimate)'):title,imp,kind='US-BIP (dritte Schätzung)','mittel','Wachstum';gdp+=1
+  if val.startswith('Personal Income and Outlays'):title,imp,kind,category='US-Konsumausgaben (PCE)','hoch','Inflation','Personal Income and Outlays'
+  elif val.startswith('GDP (Advance Estimate)'):title,imp,kind,category='US-BIP (erste Schätzung)','hoch','Wachstum','Gross Domestic Product'
+  elif val.startswith('GDP (Second Estimate)'):title,imp,kind,category='US-BIP (zweite Schätzung)','mittel','Wachstum','Gross Domestic Product'
+  elif val.startswith('GDP (Third Estimate)'):title,imp,kind,category='US-BIP (dritte Schätzung)','mittel','Wachstum','Gross Domestic Product'
   else:continue
-  dt=D.datetime.strptime(f'{day[0].strip()} {y} {tm[0].strip()}','%B %d %Y %I:%M %p').replace(tzinfo=ny);add(dt,'USD',title,imp,k,kind)
- return pce>=10 and gdp>=10
+  dt=D.datetime.strptime(f'{day[0].strip()} {y} {tm[0].strip()}','%B %d %Y %I:%M %p').replace(tzinfo=ny)
+  dates[category].append(dt.astimezone(D.timezone.utc));rows.append((dt,title,imp,kind))
+ if any(len(v)<10 for v in dates.values()):return False
+ if stale:
+  try:
+   official=bea_official_dates(y)
+   if any(len(v)!=len(set(v)) or set(v)!=official[c] for c,v in dates.items()):raise ValueError('HTML release dates and official JSON differ')
+  except Exception as err:
+   print(f'BEA {y}: stale heading could not be verified: {err}',file=sys.stderr)
+   return False
+  print(f'BEA {y}: stale heading verified against all {len(rows)} official JSON timestamps',file=sys.stderr)
+ for dt,title,imp,kind in rows:add(dt,'USD',title,imp,k,kind)
+ return True
 def banks(y):
  fed=docs['Fed'];sections=fed.xpath(f'//div[contains(@class,"panel-heading")][.//a[contains(text(),"{y} FOMC Meetings")]]/..');n=0;m=0
  if not sections:return False
